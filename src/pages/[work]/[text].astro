@@ -91,7 +91,9 @@ const calls = new Set(
       {text.data.provisional && <p class="provisional">{es.text.provisionalNote}</p>}
       {notes.length > 0 && (
         <section aria-labelledby="notes-heading" class="notes">
-          <h2 id="notes-heading" data-pagefind-ignore>{es.text.notesHeading}</h2>
+          <h2 id="notes-heading" data-pagefind-ignore>
+            {es.text.notesHeading}
+          </h2>
           {notes.map(({ number, text: note }) =>
             number === undefined ? (
               <p>{note}</p>
@@ -112,7 +114,9 @@ const calls = new Set(
       )}
       {text.data.criticalNotes && (
         <section aria-labelledby="critical-heading" class="notes">
-          <h2 id="critical-heading" data-pagefind-ignore>{es.text.criticalNotesHeading}</h2>
+          <h2 id="critical-heading" data-pagefind-ignore>
+            {es.text.criticalNotesHeading}
+          </h2>
           <p>{text.data.criticalNotes}</p>
         </section>
       )}
@@ -135,14 +139,18 @@ const calls = new Set(
       )}
       {facsimile.length > 0 && (
         <section aria-labelledby="facsimile-heading">
-          <h2 id="facsimile-heading" data-pagefind-ignore>{es.text.facsimileHeading}</h2>
+          <h2 id="facsimile-heading" data-pagefind-ignore>
+            {es.text.facsimileHeading}
+          </h2>
           {facsimile.map((page) => (
             <FramedArtwork artwork={page} sizes="(min-width: 760px) 40vw, 100vw" />
           ))}
         </section>
       )}
       <section aria-labelledby="record-heading" class="record">
-        <h2 id="record-heading" data-pagefind-ignore>{es.text.recordHeading}</h2>
+        <h2 id="record-heading" data-pagefind-ignore>
+          {es.text.recordHeading}
+        </h2>
         <RecordFields fields={record} origin={Astro.url.origin} />
       </section>
     </aside>

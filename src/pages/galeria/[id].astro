@@ -78,7 +78,9 @@ const jsonLd = artworkJsonLd(artwork, pageUrl(Astro.site, Astro.url.pathname));
         </section>
       )}
       <section aria-labelledby="record-heading">
-        <h2 id="record-heading" data-pagefind-ignore>{es.text.recordHeading}</h2>
+        <h2 id="record-heading" data-pagefind-ignore>
+          {es.text.recordHeading}
+        </h2>
         <RecordFields fields={artworkRecord(artwork)} origin={Astro.url.origin} />
       </section>
       {sheet !== undefined && (
