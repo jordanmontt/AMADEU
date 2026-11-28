@@ -9,9 +9,14 @@ import AdminNav from '../../components/admin/AdminNav.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { allContent } from '../../data/catalog';
 import { es } from '../../i18n/es';
+import { contentDir } from '../../content-dir';
+import { unusedMediaFiles } from '../../lib/content/media-files';
 import { groupPendingTasks, pendingTasks } from '../../lib/content/pending-tasks';
 
-const groups = groupPendingTasks(pendingTasks(await allContent()));
+const content = await allContent();
+const groups = groupPendingTasks(pendingTasks(content));
+const unused = unusedMediaFiles(contentDir, content.recordings);
+const strings = es.pendingTasks.unusedFiles;
 ---
 
 <BaseLayout title={es.pendingTasks.title} noindex>
@@ -20,6 +25,19 @@ const groups = groupPendingTasks(pendingTasks(await allContent()));
     <AdminNav />
     <p class="intro">{es.pendingTasks.intro}</p>
     <PendingTaskList groups={groups} />
+    {unused.length > 0 && (
+      <section aria-labelledby="unused-files">
+        <h2 id="unused-files">
+          {strings.title} ({unused.length})
+        </h2>
+        <p>{strings.help}</p>
+        <ul>
+          {unused.map((file) => (
+            <li>{file}</li>
+          ))}
+        </ul>
+      </section>
+    )}
   </div>
 </BaseLayout>
 

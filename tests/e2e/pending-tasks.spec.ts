@@ -18,6 +18,14 @@ test.describe('pending tasks for the Foundation', () => {
     );
   });
 
+  test('lists the media files that no entry uses (RF-72)', async ({ page }) => {
+    await page.goto('/admin/pendientes/');
+
+    await expect(page.getByRole('region', { name: /Archivos sin usar/ })).toContainText(
+      'images/sin-usar.webp',
+    );
+  });
+
   test('is kept out of search engines and accessible', async ({ page }) => {
     await page.goto('/admin/pendientes/');
 

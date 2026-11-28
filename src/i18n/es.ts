@@ -251,6 +251,13 @@ export const es = {
         help: 'Falta relacionar la imagen con su código del inventario de dibujos.',
       },
     },
+    unusedFiles: {
+      title: 'Archivos sin usar',
+      help:
+        'Imágenes o audios subidos que ninguna ficha usa; por ejemplo, el de una ficha borrada, ' +
+        'porque el panel no borra el archivo junto con su ficha. No impiden publicar. ' +
+        'Si sobran, bórralos en el panel, en «Recursos».',
+    },
     collections: {
       works: 'Obra',
       texts: 'Texto',
