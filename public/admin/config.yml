@@ -20,10 +20,12 @@ app_title: Archivo Marcelo de Urioste
 logo:
   src: /favicon.png
 
-# Where uploads go when a field does not say. Every image and audio field says, with a path
-# relative to its entry, which is what the site reads; this one must be absolute.
+# Images: uploaded into src/content/media/images and stored as `@media/images/<file>`, an
+# alias the site resolves (ADR 0063). The image field uses this folder rather than its own:
+# Sveltia stores this public path whenever an existing image is picked, so an upload must
+# store the same one. Audio has its own folder, in the recording's field.
 media_folder: src/content/media/images
-public_folder: /src/content/media/images
+public_folder: '@media/images'
 
 # File names of new entries: lowercase, without accents, words joined by hyphens.
 slug:
@@ -363,8 +365,6 @@ collections:
       - name: image
         label: Imagen
         widget: image
-        media_folder: ../media/images
-        public_folder: ../media/images
         hint: 'Una imagen de hasta 10 MB; el sitio la optimiza sola.'
         media_libraries:
           default:

@@ -3,7 +3,7 @@ kind: drawing
 technique: Tinta sobre papel
 inscription: Llega el luto y el fuego
 texts: []
-image: ../media/images/dibujo-15d.webp
+image: '@media/images/dibujo-15d.webp'
 sourceFile: 15D.tif
 alt: 'Boceto a tinta muy suelto: figuras con flores y una mujer desnuda.'
 rights: cleared

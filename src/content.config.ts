@@ -2,8 +2,9 @@
  * Astro content collections. Each collection is a folder of files under CONTENT_DIR
  * (default `src/content`; the E2E tests build from `tests/fixtures/content`).
  * An entry's id is its file name. The schemas live in `src/lib/content/schemas.ts`; only
- * the artwork image is added here, with Astro's `image()` helper (path relative to the
- * entry file, e.g. `../media/images/dibujo-93.webp`), so Astro validates and optimizes it.
+ * the artwork image is added here, with Astro's `image()` helper (a path through the
+ * `@media` alias, e.g. `@media/images/dibujo-93.webp`, ADR 0063), so Astro validates and
+ * optimizes it.
  */
 import { defineCollection } from 'astro:content';
 import { file, glob } from 'astro/loaders';

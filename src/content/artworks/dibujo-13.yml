@@ -4,7 +4,7 @@ technique: Tinta sobre papel
 inscription: Árbol de fuego
 texts:
   - arbol-que-nace-de-ti
-image: ../media/images/dibujo-13.webp
+image: '@media/images/dibujo-13.webp'
 sourceFile: 13.tif
 alt: 'Hoja de cuatro viñetas a tinta: un árbol de fuego, un árbol garabateado, una mujer con pájaros y un árbol solitario.'
 review: Relación con la canción propuesta en la carga inicial a partir de la inscripción; confirmar.

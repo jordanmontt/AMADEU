@@ -4,7 +4,7 @@ technique: Tinta sobre papel
 inscription: …mi nueva canción
 sheet: dibujo-8
 texts: []
-image: ../media/images/dibujo-8d.webp
+image: '@media/images/dibujo-8d.webp'
 sourceFile: 8D.tif
 alt: 'Viñeta a tinta: un hombre con sombrero de pluma toca la guitarra; un corazón atravesado por una daga.'
 rights: cleared

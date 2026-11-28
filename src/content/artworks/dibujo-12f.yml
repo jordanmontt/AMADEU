@@ -3,7 +3,7 @@ kind: drawing
 technique: Tinta sobre papel
 sheet: dibujo-12
 texts: []
-image: ../media/images/dibujo-12f.webp
+image: '@media/images/dibujo-12f.webp'
 sourceFile: 12F.tif
 alt: 'Viñeta a tinta: jinetes con sombrero de copa y lanzas, superpuestos.'
 rights: cleared
