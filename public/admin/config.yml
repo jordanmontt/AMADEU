@@ -5,13 +5,16 @@
 # admin can never save something the site would reject. Labels and hints are in Spanish;
 # field names, collection names and stored values are the schema's.
 #
-# Login: until the Foundation's Sveltia CMS Additions Worker is deployed (H7), the panel works
-# with "Work with Local Repository" in a Chromium browser, for trying it out.
+# Login: username and password through Sveltia CMS Additions, a Worker on the Foundation's
+# Cloudflare account (admin-login/, ADR 0059). Saves are commits to `main`, which CI checks
+# and publishes.
 
 backend:
   name: github
   repo: jordanmontt/AMADEU
   branch: main
+  auth_type: additions
+  base_url: https://marcelo-de-urioste-admin.marcelo-de-urioste-admin.workers.dev
 
 app_title: Archivo Marcelo de Urioste
 logo:
