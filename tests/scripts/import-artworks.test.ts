@@ -20,7 +20,7 @@ describe('artwork import', () => {
     expect(imageFileName(item)).toBe('dibujo-12a.webp');
   });
 
-  it('builds a valid entry that points to its image relative to the entry file', () => {
+  it('builds a valid entry that names its image through the @media alias (ADR 0063)', () => {
     const data = artworkData(item);
 
     expect(data).toEqual({
