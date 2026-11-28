@@ -1,21 +1,20 @@
 ---
 title: Para verte
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 250
 kind: song
+notes: "[^1]: En la edición de 2013 “cóndor blanco, para verte.”"
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "69"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Trepo las cuestas callado, para verte.
 Mi corazón se prepara, para verte.
 Ya estoy llegando a la altura, nieve y cielo,
-cóndor blanco, para verte.
+blanco cóndor, para verte. [^1]
 Para que limpies mi pena con tu vuelo
 majestuoso, transparente.
 
@@ -32,6 +31,7 @@ Vengo a dejar una ofrenda de silencio,
 de amargura, de tristeza.
 Para que llenes mi alma de misterio,
 de blancura, de belleza.
+
 Fantasma de roca y niebla, para verte.
 Monarca de las pasiones, para verte.
 Tejido de nieve y plata, para verte.

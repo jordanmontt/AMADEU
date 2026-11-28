@@ -1,15 +1,13 @@
 ---
 title: El árbol de la vida
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 190
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "42"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Yo te inventé Eva sagrada.
@@ -27,4 +25,4 @@ ante tu desnudez, pura y sencilla.
 El árbol de la vida mostró su fruto al fin.
 El árbol del deseo, el árbol más febril.
 Un águila salvaje tocó tu intimidad,
-y entonces ví las puertas del reino celestial.
+y entonces vi las puertas del reino celestial.

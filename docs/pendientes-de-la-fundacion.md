@@ -6,12 +6,7 @@ Cuando el sitio esté publicado, la página **Pendientes** (`/admin/pendientes/`
 
 ## Para el editor del texto canónico
 
-Ya recibimos el texto corregido de *Sangre y Sueño* (Word, noviembre de 2026). Al cargarlo revisaremos que no falte nada; hasta ahora faltaba:
-
-- el texto en versos de **«Vacilando entre intuición y claridad»** y **«Distancias»**, que tenían solo el título;
-- **«Patria»** en versos;
-- la **introducción**;
-- confirmar si **«Encuentros»** forma parte del libro, y si es un poema o una canción: está en el texto, pero no en el índice ni en la numeración de las canciones.
+El texto corregido de *Sangre y Sueño* (Word, 28 de noviembre de 2026) ya está cargado: las 40 canciones de 1981 y las 34 de 1995, todas en versos y con sus 158 notas. Solo falta la **introducción**, que en el documento todavía está vacía.
 
 ## Revisar los dibujos de cada canción
 
@@ -26,7 +21,7 @@ Estos dibujos y cuadros se vincularon a una canción por el verso que tienen esc
 | Árbol de fuego | «Árbol de fuego (hoja)», «Árbol de fuego», «Alas blancas» |
 | Sangre y sueño | «Sangre y sueño (hoja)», «Sangre y sueño», «Ser diez mil pájaros», «Peñascos de una altiva cordillera», «Ser el brioso corcel del sueño» |
 | Canción serena para esposos hechizados | «Canción serena para esposos hechizados» (cuadro) |
-| Tengo miedo del encuentro con mi propio corazón | «Tengo miedo (hoja)», «Tengo miedo (hoja II)», «Tengo miedo del encuentro con mi propio corazón» |
+| Tengo miedo | «Tengo miedo (hoja)», «Tengo miedo (hoja II)», «Tengo miedo del encuentro con mi propio corazón» |
 | Balada del amor imposible | «Balada del amor imposible (hoja)», «Me hirió la espina de un gran amor», «Tú secuestraste mi voz», «Diosa del sueño» |
 | Salva tu forma de ser | «Salva tu forma de ser (hoja)» |
 | El cacique de la soledad | «El cacique de la soledad» |
@@ -48,7 +43,7 @@ Elegir y comprar el dominio del sitio (por ejemplo `marcelodeurioste.org`). Mien
 
 ## Más adelante
 
-- **Grabaciones que faltan.** Ocho canciones no tienen grabación en el archivo: «Altiplano», «Claro de luna», «Diosa terrestre», «La clara melodía del amor», «Titicaca», «Poética», «Encuentros» y «Una canción perdida». Tampoco está el disco de 1984 de Discolandia. Si aparecen, se agregan desde el panel.
+- **Grabaciones que faltan.** Diez canciones no tienen grabación en el archivo: «Altiplano», «Claro de luna», «Diosa terrestre», «La clara melodía del amor», «Titicaca», «Poética», «Una canción perdida», «Vacilando entre intuición y claridad», «Distancias» y «Patria». Tampoco está el disco de 1984 de Discolandia. Si aparecen, se agregan desde el panel.
 - **Códigos de inventario.** Las 53 imágenes no tienen código. Si la Fundación arma un inventario, se cargan desde el panel.
 - **Archivo digital único.** Acordar dónde se guardan los originales (escaneos, audios, videos) en un solo lugar. Hoy están en el drive de la Fundación.
 - ***Relatos poéticos de Diego Calahumana*.** Son otro libro. Sus textos están cargados (del Tomo I de 2012) y no se publican hasta que se decida su edición.

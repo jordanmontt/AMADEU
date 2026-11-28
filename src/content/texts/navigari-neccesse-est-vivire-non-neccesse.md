@@ -2,7 +2,7 @@
 title: Navigari neccesse est, vivire non neccesse
 work: sangre-y-sueno
 section: cancionero-1981
-order: 100
+order: 90
 kind: song
 notes: |-
   [^1]: Este poema, en las futuras ediciones es reordenada en dos estrofas de 10 versos
@@ -13,7 +13,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "16"
 provisional: false
 rights: cleared
 ---
@@ -41,7 +40,7 @@ Sí
 
 Soy el sacerdote
 que ahorca a las doncellas[^3]
-con temor sagrado
+ con temor sagrado
 Sí
 
 Nada puede detener mi canción

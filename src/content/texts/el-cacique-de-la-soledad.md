@@ -2,34 +2,39 @@
 title: El cacique de la soledad
 work: sangre-y-sueno
 section: cancionero-1981
-order: 370
+order: 360
 kind: song
+notes: |-
+  [^1]: “Aún no acuñaba los mitos con mis manos”
+
+  [^2]: “La dinamita es mi manera”.
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "45"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
-Yo atravesé repúblicas lejanas
-a mil nostalgias de mi pobre país.
-Aún no acuñaba los mitos con mis manos
+Yo atravesé Repúblicas lejanas
+a mil nostalgias de mi pobre país
+Aún no acuñaba los mitos con las manos[^1]
 ni conocía el perfil de mi raíz.
 
-Lejos de casa lo más íntimo se aclara.
-Me bañó entonces la miel de una visión.
+Lejos de casa lo más íntimo se aclara
+Me bañó entonces la miel de una Visión
 Aunque los dioses ajenos me golpeaban
-pude abolir el enigma de mi voz.
+pude abolir el enigma de mi voz
 
-Soy el cacique de esta vasta soledad.
-El sol no quiere que me pueda conrromper.
-Mi honor gotea en un aljibe colonial.
-Mi pena aymará teje aguayos de hermosura inmaterial.
+Soy el Cacique de esta vasta Soledad
+El sol no quiere que me pueda corromper
+Mi honor gotea en un aljibe colonial
+Mi pena aymará teje aguayos
+de hermosura inmaterial
 
-Soy la vicuña de un tejido músical.
-El huaco roto de un imperio que perdí.
-El altiplano es mi modo de afrontar.
-La dinamita es mi manera de invocar el porvenir.
-Soy el cacique de esta vasta soledad
-y el altiplano es la raíz de mi raíz.
+Soy la vicuña de un tejido musical
+El huaco roto de un imperio que perdí
+El altiplano es mi modo de afrontar
+La dinamita es mi manera[^2]
+de invocar el porvenir
+
+ Soy el cacique de esta vasta Soledad
+Y el altiplano es la raíz de mi raíz.

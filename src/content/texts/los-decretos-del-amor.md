@@ -2,7 +2,7 @@
 title: Los decretos del amor
 work: sangre-y-sueno
 section: cancionero-1981
-order: 150
+order: 140
 kind: song
 dedication: “Aquel que anda una sola legua sin Amor camina amortajado hacia su propio funeral” Walt Withman
 notes: |-
@@ -12,7 +12,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "22"
 provisional: false
 rights: cleared
 ---

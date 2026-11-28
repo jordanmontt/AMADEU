@@ -1,15 +1,14 @@
 ---
 title: Plan de viaje
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 260
 kind: song
+notes: "[^1]: La repetición de la palabra no es un error, es parte del efecto fonético, al igual que en el verso siguiente."
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "71"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Viajo a tus ojos.
@@ -48,6 +47,6 @@ Es un incendio, es un alud.
 Es el magnético lugar
 donde mi amor debe llegar.
 Para incendiarlo cruzarte
-los tres oceános de la sed.
-La eterna eterna soledad.
+los tres océanos de la sed.
+La eterna eterna[^1] soledad.
 La sola sola eternidad para amar.

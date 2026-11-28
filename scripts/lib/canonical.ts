@@ -1,47 +1,32 @@
 /**
- * Splits the canonical edition of *Sangre y Sueño* (a PDF exported from a word processor,
- * read with pdf.js) into texts with their footnotes (ADR 0057).
+ * Splits the canonical edition of *Sangre y Sueño*, a Word document, into texts with their
+ * footnotes (ADR 0057, ADR 0060).
  *
- * Layout rules observed in "Texto canónico – Sangre y Sueño 2027":
- * - every text starts on a new page with a bold title line (its first letter is sometimes
- *   regular);
- * - verses are set at 10 pt; a stanza break is a gap clearly larger than the line spacing
- *   (12.5 pt); a text continues on the next pages until the next title, and a page break
- *   is not a stanza break;
- * - lines right after the title that are indented or in parentheses are a dedication or an
- *   epigraph;
- * - a note call is a 6.5 pt number raised 2.5 pt above the baseline;
- * - the notes are at the foot of the page: a 6 pt number followed by 9 pt text;
- * - the page number is a 9 pt line at the top of the page.
+ * Structure of "000 Sangre y Sueño 2027.docx":
+ * - each part of the book starts with a "heading 1" paragraph ("Sangre y sueño 1981");
+ * - each text starts with a "heading 2" paragraph, its title;
+ * - each verse is a paragraph (or a line break inside one); an empty paragraph separates
+ *   stanzas;
+ * - paragraphs right after the title that are aligned right or centred, or in parentheses,
+ *   are a dedication or an epigraph;
+ * - notes are Word footnotes, numbered in order; a call is written here as `[^n]`.
+ *
+ * Word's XML is read with regular expressions: the import only needs paragraphs, their style
+ * and alignment, text, line breaks and footnote references, and fails loudly (the manifest
+ * check) if the document has another shape.
  */
 
-/** A piece of text as pdf.js gives it, in points from the bottom-left corner. */
-export interface PdfItem {
+/** A paragraph of the document: its style name, whether it is aligned off the left margin. */
+export interface DocxParagraph {
+  readonly style: string;
+  readonly aligned: boolean;
+  /** Its text, with line breaks as `\n` and footnote calls as `[^n]`. */
   readonly text: string;
-  readonly x: number;
-  /** Baseline. */
-  readonly y: number;
-  readonly size: number;
-  readonly bold: boolean;
-}
-
-export interface PdfPage {
-  readonly number: number;
-  readonly items: readonly PdfItem[];
-}
-
-/** A line of the text column, with its note calls written as `[^n]`. */
-export interface TextLine {
-  readonly text: string;
-  readonly x: number;
-  readonly y: number;
-  readonly bold: boolean;
 }
 
 export interface CanonicalText {
-  /** The title as printed, without its note calls. */
+  /** The title as written, without its note calls. */
   readonly title: string;
-  readonly page: number;
   /** Notes called from the title or from the dedication, which have no verse to point from. */
   readonly headerCalls: readonly number[];
   readonly dedication: string | null;
@@ -51,23 +36,12 @@ export interface CanonicalText {
   readonly notes: ReadonlyMap<number, string>;
 }
 
-const BODY_SIZE = 9.5;
-const CALL_SIZE = 8;
-const NOTE_NUMBER_SIZE = 6.25;
-/** A note call is printed this much above the baseline of its verse. */
-const CALL_RISE = 2.5;
-/** Items closer than this to a line's baseline belong to that line. */
-const SAME_LINE = 1.5;
-/** A gap between baselines above which a new stanza starts (verses are 12.5 pt apart). */
-const STANZA_GAP = 18;
-/** Page numbers sit above this baseline. */
-const PAGE_NUMBER_Y = 560;
-/** Verses start at the left margin; header lines further right are a dedication. */
-const INDENTED_X = 100;
-/** A verse is never longer than this; a longer line is prose (a paragraph). */
-export const LONGEST_VERSE = 60;
+/** The texts of each part of the book, by the part's heading. */
+export type CanonicalBook = ReadonlyMap<string, readonly CanonicalText[]>;
 
-const isNumber = (text: string): boolean => /^\d+$/.test(text.trim());
+/** A verse is never longer than this; a longer line is prose (a paragraph). */
+export const LONGEST_VERSE = 90;
+
 const CALL = /\[\^(\d+)\]/g;
 
 /** The numbers of the notes a piece of text calls, in reading order. */
@@ -79,150 +53,166 @@ function withoutCalls(text: string): string {
   return text.replace(CALL, '').trim();
 }
 
-function boldShare(pieces: readonly PdfItem[]): number {
-  const length = (each: readonly PdfItem[]): number =>
-    each.reduce((sum, piece) => sum + piece.text.trim().length, 0);
-  const total = length(pieces);
-  return total === 0 ? 0 : length(pieces.filter((piece) => piece.bold)) / total;
+function decodeXml(text: string): string {
+  return text
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex: string) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, dec: string) => String.fromCodePoint(parseInt(dec, 10)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
 }
 
-/** The lines of the text column of a page, top to bottom, with note calls as `[^n]`. */
-export function textLines(page: PdfPage): TextLine[] {
-  const pieces = page.items
-    .filter((item) => item.text !== '')
-    .filter(
-      (item) => item.size >= BODY_SIZE || (item.size >= NOTE_NUMBER_SIZE && item.size < CALL_SIZE),
-    )
-    .map((item) => ({ ...item, baseline: item.size >= BODY_SIZE ? item.y : item.y - CALL_RISE }))
-    .sort((a, b) => b.baseline - a.baseline || a.x - b.x);
-  const lines: { baseline: number; pieces: typeof pieces }[] = [];
-  for (const piece of pieces) {
-    const line = lines.find((each) => Math.abs(each.baseline - piece.baseline) < SAME_LINE);
-    if (line === undefined) {
-      lines.push({ baseline: piece.baseline, pieces: [piece] });
-    } else {
-      line.pieces.push(piece);
-    }
-  }
-  return lines
-    .map(({ baseline, pieces: linePieces }) => {
-      const ordered = [...linePieces].sort((a, b) => a.x - b.x);
-      const words = ordered.filter((piece) => piece.size >= BODY_SIZE);
-      const text = ordered
-        .map((piece) =>
-          piece.size < CALL_SIZE && isNumber(piece.text) ? `[^${piece.text.trim()}]` : piece.text,
-        )
-        .join('')
-        .replace(/\s+/g, ' ')
-        .trim();
-      return {
-        text,
-        x: words[0]?.x ?? ordered[0]?.x ?? 0,
-        y: baseline,
-        // Most of the line, not all of it: the first letter of a title is sometimes regular.
-        bold: boldShare(words) > 0.5,
-      };
+/** The text of a run of Word XML: text, line breaks, tabs and footnote calls, in order. */
+function runText(xml: string): string {
+  const pieces = xml.matchAll(
+    /<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:br\/>|<w:tab\/>|<w:footnoteReference w:id="(\d+)"\/>/g,
+  );
+  return [...pieces]
+    .map(([piece, text, note]) => {
+      if (note !== undefined) {
+        return `[^${note}]`;
+      }
+      if (piece === '<w:br/>') {
+        return '\n';
+      }
+      if (piece === '<w:tab/>') {
+        return ' ';
+      }
+      return decodeXml(text ?? '');
     })
-    .filter((line) => withoutCalls(line.text) !== '' || callsIn(line.text).length > 0);
+    .join('');
 }
 
-/** The footnotes of a page, by number: a 6 pt number followed by 9 pt lines of text. */
-export function pageNotes(page: PdfPage): Map<number, string> {
-  const pieces = page.items
-    .filter((item) => item.text !== '' && item.size < BODY_SIZE)
-    .filter((item) => !(item.y > PAGE_NUMBER_Y && isNumber(item.text)))
-    // Note numbers, and the note text with its spaces (italics are separate pieces).
-    .filter((item) => (item.size < NOTE_NUMBER_SIZE ? isNumber(item.text) : item.size >= CALL_SIZE))
-    .sort((a, b) => b.y - a.y || a.x - b.x);
-  const notes = new Map<number, string>();
-  let current: number | null = null;
-  let lastY: number | null = null;
-  for (const piece of pieces) {
-    if (piece.size < NOTE_NUMBER_SIZE) {
-      current = Number(piece.text.trim());
-      notes.set(current, '');
-      lastY = null;
-      continue;
-    }
-    if (current === null) {
-      continue;
-    }
-    const sameLine = lastY !== null && Math.abs(lastY - piece.y) < SAME_LINE;
-    const text = notes.get(current) ?? '';
-    notes.set(current, text === '' || sameLine ? text + piece.text : `${text} ${piece.text}`);
-    lastY = piece.y;
-  }
-  return new Map([...notes].map(([number, text]) => [number, text.replace(/\s+/g, ' ').trim()]));
+/** Style ids mapped to their names ("Ttulo2" → "heading 2"), from `word/styles.xml`. */
+export function styleNames(stylesXml: string): Map<string, string> {
+  return new Map(
+    [
+      ...stylesXml.matchAll(/<w:style\b[^>]*w:styleId="([^"]+)"[^>]*>\s*<w:name w:val="([^"]+)"/g),
+    ].map(([, id = '', name = '']) => [id, name]),
+  );
+}
+
+/** The paragraphs of `word/document.xml`, in order. */
+export function docxParagraphs(
+  documentXml: string,
+  styles: ReadonlyMap<string, string>,
+): DocxParagraph[] {
+  const body = documentXml.slice(documentXml.indexOf('<w:body>'));
+  return [...body.matchAll(/<w:p\b[^>]*?(?:\/>|>([\s\S]*?)<\/w:p>)/g)].map(([, xml = '']) => {
+    const properties = /<w:pPr>([\s\S]*?)<\/w:pPr>/.exec(xml)?.[1] ?? '';
+    const styleId = /<w:pStyle w:val="([^"]+)"/.exec(properties)?.[1] ?? '';
+    const alignment = /<w:jc w:val="([^"]+)"/.exec(properties)?.[1];
+    return {
+      style: styles.get(styleId) ?? styleId,
+      aligned: alignment === 'right' || alignment === 'center',
+      text: runText(xml.replace(/<w:pPr>[\s\S]*?<\/w:pPr>/, '')),
+    };
+  });
+}
+
+/** The footnotes of `word/footnotes.xml`, by number; Word's separators are left out. */
+export function docxFootnotes(footnotesXml: string): Map<number, string> {
+  return new Map(
+    [...footnotesXml.matchAll(/<w:footnote\b([^>]*)>([\s\S]*?)<\/w:footnote>/g)]
+      .filter(([, attributes = '']) => !attributes.includes('w:type='))
+      .map(([, attributes = '', xml = '']) => [
+        Number(/w:id="(\d+)"/.exec(attributes)?.[1]),
+        [...xml.matchAll(/<w:p\b[\s\S]*?<\/w:p>/g)]
+          .map(([paragraphXml]) => runText(paragraphXml))
+          .join(' ')
+          .replace(/\s+/g, ' ')
+          .trim(),
+      ]),
+  );
 }
 
 interface Draft {
   title: string;
-  page: number;
   headerCalls: number[];
   dedication: string[];
   stanzas: string[][];
+  /** Still reading the lines between the title and the first verse. */
   inHeader: boolean;
-  lastY: number | null;
-  lastPage: number;
+  /** The last paragraph was empty, so the next verse starts a stanza. */
+  afterBreak: boolean;
 }
 
-/** Splits consecutive pages into texts, each starting at a bold title. */
-export function splitCanonical(pages: readonly PdfPage[]): CanonicalText[] {
-  const drafts: Draft[] = [];
-  const notes = new Map<number, string>();
-  for (const page of pages) {
-    for (const [number, text] of pageNotes(page)) {
-      notes.set(number, text);
+/**
+ * Splits the paragraphs into the book's parts ("heading 1") and texts ("heading 2"). Other
+ * headings, such as the table of contents, end the current text.
+ */
+export function splitDocx(
+  paragraphs: readonly DocxParagraph[],
+  notes: ReadonlyMap<number, string>,
+): CanonicalBook {
+  const parts = new Map<string, Draft[]>();
+  let part: Draft[] | undefined;
+  let draft: Draft | undefined;
+  for (const paragraph of paragraphs) {
+    const text = paragraph.text.trim();
+    if (paragraph.style === 'heading 1') {
+      part = [];
+      parts.set(withoutCalls(text), part);
+      draft = undefined;
+      continue;
     }
-    for (const line of textLines(page)) {
-      if (line.bold) {
-        drafts.push({
-          title: withoutCalls(line.text),
-          page: page.number,
-          headerCalls: callsIn(line.text),
-          dedication: [],
-          stanzas: [],
-          inHeader: true,
-          lastY: line.y,
-          lastPage: page.number,
-        });
-        continue;
-      }
-      const draft = drafts.at(-1);
-      if (draft === undefined) {
-        continue;
-      }
-      if (draft.inHeader && (line.x > INDENTED_X || line.text.startsWith('('))) {
-        draft.dedication.push(withoutCalls(line.text));
-        draft.headerCalls.push(...callsIn(line.text));
-        draft.lastY = line.y;
-        continue;
-      }
-      draft.inHeader = false;
-      const samePage = draft.lastPage === page.number;
-      const newStanza =
-        draft.stanzas.length === 0 ||
-        (samePage && draft.lastY !== null && draft.lastY - line.y > STANZA_GAP);
-      if (newStanza) {
-        draft.stanzas.push([line.text]);
-      } else {
-        draft.stanzas.at(-1)?.push(line.text);
-      }
-      draft.lastY = line.y;
-      draft.lastPage = page.number;
+    if (paragraph.style === 'heading 2') {
+      draft = {
+        title: withoutCalls(text),
+        headerCalls: callsIn(text),
+        dedication: [],
+        stanzas: [],
+        inHeader: true,
+        afterBreak: true,
+      };
+      part?.push(draft);
+      continue;
     }
+    const style = paragraph.style.toLowerCase();
+    if (style.startsWith('heading') || style.startsWith('toc')) {
+      draft = undefined;
+      continue;
+    }
+    if (draft === undefined) {
+      continue;
+    }
+    if (text === '') {
+      draft.afterBreak = true;
+      continue;
+    }
+    if (draft.inHeader && (paragraph.aligned || text.startsWith('('))) {
+      draft.dedication.push(withoutCalls(text));
+      draft.headerCalls.push(...callsIn(text));
+      continue;
+    }
+    draft.inHeader = false;
+    const verses = paragraph.text
+      .split('\n')
+      .map((verse) => verse.trimEnd())
+      .filter((verse) => verse.trim() !== '');
+    if (draft.afterBreak || draft.stanzas.length === 0) {
+      draft.stanzas.push([]);
+    }
+    draft.stanzas.at(-1)?.push(...verses);
+    draft.afterBreak = false;
   }
-  return drafts.map((draft) => {
-    const calls = [...draft.headerCalls, ...draft.stanzas.flat().flatMap(callsIn)];
-    return {
-      title: draft.title,
-      page: draft.page,
-      headerCalls: draft.headerCalls,
-      dedication: draft.dedication.length === 0 ? null : draft.dedication.join(' '),
-      stanzas: draft.stanzas,
-      notes: new Map(calls.map((number) => [number, notes.get(number) ?? ''])),
-    };
-  });
+  return new Map(
+    [...parts].map(([heading, drafts]) => [
+      heading,
+      drafts.map((each) => {
+        const calls = [...each.headerCalls, ...each.stanzas.flat().flatMap(callsIn)];
+        return {
+          title: each.title,
+          headerCalls: each.headerCalls,
+          dedication: each.dedication.length === 0 ? null : each.dedication.join(' '),
+          stanzas: each.stanzas.filter((stanza) => stanza.length > 0),
+          notes: new Map(calls.map((number) => [number, notes.get(number) ?? ''])),
+        };
+      }),
+    ]),
+  );
 }
 
 /** Whether the text is set in verses; a paragraph of prose has lines longer than any verse. */

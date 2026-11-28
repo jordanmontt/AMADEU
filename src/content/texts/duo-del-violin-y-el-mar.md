@@ -1,15 +1,13 @@
 ---
 title: Dúo del violín y el mar
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 130
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "32"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Vámonos, amor mío.

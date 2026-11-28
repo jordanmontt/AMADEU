@@ -2,30 +2,33 @@
 title: Naturaleza muerta con juglar
 work: sangre-y-sueno
 section: cancionero-1981
-order: 260
+order: 250
 kind: song
+notes: "[^1]: Sin altibajas en las futuras ediciones."
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "63"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
-Sobre los reflejos del jacarandá
-navega un dragón, se esconde un puñal.
+Sobre los reflejos del Jacarandá [^1]
+navega un Dragón
+se esconde un Puñal
 El río parece un sagrado ritual
-que desemboca en mi voz.
-Cada palabra resuena fatal
-en mi vasija de amor.
-Cada sonido me hiere al brotar
-como diciéndome adiós.
+que desemboca en mi voz
 
-El cielo se viste de anhelo nupcial,
-como un huracán, como un girasol.
-La lluvia congrega su pena mortal
-y desemboca en mi voz.
 Cada palabra resuena fatal
-en mi vasija de amor.
+en mi vasija de Amor
 Cada sonido me hiere al brotar
-como diciéndome adiós.
+como diciéndome Adiós
+
+El cielo se viste de anhelo nupcial
+Como un Huracán
+Como un Girasol
+La lluvia congrega su pena mortal
+y desemboca en mi voz
+
+Cada palabra resuena fatal
+en mi vasija de Amor
+Cada sonido me hiere al brotar
+como diciéndome Adiós…

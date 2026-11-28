@@ -1,30 +1,27 @@
-# The canonical edition of Sangre y Sueño (ADR 0057): its sections, its order and its texts.
-# Source: "Texto canonico - Sangre y Sueño 2027.pdf", in the project's Requerimientos folder.
+# The canonical edition of Sangre y Sueño (ADR 0057, ADR 0060): its sections, its order and
+# its texts. Source: "000 Sangre y Sueño 2027.docx", the corrected text sent by the editor,
+# Oscar Jordán Arandia, in the project's Requerimientos folder.
 #
 # Each entry is a text of the edition, in book order:
-# - printed: the title as the PDF prints it (the import checks it, so the mapping cannot drift);
+# - printed: the title as the document writes it (the import checks it, so the mapping
+#   cannot drift);
 # - id: the archive's permanent id; a new file is created when none exists;
-# - title: the title to use when the printed one has an obvious misprint;
-# - altTitles: the titles of the same text in other editions, read from the editor's notes;
-# - review: a doubt for the Foundation, shown in the pending tasks;
-# - skip: why the text cannot be imported yet (the PDF has no verses for it).
-#
-# A text set as prose (paragraphs instead of verses) keeps its current verses from Tomo I and
-# stays provisional; only its title, section and order change.
-pdf: ../Requerimientos/Texto canonico - Sangre y Sueño 2027.pdf
+# - title: the title to use when the written one has an obvious misprint;
+# - altTitles: the titles of the same text in other editions, from the editor's notes;
+# - review: a doubt for the Foundation, shown in the pending tasks.
+document: ../Requerimientos/000 Sangre y Sueño 2027.docx
 work: sangre-y-sueno
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: '2027'
 # Texts of these sections not placed below make the import fail.
 replaces: [cancionero]
+# Texts an import of the earlier PDF draft created, and the corrected edition dropped.
+removed:
+  encuentros: no está en el texto corregido (2026-11-28)
 sections:
   - id: cancionero-1981
-    title: Sangre y sueño 1981
-    slug: sangre-y-sueno-1981
-    description: Libro de canciones, edición 1981
-    firstPage: 4
-    lastPage: 48
+    heading: Sangre y sueño 1981
     texts:
       - printed: Poética
         id: poetica
@@ -33,30 +30,23 @@ sections:
         id: el-canto-que-va-brotando-desde-el-arbol-del-amor
         altTitles:
           - title: El canto que va brotando desde el árbol del amor
-            source: Ediciones de 1994 y 2013
+            source: Ediciones de 1995 y 2013
       - printed: Hija mía
         id: sangre-de-mi-propia-sangre
-        altTitles: [{ title: Sangre de mi propia sangre, source: Ediciones de 1994 y 2013 }]
+        altTitles: [{ title: Sangre de mi propia sangre, source: Ediciones de 1995 y 2013 }]
       - printed: Alcalde de la Canción
         id: alcalde-de-la-cancion
       - printed: Luna Andina
         id: la-enamorada-del-sol
-        altTitles: [{ title: La enamorada del sol, source: Ediciones de 1994 y 2013 }]
+        altTitles: [{ title: La enamorada del sol, source: Ediciones de 1995 y 2013 }]
       - printed: Ayer nomas
         id: ayer-nomas
         title: Ayer nomás
       - printed: Niñez
         id: aquel-antiguo-deseo-de-llorar
-        altTitles: [{ title: Aquel antiguo deseo de llorar, source: Ediciones de 1994 y 2013 }]
+        altTitles: [{ title: Aquel antiguo deseo de llorar, source: Ediciones de 1995 y 2013 }]
       - printed: Nuestra Señora de La Paz
         id: nuestra-senora-de-la-paz
-      - printed: Encuentros
-        id: encuentros
-        altTitles: [{ title: Manos del alba, source: Ediciones posteriores }]
-        review: >-
-          «Encuentros» está en el texto canónico, pero no en su tabla de contenido ni en la
-          numeración de las canciones de 1981. Confirmar que forma parte del libro y si es un poema
-          o una canción.
       - printed: Navigari neccesse est, vivire non neccesse
         id: navigari-neccesse-est-vivire-non-neccesse
       - printed: Mis hermanos
@@ -67,76 +57,86 @@ sections:
         altTitles: [{ title: Tristeza a orillas del crepúsculo, source: Ediciones posteriores }]
       - printed: La clara melodía del amor
         id: la-clara-melodia-del-amor
-      - printed: Cordillera de Real
+      - printed: Cordillera Real
         id: cordillera-de-los-andes
-        title: Cordillera Real
-        altTitles: [{ title: Cordillera de los Andes, source: Ediciones de 1994 y 2013 }]
+        altTitles: [{ title: Cordillera de los Andes, source: Ediciones de 1995 y 2013 }]
       - printed: Los decretos del amor
         id: los-decretos-del-amor
       - printed: Árbol de fuego
         id: arbol-que-nace-de-ti
-        altTitles: [{ title: Árbol que nace de ti, source: Ediciones de 1994 y 2013 }]
+        altTitles: [{ title: Árbol que nace de ti, source: Ediciones de 1995 y 2013 }]
       - printed: Persistiré
         id: persistire
       - printed: Quiero decir que faltas
         id: quiero-decir-que-faltas
       - printed: Vacilando entre intuición y claridad
-        skip: el texto canónico tiene solo el título
+        id: vacilando-entre-intuicion-y-claridad
       - printed: No pudo ser
         id: no-pudo-ser
       - printed: Sangre y sueño
         id: sangre-y-sueno-cancion
       - printed: Distancias
-        skip: el texto canónico tiene solo el título
+        id: distancias
       - printed: Titicaca
         id: titicaca
+        altTitles: [{ title: Lago Sagrado, source: Disco Sangre y Sueño (1984) }]
       - printed: Canción serena para esposos hechizados
         id: cancion-serena-para-esposos-hechizados
-      - printed: Son tigres de papel
+      - printed: Nunca
         id: son-tigres-de-papel
+        altTitles: [{ title: Son tigres de papel, source: Ediciones de 1995 y 2013 }]
       - printed: Naturaleza muerta con juglar
         id: naturaleza-muerta-con-juglar
-      - printed: Tengo miedo del encuentro con mi propio corazón
+      - printed: Tengo miedo
         id: tengo-miedo-del-encuentro-con-mi-propio-corazon
-      - printed: Juglar amador
+        altTitles:
+          - title: Tengo miedo del encuentro con mi propio corazón
+            source: Ediciones de 1995 y 2013
+      - printed: El camino de tu boca
         id: juglar-amador
-      - printed: Por el duro camino de la libertad
+        altTitles: [{ title: Juglar amador, source: Ediciones de 1995 y 2013 }]
+      - printed: No hay más que decir
         id: por-el-duro-camino-de-la-libertad
-      - printed: El recinto sagrado de tu soledad
+        altTitles: [{ title: Por el duro camino de la libertad, source: Ediciones de 1995 y 2013 }]
+      - printed: Canción para encontrar a Sylvia
         id: el-recinto-sagrado-de-tu-soledad
+        altTitles: [{ title: El recinto sagrado de tu soledad, source: Ediciones de 1995 y 2013 }]
       - printed: El albañil
         id: el-albanil
-      - printed: Mujer
+      - printed: Compañera
         id: mujer
-      - printed: La Casa de la Libertad
+        altTitles: [{ title: Mujer, source: Ediciones de 1995 y 2013 }]
+      - printed: Naturaleza gitana
         id: la-casa-de-la-libertad
+        altTitles: [{ title: La Casa de la Libertad, source: Ediciones de 1995 y 2013 }]
       - printed: Balada del amor imposible
         id: balada-del-amor-imposible
       - printed: Patria
-        skip: el texto canónico está en prosa y no hay otra versión en verso
-      - printed: El más tierno esplendor
+        id: patria
+      - printed: Ciudad del más tierno esplendor
         id: el-mas-tierno-esplendor
+        altTitles: [{ title: El más tierno esplendor, source: Ediciones de 1995 y 2013 }]
       - printed: El cacique de la soledad
         id: el-cacique-de-la-soledad
-      - printed: Porque hoy me agredió la terrible visión
+      - printed: La espada de la paz
         id: porque-hoy-me-agredio-la-terrible-vision
+        altTitles:
+          - title: Porque hoy me agredió la terrible visión
+            source: Ediciones de 1995 y 2013
       - printed: Salva tu forma de ser
         id: salva-tu-forma-de-ser
       - printed: Prisionero del amor
         id: prisionero-del-amor
-      - printed: En nombre del amor
+      - printed: La suerte está echada
         id: en-nombre-del-amor
-  - id: cancionero-1994
-    title: Sangre y sueño 1994
-    slug: sangre-y-sueno-1994
-    description: Poemas de las ediciones 1994 y 2013
-    firstPage: 50
-    lastPage: 82
+        altTitles: [{ title: En nombre del amor, source: Ediciones de 1995 y 2013 }]
+  - id: cancionero-1995
+    heading: Sangre y sueño 1995
     texts:
       - { printed: Altiplano, id: altiplano }
       - { printed: Amasar el viejo pan con nueva harina, id: amasar-el-viejo-pan-con-nueva-harina }
       - { printed: América, id: america }
-      - { printed: Amiga mia, id: amiga-mia, title: Amiga mía }
+      - { printed: Amiga mía, id: amiga-mia }
       - { printed: Árbol de fuego y de sangre, id: arbol-de-fuego-y-de-sangre }
       - printed: Balada de la doncella, el ruiseñor y la fuente
         id: balada-de-la-doncella-el-ruisenor-y-la-fuente
@@ -146,11 +146,7 @@ sections:
       - { printed: Carta a Rafael, id: carta-a-rafael }
       - { printed: Claro de luna, id: claro-de-luna }
       - { printed: Diosa terrestre, id: diosa-terrestre }
-      - {
-          printed: Duo del violín y el mar,
-          id: duo-del-violin-y-el-mar,
-          title: Dúo del violín y el mar,
-        }
+      - { printed: Dúo del violín y el mar, id: duo-del-violin-y-el-mar }
       - { printed: El reino verdadero, id: el-reino-verdadero }
       - { printed: En la melodía de un viejo cantor, id: en-la-melodia-de-un-viejo-cantor }
       - { printed: En blancos nichos de cal, id: en-blancos-nichos-de-cal }
@@ -173,8 +169,6 @@ sections:
       - { printed: Teoría de tu nombre, id: teoria-de-tu-nombre }
       - { printed: Todo y siempre, id: todo-y-siempre }
       - { printed: Tristeza a orillas del mar, id: tristeza-a-orillas-del-mar }
-      - printed: Tu has nacido para ser mujer
-        id: tu-has-nacido-para-ser-mujer
-        title: Tú has nacido para ser mujer
+      - { printed: Tú has nacido para ser mujer, id: tu-has-nacido-para-ser-mujer }
       - { printed: Ya que la vida es así, id: ya-que-la-vida-es-asi }
       - { printed: Una simple declaración de amor, id: una-simple-declaracion-de-amor }

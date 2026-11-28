@@ -2,10 +2,10 @@
 title: Árbol de fuego
 altTitles:
   - title: Árbol que nace de ti
-    source: Ediciones de 1994 y 2013
+    source: Ediciones de 1995 y 2013
 work: sangre-y-sueno
 section: cancionero-1981
-order: 160
+order: 150
 kind: song
 notes: |-
   [^1]: En las futuras ediciones se titula “Árbol que nace de ti”
@@ -22,7 +22,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "23"
 provisional: false
 rights: cleared
 ---
@@ -48,7 +47,7 @@ De alas blancas
 Mi silencio intenso y largo[^5]
 vuelve a remontarse a ti
 
-El viejo manantial
+ El viejo manantial
 brilla como un puñal
 Siento una herida invisible que se agranda[^6]
 Desde la soledad

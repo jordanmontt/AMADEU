@@ -1,15 +1,13 @@
 ---
 title: Tristeza a orillas del mar
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 310
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "91"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Para que me escuches mis palabras tiemblan
@@ -25,4 +23,4 @@ Déjalas callar, déjalas gemir, déjalas amar.
 Mis palabras huyen de un alma feroz
 roca de ansiedad, de miga de pan, y soledad.
 Mi angustia las llena de tristeza atroz.
-de lluvia de mar, de miga de pan y soledad.
+De lluvia de mar, de miga de pan y soledad.

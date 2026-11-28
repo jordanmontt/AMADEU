@@ -5,7 +5,7 @@ altTitles:
     source: Ediciones posteriores
 work: sangre-y-sueno
 section: cancionero-1981
-order: 120
+order: 110
 kind: song
 dedication: (Para guitarra sola en el Montículo)
 notes: |-
@@ -23,7 +23,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "18"
 provisional: false
 rights: cleared
 ---

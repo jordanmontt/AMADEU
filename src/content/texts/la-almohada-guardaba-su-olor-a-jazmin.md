@@ -1,15 +1,13 @@
 ---
 title: La almohada guardaba su olor a jazmín
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 220
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "53"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Esta es la historia de un día
@@ -23,7 +21,7 @@ Yo le pedí que acercará
 dos vasos de vino y un poco de pan.
 
 La noche abrió su ventana azul,
-pero no quizo dormir.
+pero no quiso dormir.
 A la mañana siguiente
 la muerte no quiso quedarse a morir.
 A la mañana siguiente

@@ -1,19 +1,17 @@
 ---
 title: Teoría de tu nombre
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 290
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "88"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Voy a tejer una dulce melodía
-que hable de tí como si fuera a morir.
+que hable de ti como si fuera a morir.
 Escucha amor, mi guitarra está sangrando.
 Ella dirá lo que tengo que decir.
 

@@ -1,15 +1,13 @@
 ---
 title: Diosa terrestre
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 120
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "31"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Si vino de Macondo no lo sé.
@@ -22,7 +20,7 @@ Venus silvestre, Venus fatal.
 Venus terrestre, Venus del mar.
 
 Si vino de Cortázar no lo sé.
-Si vino de la Iliada no lo sé.
+Si vino de la Ilíada no lo sé.
 
 Era un imán tierno y sensual,
 era infinita, era de pan.

@@ -2,7 +2,7 @@
 title: Persistiré
 work: sangre-y-sueno
 section: cancionero-1981
-order: 170
+order: 160
 kind: song
 notes: |-
   [^1]: “abra tu magia y te haga enloquecer.”
@@ -13,7 +13,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "24"
 provisional: false
 rights: cleared
 ---

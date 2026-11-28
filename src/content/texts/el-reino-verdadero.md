@@ -1,15 +1,13 @@
 ---
 title: El reino verdadero
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 140
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "35"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 primaryRecording: el-reino-verdadero-casera
 rights: cleared
 ---
@@ -35,10 +33,11 @@ El verdadero ateo no es el que se olvida de Dios
 El verdadero ateo es el que se olvida del hombre.
 Se encierra en su egoísmo, le falta el horizonte,
 el árbol, la raíz, la causa, el hacia dónde.
+
 Si el hombre encuentra al hombre encuentra el horizonte
 la causa, la raíz, y siempre sabe a dónde.
 El cosmos lo alimenta como al trigal fecundo.
 Aquí crece y se extiende, humanizando el mundo.
 
-Descrucifica al Cristo, destruye los maderos
+Descrucifica al Cristo, destruye los maderos,
 y crea aquí en la tierra el reino verdadero.

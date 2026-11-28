@@ -1,16 +1,14 @@
 ---
 title: En la melodía de un viejo cantor
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 150
 kind: song
-dedication: Para Aquiles Nazoa
+notes: "[^1]: En la edición de 2013 este poema aparece dedicado al poeta venezolano Aquiles Nazoa"
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "37"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Yo lo vi.
@@ -18,12 +16,12 @@ Era un poeta triste frente al mar
 que lloraba o que quizás
 buscaba un barquito de leche y de pan.
 
-El nació
+Él nació
 en un pobre mundo de papel,
 de acuarelas y pincel,
 en casa de almendras pintada también.
 
-Yo lo ví.
+Yo lo vi.
 Era Aquiles sólo frente al mar.
 Era un poeta triste que al soñar
 vio a su niña muerta en un balcón

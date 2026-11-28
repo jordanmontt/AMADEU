@@ -1,15 +1,17 @@
 /**
- * The canonical edition import (ADR 0057): how a page of the PDF becomes a text with its
- * stanzas and notes, and how the manifest applies it to the archive's texts (RF-58, RF-59).
+ * The canonical edition import (ADR 0057, ADR 0060): how the editor's Word document becomes
+ * texts with their stanzas and notes, and how the manifest applies them to the archive's
+ * texts (RF-21, RF-58, RF-59).
  */
 import { describe, expect, it } from 'vitest';
 import {
   type CanonicalText,
-  type PdfItem,
-  type PdfPage,
   bodyAndNotes,
+  docxFootnotes,
+  docxParagraphs,
   isInVerses,
-  splitCanonical,
+  splitDocx,
+  styleNames,
 } from '../../scripts/lib/canonical';
 import {
   type ExistingText,
@@ -18,116 +20,88 @@ import {
 } from '../../scripts/lib/import-canonical';
 import { textSchema } from '../../src/lib/content/schemas';
 
-/** A verse line at 10 pt; `{ call }` pieces are 6.5 pt note calls raised 2.5 pt. */
-function line(y: number, ...pieces: (string | { call: number })[]): PdfItem[] {
-  let x = 34;
-  return pieces.map((piece) => {
-    const item =
-      typeof piece === 'string'
-        ? { text: piece, x, y, size: 10, bold: false }
-        : { text: String(piece.call), x, y: y + 2.5, size: 6.5, bold: false };
-    x += item.text.length * 5;
-    return item;
-  });
+/** A paragraph of Word XML: a style id, an alignment, and runs of text, breaks and calls. */
+function paragraph(
+  runs: (string | { note: number } | { break: true })[],
+  { style, align }: { style?: string; align?: string } = {},
+): string {
+  const properties = [
+    style === undefined ? '' : `<w:pStyle w:val="${style}"/>`,
+    align === undefined ? '' : `<w:jc w:val="${align}"/>`,
+  ].join('');
+  const content = runs
+    .map((run) => {
+      if (typeof run === 'object' && 'break' in run) {
+        return '<w:r><w:br/></w:r>';
+      }
+      if (typeof run === 'string') {
+        return `<w:r><w:t xml:space="preserve">${run}</w:t></w:r>`;
+      }
+      return `<w:r><w:footnoteReference w:id="${String(run.note)}"/></w:r>`;
+    })
+    .join('');
+  return `<w:p><w:pPr>${properties}</w:pPr>${content}</w:p>`;
 }
 
-const title = (y: number, text: string, call?: number): PdfItem[] => [
-  { text, x: 34, y, size: 10, bold: true },
-  ...(call === undefined
-    ? []
-    : [{ text: String(call), x: 120, y: y + 2.5, size: 6.5, bold: true }]),
-];
+const STYLES =
+  '<w:styles><w:style w:type="paragraph" w:styleId="Ttulo1"><w:name w:val="heading 1"/></w:style>' +
+  '<w:style w:type="paragraph" w:styleId="Ttulo2"><w:name w:val="heading 2"/></w:style>' +
+  '<w:style w:type="paragraph" w:styleId="TtuloTDC"><w:name w:val="TOC Heading"/></w:style></w:styles>';
 
-const note = (y: number, number: number, ...texts: string[]): PdfItem[] => [
-  { text: String(number), x: 34, y, size: 6, bold: false },
-  ...texts.map((text, index) => ({ text, x: 42, y: y - 2 - index * 11, size: 9, bold: false })),
-];
+const DOCUMENT = `<w:document><w:body>${[
+  paragraph(['Introducción'], { style: 'Ttulo1' }),
+  paragraph(['Sangre y sueño 1981'], { style: 'Ttulo1' }),
+  paragraph(['Alcalde de la Canción', { note: 13 }], { style: 'Ttulo2' }),
+  paragraph(['Para Guillermo Bedregal'], { align: 'right' }),
+  paragraph(['El Gremio de los Juglares', { note: 14 }]),
+  paragraph(['me ha nombrado Fundador']),
+  paragraph([]),
+  paragraph(['Me nombran solemnemente', { break: true }, '  Alcalde &amp; juglar']),
+  paragraph(['Tabla de contenido'], { style: 'TtuloTDC' }),
+  paragraph(['Esto no es un verso']),
+].join('')}</w:body></w:document>`;
 
-const pageNumber = (number: number): PdfItem => ({
-  text: String(number),
-  x: 461,
-  y: 569,
-  size: 9,
-  bold: false,
-});
+const FOOTNOTES =
+  '<w:footnotes><w:footnote w:type="separator" w:id="-1"><w:p><w:r><w:t>—</w:t></w:r></w:p></w:footnote>' +
+  '<w:footnote w:id="13"><w:p><w:r><w:footnoteRef/></w:r><w:r><w:t xml:space="preserve"> Primera de las canciones</w:t></w:r></w:p>' +
+  '<w:p><w:r><w:t>en 1995.</w:t></w:r></w:p></w:footnote>' +
+  '<w:footnote w:id="14"><w:p><w:r><w:t>Se eliminan las altibajas. Cfr. nota 13</w:t></w:r></w:p></w:footnote></w:footnotes>';
 
-const alcalde: PdfPage = {
-  number: 8,
-  items: [
-    pageNumber(8),
-    ...title(557, 'Alcalde de la Canción', 13),
-    { text: 'Para Guillermo Bedregal', x: 329, y: 539, size: 10, bold: false },
-    ...line(526, 'El Gremio de los Juglares', { call: 14 }),
-    ...line(514, 'me ha nombrado Fundador'),
-    ...line(489, 'Me nombran solemnemente'),
-    ...note(
-      100,
-      13,
-      'Primera de las canciones en las ediciones de 1994 y 2013,',
-      'por orden alfabético.',
-    ),
-    ...note(80, 14, 'En 1994 se eliminan las altibajas. Cfr. nota 13'),
-  ],
-};
-const continuation: PdfPage = {
-  number: 9,
-  items: [pageNumber(9), ...line(557, 'Alcalde de la Canción'), ...line(545, 'del corazón')],
-};
+function book(): ReadonlyMap<string, readonly CanonicalText[]> {
+  return splitDocx(docxParagraphs(DOCUMENT, styleNames(STYLES)), docxFootnotes(FOOTNOTES));
+}
 
-function firstText(pages: PdfPage[]): CanonicalText {
-  const [text] = splitCanonical(pages);
+function firstText(): CanonicalText {
+  const [text] = book().get('Sangre y sueño 1981') ?? [];
   if (text === undefined) {
     throw new Error('no text');
   }
   return text;
 }
 
-describe('splitCanonical', () => {
-  it('reads the title, dedication, stanzas, note calls and notes of a text (RF-58)', () => {
-    const [text] = splitCanonical([alcalde]);
+describe('splitDocx', () => {
+  it('reads the parts, title, dedication, stanzas, note calls and notes (RF-58)', () => {
+    const text = firstText();
 
-    expect(text?.title).toBe('Alcalde de la Canción');
-    expect(text?.page).toBe(8);
-    expect(text?.dedication).toBe('Para Guillermo Bedregal');
-    expect(text?.headerCalls).toEqual([13]);
-    expect(text?.stanzas).toEqual([
+    expect([...book().keys()]).toEqual(['Introducción', 'Sangre y sueño 1981']);
+    expect(text.title).toBe('Alcalde de la Canción');
+    expect(text.dedication).toBe('Para Guillermo Bedregal');
+    expect(text.headerCalls).toEqual([13]);
+    expect(text.stanzas).toEqual([
       ['El Gremio de los Juglares[^14]', 'me ha nombrado Fundador'],
-      ['Me nombran solemnemente'],
+      ['Me nombran solemnemente', '  Alcalde & juglar'],
     ]);
-    expect(text?.notes.get(13)).toBe(
-      'Primera de las canciones en las ediciones de 1994 y 2013, por orden alfabético.',
-    );
+    expect(text.notes.get(13)).toBe('Primera de las canciones en 1995.');
   });
 
-  it('continues a text on the next page without starting a new stanza', () => {
-    const [text, ...others] = splitCanonical([alcalde, continuation]);
-
-    expect(others).toEqual([]);
-    expect(text?.stanzas.at(-1)).toEqual([
-      'Me nombran solemnemente',
-      'Alcalde de la Canción',
-      'del corazón',
-    ]);
-  });
-
-  it('starts a new text at each title, even when its first letter is not bold', () => {
-    const page: PdfPage = {
-      number: 4,
-      items: [
-        { text: 'P', x: 34, y: 557, size: 10, bold: false },
-        { text: 'oética', x: 40, y: 557, size: 10, bold: true },
-        ...line(539, 'El Poema no es palabras'),
-      ],
-    };
-
-    expect(splitCanonical([page]).map((text) => text.title)).toEqual(['Poética']);
+  it('ends a text at another heading, such as the table of contents', () => {
+    expect(firstText().stanzas.flat()).not.toContain('Esto no es un verso');
   });
 });
 
 describe('isInVerses', () => {
   const text = (verses: string[]): CanonicalText => ({
     title: 'T',
-    page: 1,
     headerCalls: [],
     dedication: null,
     stanzas: [verses],
@@ -136,22 +110,18 @@ describe('isInVerses', () => {
 
   it('tells verses from paragraphs of prose', () => {
     expect(isInVerses(text(['Hoy vi dos aparapitas', 'trepando tus cuestas[^3]']))).toBe(true);
-    expect(
-      isInVerses(
-        text(['Pasó algo terrible. No hay más que decir. Mi ciudad tiene miedo y quiere partir.']),
-      ),
-    ).toBe(false);
+    expect(isInVerses(text(['Pasó algo terrible. '.repeat(6)]))).toBe(false);
     expect(isInVerses(text([]))).toBe(false);
   });
 });
 
 describe('bodyAndNotes', () => {
-  it('numbers the notes from 1 in reading order, cross-references included', () => {
-    expect(bodyAndNotes(firstText([alcalde]))).toEqual({
-      body: 'El Gremio de los Juglares[^2]\nme ha nombrado Fundador\n\nMe nombran solemnemente\n',
+  it('numbers the notes from 1 in reading order, cross-references included (RF-21)', () => {
+    expect(bodyAndNotes(firstText())).toEqual({
+      body: 'El Gremio de los Juglares[^2]\nme ha nombrado Fundador\n\nMe nombran solemnemente\n  Alcalde & juglar\n',
       notes:
-        '[^1]: Primera de las canciones en las ediciones de 1994 y 2013, por orden alfabético.\n\n' +
-        '[^2]: En 1994 se eliminan las altibajas. Cfr. nota 1',
+        '[^1]: Primera de las canciones en 1995.\n\n' +
+        '[^2]: Se eliminan las altibajas. Cfr. nota 1',
     });
   });
 });
@@ -164,8 +134,7 @@ describe('planCanonical', () => {
     sections: [
       {
         id: 'cancionero-1981',
-        firstPage: 8,
-        lastPage: 9,
+        heading: 'Sangre y sueño 1981',
         texts: [
           {
             printed: 'Alcalde de la Canción',
@@ -181,16 +150,17 @@ describe('planCanonical', () => {
   };
   const prose: CanonicalText = {
     title: 'Patria',
-    page: 42,
     headerCalls: [],
     dedication: null,
     stanzas: [
-      ['Mi patria me está invadiendo con su magia impenetrable. Mi patria me está faltando.'],
+      [
+        'Mi patria me está invadiendo con su magia impenetrable. Mi patria me está faltando como el aire, siempre.',
+      ],
     ],
     notes: new Map(),
   };
   const titleOnly: CanonicalText = { ...prose, title: 'Distancias', stanzas: [] };
-  const alcaldeText = firstText([alcalde]);
+  const alcaldeText = firstText();
   const printed = new Map([['cancionero-1981', [alcaldeText, prose, titleOnly]]]);
   const existing = new Map<string, ExistingText>([
     [
@@ -238,7 +208,7 @@ describe('planCanonical', () => {
       section: 'cancionero-1981',
       order: 10,
       dedication: 'Para Guillermo Bedregal',
-      edition: { name: 'Edición conmemorativa', year: '2027', pages: '8' },
+      edition: { name: 'Edición conmemorativa', year: '2027' },
       provisional: false,
       primaryRecording: 'r-alcalde',
       review: 'Confirmar el título.',
