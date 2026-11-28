@@ -66,7 +66,7 @@ See [ADR 0040](docs/adr/0040-testing-strategy.md).
 2. Register the collection in `src/content.config.ts` and in `tests/support/load-content.ts`.
 3. Add cross-entry rules to `src/lib/content/integrity.ts`, with tests.
 4. Expose what pages need through the `Catalog`, with tests.
-5. Add the field to the Sveltia CMS configuration with a Spanish label (milestone H6).
+5. Add the field to the Sveltia CMS configuration (`public/admin/config.yml`) with a Spanish label.
 6. Update section 4 of `docs/02-technical-requirements.md` and the ER diagram in `docs/architecture.md`.
 
 ## Changing the admin panel
@@ -75,8 +75,18 @@ The admin is Sveltia CMS, configured in `public/admin/config.yml` ([ADR 0055](do
 
 - When you change a schema in `src/lib/content/schemas.ts`, change the matching collection in `config.yml`: `tests/content/admin-config.test.ts` fails until both agree.
 - After changing `config.yml`, open `http://localhost:4321/admin/index.html` with `npm run dev` running. Sveltia validates the configuration and shows any error instead of the sign-in screen.
+- Editors sign in with a username and password through Sveltia CMS Additions, a Worker on the Foundation's Cloudflare account ([`admin-login/`](admin-login/README.md), [ADR 0059](docs/adr/0059-admin-login-with-additions.md)). Their saves are commits to `main`.
 - To edit content locally, choose "Work with Local Repository" in a Chromium browser and pick this repository's folder. Sveltia edits the working copy; review the changes with `git diff` before committing.
-- Raise the pinned Sveltia version in `public/admin/index.html` on purpose, after reading its release notes.
+- Raise the pinned Sveltia version in `public/admin/index.html` on purpose, after reading its release notes. Then open the panel and check that it still shows in Spanish: `public/admin/preferences.js` relies on how Sveltia stores its settings.
+- The helper pages (`/admin/imagenes/`, `/admin/grabaciones/`, `/admin/textos/`, `/admin/pendientes/`) are ordinary Astro pages built from all content; they link to the panel with `adminEditPath()`.
+
+## Importing a new version of the canonical text
+
+The editor's Word document is imported by `scripts/import/canonical.ts` from the manifest `scripts/import/data/canonical.yml` ([ADR 0060](docs/adr/0060-canonical-edition-from-word.md)).
+
+1. Put the new `.docx` in `../Requerimientos/` and point `document:` in the manifest to it.
+2. Run `npx tsx scripts/import/canonical.ts`. It lists what it would create, replace and remove, and fails if a title of the document is not the one the manifest expects: update the manifest (`printed`, `id`, `altTitles`).
+3. Run it again with `--force` and review the texts with `git diff` before committing.
 
 ## Animating a drawing
 
@@ -94,7 +104,7 @@ Animations are handcrafted ([ADR 0051](docs/adr/0051-raster-layer-animations.md)
 - **Branches:** one branch and pull request per milestone; `main` is always deployable and protected by CI.
 - **Decisions:** a new design decision gets an ADR in `docs/adr/`; a changed decision gets a new ADR that supersedes the old one. Never delete an ADR.
 - **Browser scripts:** navigation is client-side (`<ClientRouter />`), so a page is often shown without a full load. Code that sets up a page listens to `astro:page-load`, never `DOMContentLoaded`; prefer custom elements and document-level listeners, which need no setup per page ([ADR 0049](docs/adr/0049-persistent-player-implementation.md)). Links that leave the Astro site (the admin) carry `data-astro-reload`.
-- **Dependencies:** TypeScript stays on the 6.0 line until `@astrojs/check` and `typescript-eslint` support a newer one ([ADR 0042](docs/adr/0042-code-quality-tooling.md)).
+- **Dependencies:** updated by hand, on purpose, after reading their release notes; no bot opens update pull requests ([ADR 0061](docs/adr/0061-no-automatic-dependency-updates.md)). TypeScript stays on the 6.0 line until `@astrojs/check` and `typescript-eslint` support a newer one ([ADR 0042](docs/adr/0042-code-quality-tooling.md)).
 
 ## Known tooling notes
 

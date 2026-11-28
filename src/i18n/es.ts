@@ -51,7 +51,7 @@ export const es = {
     recordingsHeading: 'Grabaciones',
     recordingUnavailable: 'Grabación no disponible en el archivo.',
     provisionalNote:
-      'Texto provisional, tomado de la edición indicada en la ficha. Será reemplazado por el texto de la edición conmemorativa.',
+      'Texto provisional, tomado de la edición indicada en la ficha. Será reemplazado por el texto de su edición definitiva.',
     dedicationLabel: 'Dedicatoria',
     /** Other titles the text was published or recorded under (RF-35). */
     altTitles: (titles: readonly { title: string; source: string }[]) =>
@@ -244,7 +244,7 @@ export const es = {
       },
       'provisional-text': {
         title: 'Textos provisionales',
-        help: 'Textos tomados del Tomo I (2012) que se reemplazarán por el texto canónico.',
+        help: 'Textos tomados de una edición anterior, que se reemplazarán por el de su edición definitiva.',
       },
       'artwork-without-inventory-code': {
         title: 'Imágenes sin código de inventario',

@@ -91,7 +91,7 @@ Every entry also has its `id` (the file name), which is not a field.
 **`texts`**:
 - Identity: `title`, `altTitles[]` (`{ title, source }`). The URL slug is derived from `title`.
 - Placement: `work` (ref works), `section` (section id within the work), `order`.
-- Content: `kind` (`poem` | `song`), the body (the verses: one verse per line, stanzas separated by a blank line), `dedication`, `notes` (notes printed with the text in its source edition), `criticalNotes` (optional Markdown written for this archive), `facsimile[]` (ref artworks).
+- Content: `kind` (`poem` | `song`), the body (the verses: one verse per line, stanzas separated by a blank line), `dedication`, `notes` (notes printed with the text in its source edition, one per paragraph as `[^n]: …`, called from a verse with `[^n]`; [ADR 0057](adr/0057-canonical-edition-import.md)), `criticalNotes` (optional Markdown written for this archive), `facsimile[]` (ref artworks).
 - Source: `edition` (`{ name, year, publisher, pages }`), `provisional` (boolean).
 - Related media: `primaryRecording` (ref recordings): which of the recordings pointing to this text is shown first. Recordings, illustrations and videos are linked from their own side (see below).
 - Rights: `rights`, `rightsHolder`, `license`. Review: `review` (see below).
@@ -192,7 +192,7 @@ Works live at the root (`/<work-slug>/`, [ADR 0038](adr/0038-works-at-root-path.
 [ADR 0037](adr/0037-permalink-by-id.md):
 
 - A slug derives from the title and **may change**. When it changes, the old URL stops existing; no slug history is kept.
-- **`/id/<id>/`** always leads to the item's current URL. Each build generates one static redirect page per item from current content (`Astro.redirect` in static output writes a `meta refresh` page), so it works on any host and inside the Android app. At deployment (H7) a Cloudflare `_redirects` file can be added for an instant HTTP redirect.
+- **`/id/<id>/`** always leads to the item's current URL. Each build generates one static redirect page per item from current content (`Astro.redirect` in static output writes a `meta refresh` page), so it works on any host and inside the Android app. On Cloudflare, the generated `_redirects` file answers them first with an instant HTTP redirect.
 - The record shows the permalink under "how to cite".
 - A slug history can be added later without rework if old URLs need preserving.
 
@@ -270,6 +270,8 @@ TypeScript scripts in `scripts/import/`, run once locally with `npx tsx scripts/
 4. **Videos** (`videos.ts`, `videos.yml`). Records only, with durations from `ffprobe`; all start as `pending` until rights are confirmed and the YouTube id is added.
 
 The result of the first import (2026-11-24): 117 texts, 83 recordings (≈ 442 MB of audio), 53 artworks (≈ 16 MB of WebP), 9 videos.
+
+5. **Canonical edition** (`canonical.ts`, `canonical.yml`; [ADR 0057](adr/0057-canonical-edition-import.md), [ADR 0060](adr/0060-canonical-edition-from-word.md)). Reads the editor's Word document (`unzip` gives its XML): "heading 1" paragraphs start the book's parts, "heading 2" its texts, an empty paragraph separates stanzas, and footnotes become the text's `notes`, renumbered from 1. The manifest maps every title to its permanent id and lists the texts the edition dropped. Without `--force` it only reports what it would change. Result (2026-11-28): 74 songs in two sections, 40 of 1981 and 34 of 1995, none provisional.
 
 ## 11. Accounts and ownership
 

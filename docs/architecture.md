@@ -193,11 +193,15 @@ Relations to filtered-out entries stay in the data; the `Catalog` simply does no
 
 `/admin/pendientes/` is built from **all** content (published or not) by `pendingTasks()` ([ADR 0046](adr/0046-pending-tasks-derived-from-content.md)). Every task is a fact about the content (a `pending` rights status, a `review` note, a song with no recording…), so the list cannot drift from the archive: correcting the entry in the admin removes the task at the next publication.
 
-### 5.4 Audio publication
+### 5.4 Admin helper pages
+
+`/admin/imagenes/`, `/admin/grabaciones/` and `/admin/textos/` are built from **all** content by `src/lib/content/admin-overview.ts` ([ADR 0059](adr/0059-admin-login-with-additions.md)). They show what the Sveltia panel cannot: thumbnails, a player for each recording, and the texts of each work in order, each linked to its editor. Entries whose rights are pending show no image and no audio, so nothing unpublished reaches the site.
+
+### 5.5 Audio publication
 
 `src/pages/audio/[file].ts` is a static endpoint with one path per **published** recording. At build time it reads the file from `media/audio/` and, through `audioPublishing()`, either copies it or re-encodes it to mono 64 kbps with ffmpeg when it exceeds Cloudflare Pages' 25 MiB limit ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)).
 
-### 5.5 Persistent player
+### 5.6 Persistent player
 
 ```mermaid
 sequenceDiagram
@@ -217,9 +221,9 @@ sequenceDiagram
 
 Navigation is client-side (`<ClientRouter />`); `transition:persist` keeps the same `<amadeu-player>` element across pages, and its `Audio` object is never in the document, so nothing interrupts it ([ADR 0049](adr/0049-persistent-player-implementation.md)).
 
-### 5.6 Permanent links
+### 5.7 Permanent links
 
-`/id/<id>/` pages are generated from `Catalog.permalinks()` as static redirect pages (`Astro.redirect` in static output produces a `meta refresh` page). This works on any static host and inside the future Android app. On Cloudflare, a `_redirects` file can be added later for an instant HTTP redirect.
+`/id/<id>/` pages are generated from `Catalog.permalinks()` as static redirect pages (`Astro.redirect` in static output produces a `meta refresh` page). This works on any static host and inside the future Android app. On Cloudflare, the generated `_redirects` file answers them first with an instant HTTP redirect ([ADR 0056](adr/0056-deployment-pipeline-and-hosting-files.md)).
 
 ## 6. Deployment
 
@@ -227,7 +231,7 @@ Navigation is client-side (`<ClientRouter />`); `transition:persist` keeps the s
 |---|---|---|
 | Local | `npm run dev` | `src/content/` (with its `media/`) |
 | E2E | `npm run build:e2e` + `astro preview` | `tests/fixtures/content/` and its fixture media |
-| Prototype | `*.pages.dev` | from the repository |
+| Prototype | `https://marcelo-de-urioste.pages.dev/` (Cloudflare Pages project `marcelo-de-urioste`) | from the repository |
 | Production | Foundation domain | from the repository |
 
 Media always ship with the site; there is no separate media host and no payment card anywhere. CI publishes `dist/` with Wrangler after every check passed; the one-time setup is in [deployment.md](deployment.md) ([ADR 0056](adr/0056-deployment-pipeline-and-hosting-files.md)).
@@ -250,4 +254,5 @@ Media always ship with the site; there is no separate media host and no payment 
 | Long audio published at reduced quality (mono 64 kbps) | Known limitation; full quality kept in the repository and on Internet Archive ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)) |
 | GoatCounter is maintained by one person | Migrate to Cloudflare Web Analytics if needed |
 | `.astro` imports are untyped for plain TypeScript tooling | Local declaration `src/astro-modules.d.ts` (see CONTRIBUTING); logged upstream |
-| Static redirect pages wait ~2 s (Astro default) | Add Cloudflare `_redirects` at deployment (H7) |
+| The admin's Spanish relies on how Sveltia stores its settings | `public/admin/preferences.js` and its test; check the language by hand after each Sveltia update ([ADR 0059](adr/0059-admin-login-with-additions.md)) |
+| Admin login and its users live in a Worker outside the repository | Setup and updates documented in `admin-login/README.md`; the admin secret is kept in a password manager |
