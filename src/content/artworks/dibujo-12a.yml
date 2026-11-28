@@ -1,12 +1,14 @@
 title: Sangre y sueño
+image: ../media/images/dibujo-12a.webp
+alt: Viñeta a tinta de un bosque de pinos.
 kind: drawing
-technique: Tinta sobre papel
 inscription: Sangre y sueño
+technique: Tinta sobre papel
 sheet: dibujo-12
 texts:
   - sangre-y-sueno-cancion
-image: ../media/images/dibujo-12a.webp
 sourceFile: 12A.tif
-alt: Viñeta a tinta de un bosque de pinos.
 review: Relación con la canción propuesta en la carga inicial a partir de la inscripción; confirmar.
+animated: true
 rights: cleared
+license: all-rights-reserved
