@@ -39,6 +39,8 @@ const recordings = recordingsOverview(await allContent());
             {texts.length === 0 ? strings.noText : strings.textsOf(texts)}
           </p>
           {published.has(recording.id) ? (
+            // Archival recordings have no caption files; the lyrics are on each text's page.
+            // eslint-disable-next-line astro/jsx-a11y/media-has-caption
             <audio controls preload="none" src={audioPath(recording)}>
               <a href={audioPath(recording)}>{recording.data.audio}</a>
             </audio>
