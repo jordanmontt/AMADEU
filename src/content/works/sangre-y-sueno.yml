@@ -3,22 +3,17 @@ subtitle: Cancionero y grabaciones
 slug: sangre-y-sueno
 status: published
 year: '1981'
-description: >-
-  El libro de canciones de Marcelo: las letras de la edición de 1981 y las que se sumaron en las de
-  1995 y 2013, grabadas en el disco de 1984 y, con voz y guitarra, en grabaciones caseras entre 1993
-  y 1995.
-order: 1
-cover: cuadro-10
-# Sections as in the canonical edition (2027), which has two parts (ADR 0057). The Relatos
-# poéticos de Diego Calahumana are another book (works/relatos-poeticos.yml).
+description: 'El libro de canciones de Marcelo: las letras de la edición de 1981 y las que se sumaron en las de 1995 y 2013, grabadas en el disco de 1984 y, con voz y guitarra, en grabaciones caseras entre 1993 y 1995.'
+cover: luna-andina
 sections:
   - id: cancionero-1981
     title: Sangre y sueño 1981
     slug: sangre-y-sueno-1981
-    description: Libro de canciones, edición 1981
     order: 1
+    description: Libro de canciones, edición 1981
   - id: cancionero-1995
     title: Sangre y sueño 1995
     slug: sangre-y-sueno-1995
-    description: Poemas de la edición 1995
     order: 2
+    description: Poemas de la edición 1995
+order: 1
