@@ -20,6 +20,17 @@ Los menús aparecen en el idioma de tu navegador. Si salen en otro idioma, en **
 | **Personas** | Quienes aparecen en los créditos de las grabaciones y los videos. |
 | **Biografía y cronología** | El texto sobre Marcelo y la lista de fechas de su vida. |
 
+## Páginas de ayuda
+
+El panel muestra las piezas solo por su título. Para encontrarlas a simple vista hay cuatro páginas de ayuda, enlazadas entre sí:
+
+- **Imágenes** (`/admin/imagenes/`): todas las imágenes con su miniatura. Así sabes cuál es «Lunita lunita» antes de elegirla como portada.
+- **Grabaciones** (`/admin/grabaciones/`): todas las grabaciones, cada una con su reproductor.
+- **Textos** (`/admin/textos/`): los textos de cada obra en el orden del sitio, con su número de orden.
+- **Pendientes** (`/admin/pendientes/`): lo que falta hacer en el archivo.
+
+En cada una, **Editar** abre la pieza en el panel.
+
 ## Lo que se guarda se publica
 
 Cuando guardas, el cambio aparece en el sitio **en unos minutos (entre 5 y 10)**. No hay que aprobarlo.

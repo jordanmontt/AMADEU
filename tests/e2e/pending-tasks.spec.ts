@@ -31,3 +31,48 @@ test.describe('pending tasks for the Foundation', () => {
     expect(results.violations).toEqual([]);
   });
 });
+
+test.describe("the admin's helper pages", () => {
+  test('show every image with its thumbnail and a link to edit it (RF-66)', async ({ page }) => {
+    await page.goto('/admin/imagenes/');
+    const image = page.getByRole('listitem').filter({ hasText: 'Dibujo de prueba' });
+
+    await expect(image.getByRole('img')).toBeVisible();
+    await expect(image.getByRole('link', { name: 'Editar «Dibujo de prueba»' })).toHaveAttribute(
+      'href',
+      /\/admin\/#\/collections\/artworks\/entries\//,
+    );
+  });
+
+  test('play each published recording and name its texts (RF-66)', async ({ page }) => {
+    await page.goto('/admin/grabaciones/');
+    const recording = page.getByRole('listitem').filter({ hasText: 'Versión de: Cordillera Real' });
+
+    await expect(recording.first().locator('audio')).toHaveAttribute('src', /^\/audio\/.+\.mp3$/);
+  });
+
+  test('list the texts by section, in order, with links to edit them (RF-69)', async ({ page }) => {
+    await page.goto('/admin/textos/');
+
+    await expect(page.getByRole('link', { name: 'Cordillera Real' })).toHaveAttribute(
+      'href',
+      '/admin/#/collections/texts/entries/t-cordillera',
+    );
+    await expect(page.getByRole('navigation', { name: 'Ayuda del panel' })).toBeVisible();
+  });
+
+  test('are kept out of search engines and accessible', async ({ page }) => {
+    for (const path of ['/admin/imagenes/', '/admin/grabaciones/', '/admin/textos/']) {
+      await page.goto(path);
+
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+        'content',
+        'noindex, nofollow',
+      );
+      const results = await new AxeBuilder({ page })
+        .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+        .analyze();
+      expect(results.violations, path).toEqual([]);
+    }
+  });
+});

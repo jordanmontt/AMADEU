@@ -260,6 +260,28 @@ export const es = {
       people: 'Persona',
     },
   },
+  /** Read-only helper pages of the admin panel (ADR 0059). */
+  adminOverview: {
+    navLabel: 'Ayuda del panel',
+    panel: 'Abrir el panel',
+    images: 'Imágenes',
+    recordings: 'Grabaciones',
+    texts: 'Textos',
+    pending: 'Pendientes',
+    imagesIntro:
+      'Todas las imágenes del archivo, para encontrar una a simple vista. «Editar» la abre en el panel; ' +
+      'su título es el que aparece al elegirla en un campo como «Imagen de portada».',
+    recordingsIntro:
+      'Todas las grabaciones, para escucharlas antes de editarlas. «Editar» abre la grabación en el panel.',
+    textsIntro:
+      'Todos los textos de cada obra, en el orden en que aparecen en el sitio, con su número de orden.',
+    edit: 'Editar',
+    notPublished: 'No publicada',
+    rightsPending: 'Sin publicar: derechos pendientes. La imagen y el audio se ven al autorizarla.',
+    textsOf: (titles: readonly string[]) => `Versión de: ${titles.join(', ')}`,
+    noText: 'Sin texto vinculado',
+    order: (order: number) => `n.º ${String(order)}`,
+  },
 } as const;
 
 export type UiStrings = typeof es;
