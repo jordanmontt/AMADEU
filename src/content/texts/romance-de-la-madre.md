@@ -3,7 +3,7 @@ title: Romance de la madre
 altTitles:
   - title: Romande de la madre
     source: El Regocijo de Vivir, Tomo I (errata)
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 440
 kind: poem

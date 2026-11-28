@@ -1,28 +1,24 @@
 title: Sangre y Sueño
-subtitle: Poemario, cancionero y grabaciones
+subtitle: Cancionero y grabaciones
 slug: sangre-y-sueno
 status: published
 year: '1981'
 description: >-
-  Los Relatos poéticos de Diego Calahumana obtuvieron el Primer Premio de Poesía Franz Tamayo en 1981.
-  El libro de canciones reúne las letras de sus canciones, grabadas en el disco de 1984 y, con voz y
-  guitarra, en grabaciones caseras entre 1993 y 1995.
+  El libro de canciones de Marcelo: las letras de la edición de 1981 y las que se sumaron en las de
+  1994 y 2013, grabadas en el disco de 1984 y, con voz y guitarra, en grabaciones caseras entre 1993
+  y 1995.
 order: 1
 cover: cuadro-10
-# Sections: Relatos poéticos as in Tomo I of El Regocijo de Vivir (Plural, 2012); the songbook
-# as in the canonical edition (2027), which has two parts (ADR 0057).
+# Sections as in the canonical edition (2027), which has two parts (ADR 0057). The Relatos
+# poéticos de Diego Calahumana are another book (works/relatos-poeticos.yml).
 sections:
-  - id: relatos-poeticos
-    title: Relatos poéticos de Diego Calahumana
-    slug: relatos-poeticos
-    order: 1
   - id: cancionero-1981
     title: Sangre y sueño 1981
     slug: sangre-y-sueno-1981
     description: Libro de canciones, edición 1981
-    order: 2
+    order: 1
   - id: cancionero-1994
     title: Sangre y sueño 1994
     slug: sangre-y-sueno-1994
     description: Poemas de las ediciones 1994 y 2013
-    order: 3
+    order: 2

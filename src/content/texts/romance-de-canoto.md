@@ -1,6 +1,6 @@
 ---
 title: Romance de Cañoto
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 310
 kind: poem

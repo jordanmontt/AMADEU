@@ -1,6 +1,6 @@
 ---
 title: Romance del duelo sangriento
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 120
 kind: poem

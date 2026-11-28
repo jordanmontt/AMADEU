@@ -1,6 +1,6 @@
 ---
 title: Romance de Andrés de Santa Cruz
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 320
 kind: poem

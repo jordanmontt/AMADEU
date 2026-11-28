@@ -1,6 +1,6 @@
 ---
 title: Romance de Boquerón
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 370
 kind: poem

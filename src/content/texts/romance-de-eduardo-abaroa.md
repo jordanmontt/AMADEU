@@ -1,6 +1,6 @@
 ---
 title: Romance de Eduardo Abaroa
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 340
 kind: poem

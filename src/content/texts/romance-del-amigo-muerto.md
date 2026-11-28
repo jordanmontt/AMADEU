@@ -1,6 +1,6 @@
 ---
 title: Romance del amigo muerto
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 450
 kind: poem

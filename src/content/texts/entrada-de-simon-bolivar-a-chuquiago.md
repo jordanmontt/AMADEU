@@ -1,6 +1,6 @@
 ---
 title: Entrada de Simón Bolivar a Chuquiago
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 280
 kind: poem

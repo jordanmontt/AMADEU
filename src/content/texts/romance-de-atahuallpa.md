@@ -1,6 +1,6 @@
 ---
 title: Romance de Atahuallpa
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 100
 kind: poem

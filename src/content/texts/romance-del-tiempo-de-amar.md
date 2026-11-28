@@ -1,6 +1,6 @@
 ---
 title: Romance del tiempo de amar
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 400
 kind: poem

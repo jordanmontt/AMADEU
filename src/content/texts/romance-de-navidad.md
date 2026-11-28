@@ -1,6 +1,6 @@
 ---
 title: Romance de Navidad
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 330
 kind: poem

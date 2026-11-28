@@ -14,7 +14,7 @@ const { title, subtitle, tone = 'ochre' } = Astro.props;
 
 <div class:list={['band', tone]}>
   {Astro.slots.has('crumb') && (
-    <p class="crumb">
+    <p class="crumb" data-pagefind-ignore>
       <slot name="crumb" />
     </p>
   )}

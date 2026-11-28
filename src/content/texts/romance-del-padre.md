@@ -1,6 +1,6 @@
 ---
 title: Romance del padre
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 360
 kind: poem

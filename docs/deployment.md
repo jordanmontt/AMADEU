@@ -12,6 +12,10 @@ How the site is published, and the one-time steps that need the Foundation's acc
 
 Each step needs an account that belongs to the Foundation ([ADR 0020](adr/0020-foundation-owned-accounts.md)).
 
+**Who does what.** The developer (Sebastián Jordán) does every technical step below, signed in with the Foundation's accounts. The Foundation provides the decisions and the information that only it has: the domain, the editors' names and emails, and the YouTube links of the videos. Its list is [pendientes-de-la-fundacion.md](pendientes-de-la-fundacion.md).
+
+**Until the domain is bought**, the site runs on the Pages project's free address, `https://<project>.pages.dev`, with `SITE_URL` set to it.
+
 ### 1. Cloudflare Pages
 
 1. In the Foundation's Cloudflare account, create a Pages project with **direct upload**, not connected to Git. Its name gives the prototype's address, `https://<name>.pages.dev`.

@@ -1,6 +1,6 @@
 ---
 title: Tiahuanaco
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 60
 kind: poem

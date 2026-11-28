@@ -1,6 +1,6 @@
 ---
 title: La primera fundación de Chuquiago Marka
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 70
 kind: poem

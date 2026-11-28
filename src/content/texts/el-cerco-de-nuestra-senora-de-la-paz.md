@@ -1,6 +1,6 @@
 ---
 title: El cerco de Nuestra Señora de La Paz
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 200
 kind: poem

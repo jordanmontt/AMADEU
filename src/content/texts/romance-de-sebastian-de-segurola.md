@@ -1,6 +1,6 @@
 ---
 title: Romance de Sebastián de Segurola
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 220
 kind: poem

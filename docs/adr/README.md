@@ -66,3 +66,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0056](0056-deployment-pipeline-and-hosting-files.md) | Deployment from CI, Cloudflare files generated at build, settings from the environment | Accepted |
 | [0057](0057-canonical-edition-import.md) | Canonical edition: its order, titles and notes; verses only where the PDF has them | Accepted |
 | [0058](0058-e2e-build-own-root.md) | The E2E site is built from its own Astro root | Accepted |
+| [0059](0059-admin-login-with-additions.md) | Admin login with Sveltia CMS Additions; Sveltia 5, in Spanish | Accepted |

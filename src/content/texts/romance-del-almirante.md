@@ -1,6 +1,6 @@
 ---
 title: Romance del Almirante
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 20
 kind: poem

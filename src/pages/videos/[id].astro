@@ -39,7 +39,7 @@ const jsonLd = videoJsonLd(video, pageUrl(Astro.site, Astro.url.pathname));
       {video.data.description && <p class="description">{video.data.description}</p>}
     </div>
     <aside>
-      <h2>{es.text.recordHeading}</h2>
+      <h2 data-pagefind-ignore>{es.text.recordHeading}</h2>
       <RecordFields fields={videoRecord(video)} origin={Astro.url.origin} />
     </aside>
   </article>

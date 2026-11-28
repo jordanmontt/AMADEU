@@ -1,6 +1,6 @@
 ---
 title: Romance del Moto Méndez
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 300
 kind: poem

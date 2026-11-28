@@ -1,6 +1,6 @@
 ---
 title: Romance de Antonio José de Sucre
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 290
 kind: poem

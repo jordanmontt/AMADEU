@@ -1,6 +1,6 @@
 ---
 title: Romance del Manchay Puito
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 190
 kind: poem

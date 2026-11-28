@@ -1,6 +1,6 @@
 ---
 title: Romance de Vicenta Quiroz
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 270
 kind: poem
