@@ -15,12 +15,16 @@ notes: |-
   [^3]: En las ediciones futuras quedan así: “lunita, lunita, porque eres así / Porque pues nos dejas soledad”
 
   [^4]: Toda esta estrofa que se repite es anulada en las ediciones 1995 y 2013.
+facsimile:
+  - luna-andina-1
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
-  year: "2027"
+  year: '2027'
 provisional: false
 rights: cleared
+license: all-rights-reserved
 ---
+
 Con la pollera escarchada
 y encaje de fina plata
 la enamorada del sol
