@@ -18,7 +18,7 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: '2027'
-provisional: true
+provisional: false
 rights: cleared
 license: all-rights-reserved
 ---
