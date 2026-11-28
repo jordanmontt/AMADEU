@@ -1,18 +1,17 @@
 ---
 title: Sombra de Hitler
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 270
 kind: song
+notes: "[^1]: La repetición de la palabra no es un error, es parte del efecto fonético"
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "83"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
-Prohibe el tirano que seamos lo que somos.
+Prohíbe el tirano que seamos lo que somos.
 Dice que es crimen sentir lo que sentimos.
 Quiere enjaular el viento de la historia
 y asesinar la estrella del camino.
@@ -29,7 +28,7 @@ Ya hemos quemado tu palacio una vez.
 
 Si el propio Hitler estuviera aquí sentado,
 aunque es muy tonto tendría que entender
-que mi canción de plata es un un balazo
+que mi canción de plata es un un[^1] balazo
 que va a dejarlo sin botas ni poder.
 
 Sombra de Hitler: te veo en calzoncillos

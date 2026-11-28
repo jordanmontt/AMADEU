@@ -11,17 +11,16 @@ notes: |-
 
   [^3]: En las siguientes ediciones “guardabas el secreto de la luz”, sin altibajas.
 
-  [^4]: En las ediciones futuras queda así: “Mañana será tarde, y ya jamás / podrás amar tu propia soledad”
+  [^4]: En las ediciones futuras queda así: “Mañana será tarde y ya jamás / podrás amar tu propia soledad”
 
-  [^5]: Cfr. nota 1
+  [^5]: Antes de esta estrofa, en el Disco de 1984 y el Archivo musical se incluye la repetición de la primera.
 
-  [^6]: En las ediciones futuras queda así: “Mañana será tarde, y ya jamás / podrás amar tu propia soledad”
+  [^6]: Cfr. nota 1
 
-  [^7]: Toda esta estrofa que se repite es anulada en las ediciones 1994 y 2013.
+  [^7]: Toda esta estrofa que se repite es anulada en las ediciones 1995 y 2013.
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "11"
 provisional: false
 rights: cleared
 ---
@@ -42,14 +41,14 @@ ni contemplar el mundo con fervor
 Y nunca más, y nunca más
 te habitarán las leyes del Amor
 
-No creo que nos puedas engañar
+[^5]No creo que nos puedas engañar
 Por qué mentir, si igual vas a morir
-Si[^5] ayer nomás, ayer nomás
+Si[^6] ayer nomás, ayer nomás
 eras el capitán del porvenir.
 
 Despídete si quieres traicionar
 Mañana será tarde, y ya jamás
-podrás amar tu propia soledad[^6]
+podrás amar tu propia soledad
 ni contemplar el mundo con fervor
 Y nunca más, y nunca más
 te habitarán las leyes del Amor[^7]

@@ -1,15 +1,13 @@
 ---
 title: El Principito
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 170
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "40"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Soy un niño impregnado de magia, vestido de imán.

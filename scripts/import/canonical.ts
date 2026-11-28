@@ -1,31 +1,42 @@
 /**
- * Applies the canonical edition of Sangre y Sueño to its texts (ADR 0057): new titles,
- * sections and order for every text, and the verses and notes of the texts the PDF sets in
- * verses. Without --force it only reports what it would change.
+ * Applies the canonical edition of Sangre y Sueño, a Word document, to its texts (ADR 0057,
+ * ADR 0060): titles, sections and order for every text, and its verses and notes. Without
+ * --force it only reports what it would change; with --force it writes the texts and deletes
+ * the ones the manifest lists as removed.
  * Usage: npx tsx scripts/import/canonical.ts [--force]
  */
-import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
 import { parse } from 'yaml';
 import { contentRoot, overwrite } from '../lib/archive';
-import { splitCanonical } from '../lib/canonical';
+import { docxFootnotes, docxParagraphs, splitDocx, styleNames } from '../lib/canonical';
 import { markdownEntry } from '../lib/content-files';
 import { type ExistingText, type Manifest, planCanonical } from '../lib/import-canonical';
-import { readPdfPages } from '../lib/read-pdf';
 
 const manifest = parse(readFileSync('scripts/import/data/canonical.yml', 'utf8')) as Manifest & {
-  pdf: string;
+  document: string;
+  removed?: Record<string, string>;
 };
-const pdf = resolve(process.env.CANONICAL_PDF ?? manifest.pdf);
-if (!existsSync(pdf)) {
-  throw new Error(`Not found: ${pdf} (set CANONICAL_PDF)`);
+const document = resolve(process.env.CANONICAL_DOCX ?? manifest.document);
+if (!existsSync(document)) {
+  throw new Error(`Not found: ${document} (set CANONICAL_DOCX)`);
+}
+
+/** One part of the .docx (a zip file), read with the system's `unzip`. */
+function docxPart(name: string): string {
+  return execFileSync('unzip', ['-p', document, name], { encoding: 'utf8', maxBuffer: 64e6 });
 }
 
 const FRONTMATTER = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/;
 const textsDir = join(contentRoot, 'texts');
+
+/** Texts the edition dropped, created by an earlier import of a draft (see the manifest). */
+const removed = Object.keys(manifest.removed ?? {});
+
 const existing = new Map<string, ExistingText>(
   readdirSync(textsDir)
-    .filter((file) => file.endsWith('.md'))
+    .filter((file) => file.endsWith('.md') && !removed.includes(basename(file, '.md')))
     .map((file) => {
       const [, frontmatter = '', body = ''] =
         FRONTMATTER.exec(readFileSync(join(textsDir, file), 'utf8')) ?? [];
@@ -33,22 +44,21 @@ const existing = new Map<string, ExistingText>(
     }),
 );
 
+const book = splitDocx(
+  docxParagraphs(docxPart('word/document.xml'), styleNames(docxPart('word/styles.xml'))),
+  docxFootnotes(docxPart('word/footnotes.xml')),
+);
 const printed = new Map(
-  await Promise.all(
-    manifest.sections.map(
-      async (section) =>
-        [
-          section.id,
-          splitCanonical(await readPdfPages(pdf, section.firstPage, section.lastPage)),
-        ] as const,
-    ),
-  ),
+  manifest.sections.map((section) => [section.id, book.get(section.heading) ?? []] as const),
 );
 const plan = planCanonical(manifest, printed, existing);
 
 for (const change of ['created', 'replaced', 'reordered'] as const) {
   const ids = plan.texts.filter((text) => text.change === change).map((text) => text.id);
   console.log(`${change} (${String(ids.length)}): ${ids.join(', ')}`);
+}
+for (const id of removed) {
+  console.log(`removed: ${id}: ${manifest.removed?.[id] ?? ''}`);
 }
 for (const { printed: title, reason } of plan.skipped) {
   console.log(`skipped: «${title}»: ${reason}`);
@@ -58,6 +68,9 @@ if (!overwrite) {
 } else {
   for (const text of plan.texts) {
     writeFileSync(join(textsDir, `${text.id}.md`), markdownEntry(text.data, text.body));
+  }
+  for (const id of removed) {
+    rmSync(join(textsDir, `${id}.md`), { force: true });
   }
   console.log(`Wrote ${String(plan.texts.length)} texts.`);
 }

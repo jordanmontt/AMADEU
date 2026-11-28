@@ -1,22 +1,20 @@
 ---
 title: Una simple declaración de amor
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 340
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "95"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Yo te pido que escuches, mujer,
-la canción más feroz que he tejido por tí.
+la canción más feroz que he tejido por ti.
 La canción que te quiere entregar
 una simple declaración de amor.
-Nunca supe decir lo que siento por tí.
+Nunca supe decir lo que siento por ti.
 El orgullo quemó mis palabras.
 Nunca supe decir «te quiero».
 
@@ -32,11 +30,12 @@ A la noche desnuda le pido
 que te entregue estos versos de pan,
 que te entregue estos versos que tiemblan
 en la noche de la soledad.
+
 Necesito volver a creer
 que es posible invadir el país de tu piel.
 Que es posible volver a besar
 el profundo perfume de tu cuerpo.
-Necesito saber si es posible sin tí
+Necesito saber si es posible sin ti
 regresar del olvido y la muerte.
 Necesito saber si me quieres.
 

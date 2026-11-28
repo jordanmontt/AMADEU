@@ -1,16 +1,14 @@
 ---
 title: En todas las trincheras del amor
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 180
 kind: song
-dedication: A Marcelo Quiroga Santa Cruz
+notes: "[^1]: En la edición de 2013 se incluye en este poema “Para Marcelo Quiroga Santa Cruz”"
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "41"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Levantaré la imagen nítida

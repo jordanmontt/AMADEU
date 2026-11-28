@@ -1,15 +1,13 @@
 ---
 title: Ya que la vida es así
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 330
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "93"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Ya que la vida es así,

@@ -2,7 +2,7 @@
 title: Luna Andina
 altTitles:
   - title: La enamorada del sol
-    source: Ediciones de 1994 y 2013
+    source: Ediciones de 1995 y 2013
 work: sangre-y-sueno
 section: cancionero-1981
 order: 50
@@ -10,15 +10,14 @@ kind: song
 notes: |-
   [^1]: En las ediciones futuras el autor le cambia el nombre a este poema por el de “La enamorada del Sol”
 
-  [^2]: En las ediciones de 1994 y 2013 se cambia por “su tambor tiembla de frío”
+  [^2]: En las ediciones de 1995 y 2013, en el Disco y el Archivo Musical se cambia a “su tambor tiembla de frío”
 
-  [^3]: En las ediciones futuras estos versos quedan así: “lunita, lunita, porque eres así / Porque pues nos dejas soledad”
+  [^3]: En las ediciones futuras quedan así: “lunita, lunita, porque eres así / Porque pues nos dejas soledad”
 
-  [^4]: Toda esta estrofa que se repite es anulada en las ediciones 1994 y 2013.
+  [^4]: Toda esta estrofa que se repite es anulada en las ediciones 1995 y 2013.
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "9"
 provisional: false
 rights: cleared
 ---

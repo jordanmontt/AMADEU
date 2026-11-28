@@ -21,8 +21,8 @@ export interface ManifestText {
 
 export interface ManifestSection {
   readonly id: string;
-  readonly firstPage: number;
-  readonly lastPage: number;
+  /** The heading that starts this part of the book in the document. */
+  readonly heading: string;
   readonly texts: readonly ManifestText[];
 }
 
@@ -202,7 +202,7 @@ export function planCanonical(
           ...common,
           dedication: text.dedication ?? undefined,
           notes,
-          edition: { ...manifest.edition, pages: String(text.page) },
+          edition: manifest.edition,
           provisional: false,
           review: withReview(current?.data.review, entry.review),
         }),

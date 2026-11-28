@@ -64,6 +64,8 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0054](0054-animations-on-watercolour.md) | Animations on watercolours: a handwriting layer, washes and windows; "Cordillera Real" on the home page | Accepted |
 | [0055](0055-admin-panel-configuration.md) | Admin panel: a static Sveltia configuration checked against the schemas | Accepted |
 | [0056](0056-deployment-pipeline-and-hosting-files.md) | Deployment from CI, Cloudflare files generated at build, settings from the environment | Accepted |
-| [0057](0057-canonical-edition-import.md) | Canonical edition: its order, titles and notes; verses only where the PDF has them | Accepted |
+| [0057](0057-canonical-edition-import.md) | Canonical edition: its order, titles and notes; verses only where the PDF has them | Accepted; refined by 0060 |
 | [0058](0058-e2e-build-own-root.md) | The E2E site is built from its own Astro root | Accepted |
 | [0059](0059-admin-login-with-additions.md) | Admin login with Sveltia CMS Additions; Sveltia 5, in Spanish | Accepted |
+| [0060](0060-canonical-edition-from-word.md) | The canonical edition is imported from the editor's Word document | Accepted |
+| [0061](0061-no-automatic-dependency-updates.md) | No automatic dependency updates | Accepted |

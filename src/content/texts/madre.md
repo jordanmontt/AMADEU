@@ -1,15 +1,13 @@
 ---
 title: Madre
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 240
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "59"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Estoy nube, estoy árbol.
@@ -20,6 +18,6 @@ En mis sueños una madre
 con dramática voz enlutada me da de comer.
 
 Madre mía, hoy te evoco
-con el alma conmovida y triste que heredé de tí.
+con el alma conmovida y triste que heredé de ti.
 No te vayas. No te mueras.
 No te lleves las canciones blancas de nuestra raíz.

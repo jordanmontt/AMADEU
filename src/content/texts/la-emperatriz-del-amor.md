@@ -1,15 +1,13 @@
 ---
 title: La emperatriz del amor
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 230
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "55"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Esa mujer no quiso ser el paraíso.
@@ -19,7 +17,7 @@ Su sangre entonces comenzó a negar la luz,
 a quemar su piel, y a encadenar la pasión.
 
 Por no sufrir dejó que el tiempo la matara.
-Por no arriesgarse vió sus pechos sin color.
+Por no arriesgarse vio sus pechos sin color.
 Y luego se casó, y luego nada.
 Esa mujer no quiso ser todo el dolor,
 toda la luz, la emperatriz del amor.

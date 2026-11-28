@@ -1,15 +1,13 @@
 ---
 title: Amiga mía
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 40
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "15"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Hace tres siglos que te reconocí.
@@ -24,7 +22,7 @@ Amiga mía, dame un cántaro de luz.
 
 En esos tiempos los dragones mataban el sol
 que los abuelos levantaron con intacto amor.
-En plena guerra ví tu nombre y me puse a llorar.
+En plena guerra vi tu nombre y me puse a llorar.
 Amiga mía, dame un cántaro de paz.
 
 Ahora es distinto, los dragones ya no vuelan más

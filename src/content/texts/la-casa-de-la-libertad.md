@@ -1,30 +1,55 @@
 ---
-title: La Casa de la Libertad
+title: Naturaleza gitana
+altTitles:
+  - title: La Casa de la Libertad
+    source: Ediciones de 1995 y 2013
 work: sangre-y-sueno
 section: cancionero-1981
-order: 330
+order: 320
 kind: song
-dedication: Para Claudia Urioste
+dedication: (Claudia)
+notes: |-
+  [^1]: En las futuras ediciones “La Casa de la Libertad”
+
+  [^2]: En las próximas ediciones “Para Claudia Urioste”
+
+  [^3]: “de la soledad”
+
+  [^4]: “Baila, hermosa jaca, ponte a dibujar/ molles en la casa de la libertad.”
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "51"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
-Yo no hablo de tu alma sólo por hablar.
-Si lanzo esta flecha tendrá que llegar
-a la blanca casa de la soledad
-que mi dulce hermana quiso levantar
-con su voz gitana, con su loco amor,
-mi hermana es la blusa de la libertad.
-La caja de angustias que devuelve el mar.
+Yo no hablo de tu alma
+sólo por hablar
+Si lanzo esta flecha
+tendrá que llegar
 
-Baila hermosa jaca, ponte a dibujar
-molles en la casa de la soledad.
-Con tu voz gitana, con tu loco amor,
-espantas los negros mordiscos del mal.
-Devuelves la caja de angustias al mar.
-Baila, hermosa jaca, ponte a dibujar
-molles en la casa de la libertad
+a la blanca casa
+de la soledad
+que mi dulce hermana
+quiso levantar
+con su voz gitana
+con su loco amor
+Mi hermana es la blusa
+de la Libertad
+La caja de angustias
+que devuelve el mar
+
+Baila hermosa Jaca
+ponte a dibujar
+molles en la casa
+de tu soledad[^3]
+Con tu voz gitana
+con tu loco Amor
+espantas los negros
+mordiscos del mal
+Devuelves la caja
+de angustias al mar
+
+Baila, hermosa Jaca
+Ponte a dibujar
+molles en la casa
+de la Soledad[^4]

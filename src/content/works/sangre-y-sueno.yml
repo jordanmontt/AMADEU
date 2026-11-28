@@ -5,7 +5,7 @@ status: published
 year: '1981'
 description: >-
   El libro de canciones de Marcelo: las letras de la edición de 1981 y las que se sumaron en las de
-  1994 y 2013, grabadas en el disco de 1984 y, con voz y guitarra, en grabaciones caseras entre 1993
+  1995 y 2013, grabadas en el disco de 1984 y, con voz y guitarra, en grabaciones caseras entre 1993
   y 1995.
 order: 1
 cover: cuadro-10
@@ -17,8 +17,8 @@ sections:
     slug: sangre-y-sueno-1981
     description: Libro de canciones, edición 1981
     order: 1
-  - id: cancionero-1994
-    title: Sangre y sueño 1994
-    slug: sangre-y-sueno-1994
-    description: Poemas de las ediciones 1994 y 2013
+  - id: cancionero-1995
+    title: Sangre y sueño 1995
+    slug: sangre-y-sueno-1995
+    description: Poemas de la edición 1995
     order: 2

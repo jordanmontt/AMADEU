@@ -10,7 +10,7 @@ notes: |-
 
   [^2]: En las futuras ediciones en lugar de “Ya” coloca “y”: “Y los mendigos celestes […]”
 
-  [^3]: En 1994 y 2013 inserta signos de puntuación y reduce la separación de los versos de 10 a 5.
+  [^3]: En 1995 y 2013 inserta signos de puntuación y reduce la separación de los versos de 10 a 5.
 
   [^4]: En las siguientes ediciones cambia la palabra querida por “reseca”. Además este verso queda así: “Las telarañas del miedo te ensucian los sueños, reseca ciudad”
 
@@ -23,10 +23,19 @@ notes: |-
   [^8]: En las futuras ediciones “Y habita los ecos de su sequedad”
 
   [^9]: En las futuras ediciones “que muerden en los bordes de su soledad”
+
+  [^10]: En las ediciones futuras el poema se titula “Manos del alba”.
+
+  [^11]: En las futuras ediciones "ardiente”
+
+  [^12]: En las futuras ediciones “Y una región herida de sombras entreabiertas”
+
+  [^13]: En las futuras ediciones “¡Violentas amapolas nos cercan y revientan!”
+
+  [^14]: En las futuras ediciones “En la estación tranquila del alba yacen quietas / tus manos y las mías desnudas, juntas, muertas”
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "13"
 provisional: false
 rights: cleared
 ---
@@ -66,3 +75,28 @@ guardar las estrellas como mi ciudad
 
 No hay lago seco que pueda
 guardar las estrellas como mi ciudad
+
+Encuentros[^10]
+Por la ciudad oscura[^11]
+del beso avanzo a tientas
+y encuentro dos palomas
+desnudas y sedientas
+
+Y una región herida
+de sombra suave, abierta[^12]
+donde sollozan olas
+de soledad
+
+Amor mío:
+¡Con un país de toros
+penetro en tu cadencia!
+¡Violentas amapolas
+nos cercan y nos hieren![^13]
+280
+280
+En la estación sencilla
+del alba yacen quietas
+las manos de la vida
+cansadas
+    dulces
+       yertas…[^14]

@@ -2,21 +2,20 @@
 title: Hija mía
 altTitles:
   - title: Sangre de mi propia sangre
-    source: Ediciones de 1994 y 2013
+    source: Ediciones de 1995 y 2013
 work: sangre-y-sueno
 section: cancionero-1981
 order: 30
 kind: song
 notes: |-
-  [^1]: En las ediciones 1994 y 2013 se cambia el nombre a “Sangre de mi propia sangre”.
+  [^1]: En las ediciones 1995 y 2013 se cambia el nombre a “Sangre de mi propia sangre”.
 
-  [^2]: En las ediciones 1994 y 2013 el verso queda así: “Siento un nuevo corazón: tu pequeño corazón”
+  [^2]: En las ediciones 1995 y 2013 el verso queda así: “Siento un nuevo corazón: tu pequeño corazón”
 
   [^3]: En las siguientes ediciones la estrofa queda sí: “Que felicidad más grande, hijita / Que milagro cotidiano / Sangre de mi propia sangre”
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "7"
 provisional: false
 rights: cleared
 ---

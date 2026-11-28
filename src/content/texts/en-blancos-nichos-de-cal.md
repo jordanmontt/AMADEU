@@ -1,15 +1,13 @@
 ---
 title: En blancos nichos de cal
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 160
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "38"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Con toda la fuerza de la tierra nuestra.
@@ -19,10 +17,10 @@ tras la estrella del amanecer.
 
 Con todos los sueños de los guerrilleros.
 Con toda la magia del ayer.
-Con el Moto Mendez, Warnes y Padilla,
-Don Simón Bolivar va a volver.
+Con el Moto Méndez, Warnes y Padilla,
+Don Simón Bolívar va a volver.
 
-»Pueblo mío -nos va a decir-
+“Pueblo mío —nos va a decir—
 lucha con fuerza hasta el fin.
 Los cobardes han de quedar
-en blancos nichos de cal».
+en blancos nichos de cal”.

@@ -2,7 +2,7 @@
 title: Niñez
 altTitles:
   - title: Aquel antiguo deseo de llorar
-    source: Ediciones de 1994 y 2013
+    source: Ediciones de 1995 y 2013
 work: sangre-y-sueno
 section: cancionero-1981
 order: 70
@@ -20,7 +20,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "12"
 provisional: false
 rights: cleared
 ---

@@ -5,9 +5,9 @@ section: cancionero-1981
 order: 40
 kind: song
 notes: |-
-  [^1]: Alcalde de la Canción es la primera de las canciones en las ediciones de 1994 y 2013 debido a que, en ambas, se optó por el orden alfabético. En esta edición utilizamos un orden cronológico y respetamos, además, la versión de 1981 en la que se dividen los versos de acuerdo a la métrica de la canción (6 versos en lugar de 4) y, en la mayoría de los casos, no se utilizan signos de puntuación al final de los versos.
+  [^1]: Alcalde de la Canción es la primera de las canciones en las ediciones de 1995 y 2013 debido a que, en ambas, se optó por el orden alfabético. En esta edición utilizamos un orden cronológico y respetamos, además, la versión de 1981 en la que se dividen los versos de acuerdo a la métrica de la canción (6 versos en lugar de 4) y, en la mayoría de los casos, no se utilizan signos de puntuación al final de los versos.
 
-  [^2]: En las ediciones de 1994 y 2013 se eliminan las altibaj as en “gremio de los juglares” y “fundador” y, además, se unen en un solo verso: “El gremio de los juglares me ha nombrado fundador”.
+  [^2]: En las ediciones de 1995 y 2013 se eliminan las altibajas en “gremio de los juglares” y “fundador” y, además, se unen en un solo verso: “El gremio de los juglares me ha nombrado fundador”.
 
   [^3]: En la canción cambia la palabra “misteriosa” por “dolorosa”.
 
@@ -15,7 +15,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "8"
 provisional: false
 rights: cleared
 ---

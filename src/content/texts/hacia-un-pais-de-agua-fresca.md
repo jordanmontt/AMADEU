@@ -1,15 +1,13 @@
 ---
 title: Hacia un país de agua fresca
 work: sangre-y-sueno
-section: cancionero-1994
+section: cancionero-1995
 order: 200
 kind: song
 edition:
-  name: El Regocijo de Vivir, Tomo I
-  year: "2012"
-  publisher: Plural editores
-  pages: "46"
-provisional: true
+  name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
+  year: "2027"
+provisional: false
 rights: cleared
 ---
 Amor, tu cuerpo frutal
@@ -28,6 +26,6 @@ y mi guitarra te lleva
 hacia un país de agua fresca.
 
 Amor, mi espíritu está
-hambriento de tí, de arena y de mar.
+hambriento de ti, de arena y de mar.
 No sé si algún gavilán
 ha visto tu cuerpo salvaje.

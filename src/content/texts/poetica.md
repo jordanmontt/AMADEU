@@ -8,7 +8,7 @@ section: cancionero-1981
 order: 10
 kind: song
 notes: |-
-  [^1]: Éste es el primer poema que aparece en la edición de 1981 con el nombre de “Poética” pero que no figura en las ediciones de 1994 y 2013. El mismo poema aparece en Fuego desvelado con el nombre de “Arte Poética”. Este poema no tiene la versión cantada interpretada por Marcelo pero, sin embargo, si se conserva la partitura que está incluida en esta edición. La versión cantada de este poema (basada en la partitura de Marcelo pero interpretada por Rafael Urioste) se encuentra en el Archivo Digital Marcelo de Urioste (marcelodeurioste.com)
+  [^1]: Éste es el primer poema que aparece en la edición de 1981 con el nombre de “Poética” pero que no figura en las ediciones de 1995 y 2013. El mismo poema aparece en Fuego desvelado con el nombre de “Arte Poética”. Este poema no tiene la versión cantada interpretada por Marcelo pero, sin embargo, si se conserva la partitura que está incluida en esta edición. La versión cantada de este poema (basada en la partitura de Marcelo pero interpretada por Rafael Urioste) se encuentra en el Archivo Digital Marcelo de Urioste (marcelodeurioste.com)
 
   [^2]: En la edición de Fuego desvelado se eliminan las altibajas en la palabra “poema”, se incorporan signos de puntuación y se unen los versos de la siguiente forma: “El poema no es palabras en cascabel sonoro. Es / un canto hacia arriba de savias palpitantes, / crecer, hacerse fruto, anaranjando el aire como / un planeta herido, frutal, ebrio de vida.
 
@@ -20,7 +20,6 @@ notes: |-
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
-  pages: "4"
 provisional: false
 rights: cleared
 ---
@@ -40,7 +39,7 @@ se paga con la sangre
 Desde el dolor nos habla
 desde su fruta suave
 desde una zarza ardiente[^4]
-–esponja con vinagre
+ –esponja con vinagre
 
 ¡Qué le importa que cambies
 el ritmo y las palabras!
