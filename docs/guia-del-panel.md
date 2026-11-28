@@ -80,9 +80,12 @@ La página **Pendientes**, en `/admin/pendientes/`, muestra todo lo que todavía
 - derechos por confirmar;
 - dudas anotadas;
 - canciones sin grabación;
-- videos que no están en YouTube.
+- videos que no están en YouTube;
+- archivos sin usar.
 
 Cada tarea tiene un enlace para abrir la pieza en el panel.
+
+**Archivos sin usar.** Al borrar una ficha, el panel no borra su imagen o su audio: el archivo queda guardado. No impide publicar, pero ocupa lugar. Si sobra, bórralo en el panel, en **Recursos**.
 
 Para anotar una duda sobre una pieza, escríbela en **Qué falta revisar**. Aparece en Pendientes hasta que la borres.
 

@@ -69,3 +69,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0059](0059-admin-login-with-additions.md) | Admin login with Sveltia CMS Additions; Sveltia 5, in Spanish | Accepted |
 | [0060](0060-canonical-edition-from-word.md) | The canonical edition is imported from the editor's Word document | Accepted |
 | [0061](0061-no-automatic-dependency-updates.md) | No automatic dependency updates | Accepted |
+| [0062](0062-unused-media-files-are-pending-tasks.md) | Media files that no entry uses are pending tasks, not errors | Accepted |
