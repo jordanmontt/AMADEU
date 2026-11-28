@@ -1,0 +1,82 @@
+---
+/**
+ * Every text of the archive, by work and section, in the order the site shows them, with
+ * their order number (ADR 0059). Unpublished works are included and marked.
+ */
+import PageBand from '../../components/PageBand.astro';
+import AdminNav from '../../components/admin/AdminNav.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { allContent } from '../../data/catalog';
+import { es } from '../../i18n/es';
+import { worksOverview } from '../../lib/content/admin-overview';
+import { adminEditPath } from '../../lib/routes';
+
+const strings = es.adminOverview;
+const works = worksOverview(await allContent());
+---
+
+<BaseLayout title={strings.texts} noindex>
+  <PageBand title={strings.texts} subtitle={strings.textsIntro} />
+  <div class="overview">
+    <AdminNav />
+    {works.map((work) => (
+      <section aria-labelledby={`work-${work.id}`}>
+        <h2 id={`work-${work.id}`}>
+          {work.title}
+          {!work.published && <span class="status"> ({strings.notPublished})</span>}
+        </h2>
+        {work.sections.map((section) => (
+          <section aria-labelledby={`section-${work.id}-${section.id}`}>
+            <h3 id={`section-${work.id}-${section.id}`}>{section.title}</h3>
+            <ol>
+              {section.texts.map((text) => (
+                <li>
+                  <span class="order">{strings.order(text.data.order)}</span>
+                  <a href={adminEditPath('texts', text.id)} data-astro-reload>
+                    {text.data.title}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))}
+      </section>
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .overview {
+    padding: 2.5rem var(--gutter) 0;
+    max-width: calc(var(--measure-prose) + 2 * var(--gutter));
+  }
+  h2 {
+    font-size: var(--step-2);
+    margin: 2rem 0 0.5rem;
+  }
+  h3 {
+    font-size: var(--step-1);
+    margin: 1.5rem 0 0.5rem;
+  }
+  .status {
+    color: var(--ink-soft);
+    font-size: var(--step-0);
+    font-weight: 400;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    display: flex;
+    gap: 1rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .order {
+    color: var(--ink-soft);
+    min-width: 4rem;
+    font-variant-numeric: tabular-nums;
+  }
+</style>

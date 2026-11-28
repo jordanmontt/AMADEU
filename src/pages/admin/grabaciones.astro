@@ -1,0 +1,88 @@
+---
+/**
+ * Every recording of the archive with a player, to listen before editing (ADR 0059).
+ * Only published recordings have their audio on the site, so only they can play.
+ */
+import PageBand from '../../components/PageBand.astro';
+import AdminNav from '../../components/admin/AdminNav.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { allContent, catalog } from '../../data/catalog';
+import { es } from '../../i18n/es';
+import { recordingsOverview } from '../../lib/content/admin-overview';
+import { formatArchiveDate, formatDuration } from '../../lib/format';
+import { adminEditPath, audioPath } from '../../lib/routes';
+
+const strings = es.adminOverview;
+const published = new Set((await catalog()).recordings().map((recording) => recording.id));
+const recordings = recordingsOverview(await allContent());
+---
+
+<BaseLayout title={strings.recordings} noindex>
+  <PageBand title={strings.recordings} subtitle={strings.recordingsIntro} />
+  <div class="overview">
+    <AdminNav />
+    <ul class="list">
+      {recordings.map(({ recording, texts }) => (
+        <li>
+          <p class="title">{recording.data.title}</p>
+          <p class="meta">
+            {[
+              recording.data.collection,
+              recording.data.date === undefined
+                ? undefined
+                : formatArchiveDate(recording.data.date),
+              formatDuration(recording.data.durationSeconds),
+            ]
+              .filter((part) => part !== undefined)
+              .join(' · ')}
+            <br />
+            {texts.length === 0 ? strings.noText : strings.textsOf(texts)}
+          </p>
+          {published.has(recording.id) ? (
+            // Archival recordings have no caption files; the lyrics are on each text's page.
+            // eslint-disable-next-line astro/jsx-a11y/media-has-caption
+            <audio controls preload="none" src={audioPath(recording)}>
+              <a href={audioPath(recording)}>{recording.data.audio}</a>
+            </audio>
+          ) : (
+            <p class="meta">{strings.rightsPending}</p>
+          )}
+          <a href={adminEditPath('recordings', recording.id)} data-astro-reload>
+            {strings.edit}
+            <span class="visually-hidden"> «{recording.data.title}»</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>
+
+<style>
+  .overview {
+    padding: 2.5rem var(--gutter) 0;
+  }
+  .list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: var(--measure-prose);
+  }
+  .list li {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .title {
+    font-weight: 700;
+    margin: 0 0 0.2rem;
+  }
+  .meta {
+    color: var(--ink-soft);
+    font-size: var(--step--1);
+    margin: 0 0 0.5rem;
+  }
+  audio {
+    display: block;
+    width: 100%;
+    margin: 0 0 0.4rem;
+  }
+</style>

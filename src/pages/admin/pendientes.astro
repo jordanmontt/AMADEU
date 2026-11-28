@@ -5,6 +5,7 @@
  */
 import PageBand from '../../components/PageBand.astro';
 import PendingTaskList from '../../components/PendingTaskList.astro';
+import AdminNav from '../../components/admin/AdminNav.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { allContent } from '../../data/catalog';
 import { es } from '../../i18n/es';
@@ -16,6 +17,7 @@ const groups = groupPendingTasks(pendingTasks(await allContent()));
 <BaseLayout title={es.pendingTasks.title} noindex>
   <PageBand title={es.pendingTasks.title} />
   <div class="pending">
+    <AdminNav />
     <p class="intro">{es.pendingTasks.intro}</p>
     <PendingTaskList groups={groups} />
   </div>
