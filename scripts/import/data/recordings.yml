@@ -107,7 +107,6 @@
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
-  review: Misma duración que «Navigari neccesse est»; revisar si el archivo está bien nombrado.
 - source: 000 ARCHIVO MARCELO 2/Audios Marcelo/Madre.mp3
   id: madre-casera
   title: Madre
@@ -218,21 +217,13 @@
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
-- source: 000 ARCHIVO MARCELO 2/Audios Marcelo/Recitales y Tracks/TRACK008.mp3
-  id: track-008
-  title: Track 008
-  kind: song
-  texts: []
-  rights: pending
-  review: Procedencia, fecha y derechos por confirmar.
 - source: 000 ARCHIVO MARCELO 2/Videos Marcelo/Alcalde de la Cancion.mp4
   id: alcalde-de-la-cancion-mp4
   title: Alcalde de la canción
   kind: song
   texts:
     - alcalde-de-la-cancion
-  rights: pending
-  review: Procedencia, fecha y derechos por confirmar.
+  rights: cleared
 - source: 000 ARCHIVO MARCELO 3/Audios Marcelo/Arbol de fuego y de sangre con 1 2 3 al inicio.mp3
   id: arbol-de-fuego-y-de-sangre-casera
   title: Árbol de fuego y de sangre
@@ -443,14 +434,6 @@
   collection: Recitales
   venue: Espacio Portales, La Paz
   rights: cleared
-  review: Fecha por confirmar.
-- source: 000 ARCHIVO MARCELO 3/Audios Marcelo/Recitales y Tracks/TRACK017.mp3
-  id: track-017
-  title: Track 017
-  kind: song
-  texts: []
-  rights: pending
-  review: Procedencia, fecha y derechos por confirmar.
 - source: 000 ARCHIVO MARCELO 3/Audios Marcelo/Recitales y Tracks/Talisman de Viento 1986.mp3
   id: talisman-de-viento-lectura-1986
   title: Talismán de viento (lectura, 1986)
@@ -465,8 +448,7 @@
   kind: song
   texts:
     - america
-  rights: pending
-  review: Procedencia, fecha y derechos por confirmar.
+  rights: cleared
 - source: 000 ARCHIVO MARCELO 4/Audios Marcelo/Amasar el viejo pan con nueva harina.mp3
   id: amasar-el-viejo-pan-con-nueva-harina-casera
   title: Amasar el viejo pan con nueva harina
@@ -628,7 +610,6 @@
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
-  review: Misma duración que «Juglar amador»; revisar si el archivo está bien nombrado.
 - source: 000 ARCHIVO MARCELO 4/Audios Marcelo/No pudo ser.mp3
   id: no-pudo-ser-casera
   title: No pudo ser
@@ -728,18 +709,10 @@
   date: '1981'
   venue: Alianza Francesa, La Paz
   rights: cleared
-- source: 000 ARCHIVO MARCELO 4/Audios Marcelo/Recitales y Tracks/TRACK111.mp3
-  id: track-111
-  title: Track 111
-  kind: song
-  texts: []
-  rights: pending
-  review: Procedencia, fecha y derechos por confirmar.
 - source: 000 ARCHIVO MARCELO 4/Videos Marcelo/Amasar el viejo pan con nueva harina.mp4
   id: amasar-el-viejo-pan-con-nueva-harina-mp4
   title: Amasar el viejo pan con nueva harina
   kind: song
   texts:
     - amasar-el-viejo-pan-con-nueva-harina
-  rights: pending
-  review: Procedencia, fecha y derechos por confirmar.
+  rights: cleared

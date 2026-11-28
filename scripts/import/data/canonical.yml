@@ -71,9 +71,6 @@ sections:
         id: cordillera-de-los-andes
         title: Cordillera Real
         altTitles: [{ title: Cordillera de los Andes, source: Ediciones de 1994 y 2013 }]
-        review: >-
-          El texto canónico titula «Cordillera de Real» y su tabla de contenido «CORDILLERA DE
-          REAL»; aquí se usa «Cordillera Real», como la grabación. Confirmar el título.
       - printed: Los decretos del amor
         id: los-decretos-del-amor
       - printed: Árbol de fuego

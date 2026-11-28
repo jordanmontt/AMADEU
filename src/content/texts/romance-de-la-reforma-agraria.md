@@ -1,6 +1,6 @@
 ---
 title: Romance de la Reforma Agraria
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 380
 kind: poem

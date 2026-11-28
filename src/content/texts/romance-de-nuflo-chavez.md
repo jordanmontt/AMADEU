@@ -1,6 +1,6 @@
 ---
 title: Romance de Ñuflo Chávez
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 170
 kind: poem

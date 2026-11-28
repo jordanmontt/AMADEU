@@ -1,6 +1,6 @@
 ---
 title: Romance del héroe descuartizado
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 210
 kind: poem

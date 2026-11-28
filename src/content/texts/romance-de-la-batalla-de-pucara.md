@@ -1,6 +1,6 @@
 ---
 title: Romance de la Batalla de Pucara
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 410
 kind: poem

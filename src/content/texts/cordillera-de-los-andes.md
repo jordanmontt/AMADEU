@@ -16,7 +16,6 @@ edition:
   year: "2027"
   pages: "21"
 provisional: false
-review: El texto canónico titula «Cordillera de Real» y su tabla de contenido «CORDILLERA DE REAL»; aquí se usa «Cordillera Real», como la grabación. Confirmar el título.
 rights: cleared
 ---
 Estos gigantes de nieve, jay

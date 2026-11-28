@@ -1,6 +1,6 @@
 ---
 title: Romance de las palabras de amor
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 350
 kind: poem

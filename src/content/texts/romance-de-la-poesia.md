@@ -1,6 +1,6 @@
 ---
 title: Romance de la poesía
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 470
 kind: poem

@@ -1,6 +1,6 @@
 ---
 title: Los Guerrilleros
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 240
 kind: poem

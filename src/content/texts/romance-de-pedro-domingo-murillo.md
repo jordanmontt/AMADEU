@@ -1,6 +1,6 @@
 ---
 title: Romance de Pedro Domingo Murillo
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 230
 kind: poem

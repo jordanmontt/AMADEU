@@ -1,6 +1,6 @@
 ---
 title: La muerte del Illimani
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 50
 kind: poem

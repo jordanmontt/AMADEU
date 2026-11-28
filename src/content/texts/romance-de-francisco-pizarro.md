@@ -1,6 +1,6 @@
 ---
 title: Romance de Francisco Pizarro
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 140
 kind: poem

@@ -1,6 +1,6 @@
 ---
 title: Romance de Todos los Santos
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 420
 kind: poem

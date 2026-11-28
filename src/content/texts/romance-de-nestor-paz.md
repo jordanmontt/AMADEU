@@ -1,6 +1,6 @@
 ---
 title: Romance de Nestor Paz
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 390
 kind: poem

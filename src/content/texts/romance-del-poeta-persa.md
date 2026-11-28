@@ -1,6 +1,6 @@
 ---
 title: Romance del poeta persa
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 430
 kind: poem

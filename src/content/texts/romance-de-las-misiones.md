@@ -1,6 +1,6 @@
 ---
 title: Romance de las Misiones
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 180
 kind: poem

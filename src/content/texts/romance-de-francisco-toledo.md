@@ -1,6 +1,6 @@
 ---
 title: Romance de Francisco Toledo
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 160
 kind: poem

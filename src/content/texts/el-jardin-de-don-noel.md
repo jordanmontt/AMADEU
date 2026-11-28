@@ -1,6 +1,6 @@
 ---
 title: El jardín de don Noel
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 460
 kind: poem

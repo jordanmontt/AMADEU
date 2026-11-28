@@ -1,6 +1,6 @@
 ---
 title: Romance de Diego Calahumana
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 10
 kind: poem

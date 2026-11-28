@@ -1,6 +1,6 @@
 ---
 title: Romance de Juan Wallparrimachi
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 260
 kind: poem

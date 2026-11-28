@@ -1,6 +1,6 @@
 ---
 title: Romance de Pedro Cieza de Leon
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 30
 kind: poem

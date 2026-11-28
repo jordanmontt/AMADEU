@@ -1,6 +1,6 @@
 ---
 title: Romance del Cerro Rico de Potosí
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 130
 kind: poem

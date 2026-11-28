@@ -1,6 +1,6 @@
 ---
 title: Romance del caminante
-work: sangre-y-sueno
+work: relatos-poeticos
 section: relatos-poeticos
 order: 480
 kind: poem
