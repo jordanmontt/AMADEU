@@ -38,8 +38,11 @@ function display(field: RecordField): string {
 
 <dl class="record">
   {fields.map((field) => (
-    <div data-dc={DUBLIN_CORE[field.key]}>
-      <dt>{strings.fields[field.key]}</dt>
+    <div
+      data-dc={DUBLIN_CORE[field.key]}
+      data-pagefind-ignore={field.key === 'permalink' ? 'all' : undefined}
+    >
+      <dt data-pagefind-ignore>{strings.fields[field.key]}</dt>
       <dd>
         {field.href === undefined ? display(field) : <a href={field.href}>{display(field)}</a>}
       </dd>

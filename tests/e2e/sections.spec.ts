@@ -106,6 +106,17 @@ test.describe('site sections', () => {
     await expect(page.getByRole('link', { name: 'Cordillera Real' })).toBeVisible();
   });
 
+  test('search results quote the content, not labels or buttons (RF-35)', async ({ page }) => {
+    await page.goto('/buscar/');
+    await page.getByRole('textbox', { name: 'Buscar' }).fill('Cordillera de los Andes');
+    const result = page.locator('.pagefind-ui__result').first();
+
+    await expect(result).toContainText('Cordillera de los Andes');
+    await expect(result).not.toContainText(
+      /Ficha|Grabaciones|Versión principal|Notas de la edición|Enlace para citar|Ampliar/,
+    );
+  });
+
   test('the search finds texts by their words (RF-35)', async ({ page }) => {
     await page.goto('/');
     // Reached by client-side navigation, as visitors do: the search box must still start.
