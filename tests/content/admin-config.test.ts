@@ -265,10 +265,12 @@ describe('admin panel configuration (RF-66)', () => {
     const image = artworks.find((field) => field.name === 'image');
     const audio = (collection('recordings').fields ?? []).find((field) => field.name === 'audio');
 
+    // Images through the global folder and its alias, also when an existing one is picked
+    // (ADR 0063); audio relative to src/content/recordings/.
     expect(config.media_folder).toBe('src/content/media/images');
-    // Relative to each collection's folder, src/content/<collection>/.
-    expect(image?.media_folder).toBe('../media/images');
-    expect(image?.public_folder).toBe('../media/images');
+    expect(config.public_folder).toBe('@media/images');
+    expect(image?.media_folder).toBeUndefined();
+    expect(image?.public_folder).toBeUndefined();
     expect(audio?.media_folder).toBe('../media/audio');
   });
 });

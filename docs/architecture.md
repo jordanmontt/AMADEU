@@ -153,7 +153,7 @@ erDiagram
 - **Each relation is stored on one side only:** media point to texts; a panel points to its sheet. The `Catalog` derives the other direction, so the two sides can never disagree.
 - Rights (`cleared` / `pending` / `restricted`) live on texts, recordings, artworks and videos.
 - `review` (texts, recordings, artworks, videos) records what the Foundation still has to check; `notes` are permanent archival notes.
-- Media live next to the content: `media/audio/` (a recording stores the file name) and `media/images/` (an artwork stores a path relative to its file, resolved by Astro's `image()`).
+- Media live next to the content: `media/audio/` (a recording stores the file name) and `media/images/` (an artwork stores `@media/images/<file>`, an alias set in `astro.config.mjs` and resolved by Astro's `image()`, [ADR 0063](adr/0063-image-paths-through-an-alias.md)).
 
 ## 5. Runtime views
 

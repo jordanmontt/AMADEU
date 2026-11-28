@@ -30,7 +30,7 @@ describe('artwork import', () => {
       inscription: 'Sangre y sueño',
       sheet: 'dibujo-12',
       texts: ['sangre-y-sueno'],
-      image: '../media/images/dibujo-12a.webp',
+      image: '@media/images/dibujo-12a.webp',
       sourceFile: '12A.tif',
       alt: 'Viñeta a tinta de un bosque de pinos.',
       rights: 'cleared',

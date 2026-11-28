@@ -39,7 +39,7 @@ export function artworkData(item: ArtworkManifestItem): Record<string, unknown> 
     ...optional('place'),
     ...optional('sheet'),
     texts: [...item.texts],
-    image: `../media/images/${imageFileName(item)}`,
+    image: `@media/images/${imageFileName(item)}`,
     sourceFile: basename(item.source),
     alt: item.alt,
     ...optional('notes'),

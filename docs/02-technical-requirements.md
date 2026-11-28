@@ -109,7 +109,7 @@ Every entry also has its `id` (the file name), which is not a field.
 - Description: `kind` (`drawing` | `watercolor` | `painting` | `photo` | `document` | `poster`), `technique`, `dimensions`, `date`, `place`, `series`.
 - Sheets and panels: `sheet` (ref artworks: the sheet a panel belongs to). A sheet's panels are derived.
 - Relations: `texts[]` (ref texts it illustrates).
-- Image: `image` (file in `src/content/media/images/`, validated and processed by Astro's `image()` schema helper, which also provides width and height), `originalUrl` (Internet Archive), `sourceFile` (file name in the digitized archive).
+- Image: `image` (file in `src/content/media/images/`, written `@media/images/<file>` ([ADR 0063](adr/0063-image-paths-through-an-alias.md)), validated and processed by Astro's `image()` schema helper, which also provides width and height), `originalUrl` (Internet Archive), `sourceFile` (file name in the digitized archive).
 - Other: `rating` (1–3, from the inventory), `animated` (boolean), `rights`, `rightsHolder`, `license`, `alt` (alternative text, **mandatory**).
 
 **`videos`**:
@@ -159,7 +159,7 @@ Every record page also emits schema.org JSON-LD (`CreativeWork`, `MusicRecording
 
 - **RT-30. Sveltia CMS** served as a static SPA at `/admin` (`public/admin/index.html` + `config.yml`) ([ADR 0028](adr/0028-sveltia-cms.md)).
 - **RT-31. Authentication with Sveltia CMS Additions** (free Cloudflare Worker): the editor logs in with a **username and password** created by the administrator; no GitHub account. ([ADR 0029](adr/0029-admin-username-password.md)).
-- **RT-32. Uploads into the repository** with Sveltia's default (internal) media library: per-field folders `src/content/media/images/` (images) and `src/content/media/audio/` (audio), with the upload limits of RT-23.
+- **RT-32. Uploads into the repository** with Sveltia's default (internal) media library: the global folder `src/content/media/images/` for images, stored as `@media/images/<file>` (ADR 0063), and the recording field's folder `src/content/media/audio/` for audio, with the upload limits of RT-23.
 - **RT-33. Spanish UI.** Every field label, hint and message of `config.yml` is in Spanish. Sveltia's own menus follow each browser's language (it has es-ES and es-CO), or the editor's choice in its settings; it cannot be forced from the configuration ([ADR 0055](adr/0055-admin-panel-configuration.md)).
 - **RT-34. Relations** use Sveltia `relation` fields that store `id`s, and `reference()` in the Astro schemas.
 - **RT-35. Direct publishing** (RF-70). No editorial workflow: every save is a commit on `main` that triggers the pipeline ([ADR 0031](adr/0031-direct-publishing.md)).

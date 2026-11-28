@@ -18,15 +18,21 @@ export function filesIn(folder: string): string[] {
     : [];
 }
 
+/** How an artwork names its image: `@media/images/<file>`, resolved by an alias (ADR 0063). */
+export const MEDIA_ALIAS = '@media/';
+
 /**
  * Absolute path of the image of every artwork. Read from the raw files because Astro's
- * `image()` helper replaces the path with the optimized image.
+ * `image()` helper replaces the path with the optimized image. A path that does not use the
+ * alias is returned as written, so the content test can report it.
  */
 export function artworkImagePaths(contentDir: string): string[] {
   const folder = join(contentDir, 'artworks');
   return filesIn(folder).map((file) => {
     const data = parse(readFileSync(join(folder, file), 'utf8')) as { image: string };
-    return resolve(folder, data.image);
+    return data.image.startsWith(MEDIA_ALIAS)
+      ? resolve(contentDir, 'media', data.image.slice(MEDIA_ALIAS.length))
+      : data.image;
   });
 }
 

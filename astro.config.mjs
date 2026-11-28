@@ -1,4 +1,5 @@
 // @ts-check
+import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 
@@ -22,6 +23,15 @@ const fixtureBuild = process.env.CONTENT_DIR
     }
   : { cacheDir: './node_modules/.astro' };
 
+/**
+ * Artwork images are written as `@media/images/<file>` (ADR 0063): the one path the admin
+ * panel stores both when an image is uploaded and when an existing one is picked. Astro hands
+ * that path to Vite, which resolves it with this alias, in whichever content folder is built.
+ */
+const mediaAlias = {
+  '@media': resolve(inProject('./'), process.env.CONTENT_DIR ?? 'src/content', 'media'),
+};
+
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
   output: 'static',
@@ -32,4 +42,5 @@ export default defineConfig({
   // Pages are built as folders and every link ends in "/". 'always' would be stricter, but
   // `astro dev` then refuses `/audio/<file>.mp3`, which the build serves fine (ADR 0050).
   trailingSlash: 'ignore',
+  vite: { resolve: { alias: mediaAlias } },
 });

@@ -1,6 +1,6 @@
 title: Dibujo de prueba
 kind: drawing
 texts: [t-cordillera]
-image: ../media/images/dibujo-prueba.webp
+image: '@media/images/dibujo-prueba.webp'
 alt: Un hombre con sombrero de copa toca la guitarra
 rights: cleared

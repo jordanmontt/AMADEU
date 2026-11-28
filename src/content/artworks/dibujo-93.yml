@@ -4,7 +4,7 @@ technique: Tinta sobre papel
 inscription: Alcalde de la canción
 texts:
   - alcalde-de-la-cancion
-image: ../media/images/dibujo-93.webp
+image: '@media/images/dibujo-93.webp'
 sourceFile: 93.tif
 alt: 'Dibujo a tinta: el hombre del sombrero de copa toca la guitarra frente a una iglesia colonial y casas, con un largo verso manuscrito.'
 review: Relación con la canción propuesta en la carga inicial a partir de la inscripción; confirmar.

@@ -24,7 +24,7 @@ describe.each([
     expect(missing).toEqual([]);
   });
 
-  it('has an image file for every artwork, inside the media folder', () => {
+  it('has an image file for every artwork, named through the @media alias (ADR 0063)', () => {
     const paths = artworkImagePaths(contentDir);
 
     expect(paths.filter((path) => !existsSync(path))).toEqual([]);

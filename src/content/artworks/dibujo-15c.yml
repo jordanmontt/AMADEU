@@ -3,7 +3,7 @@ kind: drawing
 technique: Tinta sobre papel
 inscription: …bajo el árbol prohibido
 texts: []
-image: ../media/images/dibujo-15c.webp
+image: '@media/images/dibujo-15c.webp'
 sourceFile: 15C.tif
 alt: 'Dibujo a tinta: un gran árbol bajo las estrellas con una pequeña figura debajo.'
 rights: cleared
