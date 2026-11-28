@@ -65,6 +65,12 @@ test.describe('text page @phone', () => {
     await expect(page).toHaveURL(/#llamada-1$/);
   });
 
+  test('keeps the indentation of verses (RF-16)', async ({ page }) => {
+    const stanza = page.locator('.verses p').first();
+
+    await expect(stanza).toHaveCSS('white-space', 'pre-wrap');
+  });
+
   test('names the edition the text comes from and says it is provisional (RF-22)', async ({
     page,
   }) => {

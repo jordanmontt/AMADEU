@@ -13,7 +13,8 @@ const NOT_CHECKED_YET: Readonly<Record<string, string>> = {
   'RF-45': 'design tone: reviewed by eye; visual tests postponed until after v1',
   'RF-46': 'design tone: reviewed by eye; visual tests postponed until after v1',
   'RF-55': 'Spanish only, every string in src/i18n/es.ts: enforced by code review',
-  'RF-70': 'H7: publishing on save needs the deployment pipeline',
+  'RF-70':
+    'checked by hand on 2026-11-28: CI publishes every push to main in 5 to 10 minutes, not 1 to 2; decision pending',
   'RF-80': 'Android app, after v1',
   'RF-81': 'Android app, after v1',
   'RF-82': 'Android app, after v1',
