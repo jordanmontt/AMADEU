@@ -35,7 +35,7 @@ En cada una, **Editar** abre la pieza en el panel.
 
 Cuando guardas, el cambio aparece en el sitio **en unos minutos (entre 5 y 10)**. No hay que aprobarlo.
 
-Antes de publicar, el sistema revisa que todo esté bien: fechas bien escritas, enlaces que apunten a piezas que existen, campos obligatorios llenos. Si algo está mal, **no se publica nada** y el sitio sigue como estaba. El error queda registrado para quien administra el sitio. Si tu cambio no aparece después de unos minutos, avísale.
+Antes de publicar, el sistema revisa que todo esté bien: fechas bien escritas, enlaces que apunten a piezas que existen, campos obligatorios llenos. Si algo está mal, **no se publica nada** y el sitio sigue como estaba. El error queda registrado para quien administra el sitio, y mientras no se arregle tampoco se publican los cambios que vengan después. Si tu cambio no aparece después de 15 minutos, avísale a Sebastián.
 
 ## Agregar un texto
 
@@ -58,7 +58,7 @@ Antes de publicar, el sistema revisa que todo esté bien: fechas bien escritas, 
 ## Agregar una imagen
 
 1. En **Imágenes**, pulsa **Nuevo**.
-2. Sube la **imagen**, de hasta 10 MB. El sitio la optimiza solo.
+2. Sube la **imagen**, de hasta 10 MB. El sitio la optimiza solo. Antes de subirla, mira en la página **Imágenes** si ya está en el archivo: muchos cuadros ya están cargados, y una misma obra no debe tener dos fichas.
 3. Escribe la **descripción para quien no ve la imagen**. Es obligatoria: describe lo que se ve en una o dos frases. Por ejemplo: «Dibujo a tinta: un hombre de sombrero de copa toca la guitarra frente a una iglesia».
 4. En **Textos que ilustra**, elige los textos. El dibujo aparecerá en la página de cada uno.
 5. Si es una viñeta recortada de una hoja con varios dibujos, elige la hoja en **Hoja de la que es una viñeta**.
