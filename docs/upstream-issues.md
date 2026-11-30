@@ -10,7 +10,7 @@ Each entry says where the problem is, what we observed (*verified* or *suspected
 - **Component:** Pages static asset serving
 - **Observed:** *verified* on 2026-11-30 on https://marcelo-de-urioste.pages.dev/: a GET with `Range: bytes=0-1` on `/audio/ya-que-la-vida-es-asi-casera.mp3` returns `200` and the whole file (3,091,644 bytes), with no `Content-Range` or `Accept-Ranges`. The same happens for `/favicon.png`, so it is not specific to audio or to our headers. Safari on iOS starts every media load with that probe and needs a `206` reply, so the Foundation reported that the audio does not play on phones; browsers that do play it cannot seek, so the slider jumps back. A Cloudflare docs pull request (cloudflare/cloudflare-docs#34856) reports the same for Workers static assets and says Pages documents it.
 - **Expected / proposal:** answer Range requests on static assets with `206 Partial Content`, as any web server does.
-- **Our workaround:** none yet; the options were put to the developer on 2026-11-30.
+- **Our workaround:** a Pages Function on `/audio/*` that cuts the part out of the whole file (`functions/audio/[file].ts`, `src/lib/byte-range.ts`, ADR 0064), chosen by the developer on 2026-11-30.
 - **Status:** candidate
 - **Date found:** 2026-11-30
 
