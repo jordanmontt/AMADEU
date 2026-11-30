@@ -21,6 +21,7 @@ const labels: FilterLabels = {
   collection: 'Procedencia',
   technique: 'Técnica',
   series: 'Serie',
+  text: 'Canción',
   kinds: {
     song: 'Canción',
     recital: 'Recital',
@@ -111,8 +112,16 @@ describe('Galería filters (RF-26)', () => {
       serie: [],
       anio: ['1993'],
       obra: ['sangre-y-sueno'],
+      cancion: ['cordillera'],
     });
     expect(artworkValues(catalog, painting, labels).obra).toEqual([]);
+  });
+
+  it('filters by the song each artwork illustrates, named by its title (RF-29)', () => {
+    const song = artworkFacets(catalog, labels).find((facet) => facet.key === 'cancion');
+
+    expect(song?.label).toBe('Canción');
+    expect(song?.labelOf?.('cordillera')).toBe('Cordillera Real');
   });
 
   it('offers only the facets that tell artworks apart', () => {

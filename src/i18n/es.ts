@@ -166,6 +166,7 @@ export const es = {
     collection: 'Procedencia',
     technique: 'Técnica',
     series: 'Serie',
+    text: 'Canción',
     all: 'Todos',
     option: (label: string, count: number) => `${label} (${String(count)})`,
     clear: 'Quitar filtros',

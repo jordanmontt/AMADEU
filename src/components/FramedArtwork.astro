@@ -19,6 +19,8 @@ interface Props {
   widths?: number[];
   caption?: boolean;
   link?: boolean;
+  /** Where the link leads; the artwork's own page unless said otherwise. */
+  href?: string;
   loading?: 'lazy' | 'eager';
   /** Show the animated version, if the artwork has one (where it is shown large). */
   animate?: boolean;
@@ -30,6 +32,7 @@ const {
   widths = [480, 800, 1200, 1600],
   caption = true,
   link = true,
+  href = artworkPath(artwork),
   loading = 'lazy',
   animate = false,
 } = Astro.props;
@@ -43,14 +46,14 @@ const captionText = [artwork.data.title, artwork.data.technique, artwork.data.da
 <figure class="framed">
   {animation !== undefined ? (
     link ? (
-      <a href={artworkPath(artwork)}>
+      <a href={href}>
         <AnimatedDrawing {...{ artwork, animation, sizes, widths, loading }} />
       </a>
     ) : (
       <AnimatedDrawing {...{ artwork, animation, sizes, widths, loading }} />
     )
   ) : link ? (
-    <a href={artworkPath(artwork)}>
+    <a href={href}>
       <Image src={image} alt={artwork.data.alt} widths={widths} sizes={sizes} loading={loading} />
     </a>
   ) : (

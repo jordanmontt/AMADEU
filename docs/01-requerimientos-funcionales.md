@@ -104,6 +104,7 @@ Inicio
 - **RF-27.** Cada pieza se ve en buena resolución con **zoom y desplazamiento**. El zoom profundo queda para el futuro.
 - **RF-28.** Las **hojas con varios paneles** se muestran como «hoja completa» y sus paneles sueltos como piezas relacionadas, enlazadas en ambos sentidos.
 - **RF-29.** La ficha de un dibujo enlaza el texto o la canción que ilustra.
+  - Al hacer clic en un dibujo de la página de una canción se abre la galería filtrada por esa canción, con todos sus dibujos. La galería tiene un filtro «Canción». Lo pidió la Fundación el 30 de noviembre de 2026.
 
 ### 5.6 Videos
 

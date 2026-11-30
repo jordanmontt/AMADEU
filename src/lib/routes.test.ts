@@ -4,6 +4,7 @@ import {
   adminEditPath,
   artworkPath,
   audioPath,
+  artworksOfTextPath,
   currentSection,
   permalinkPath,
   sectionPath,
@@ -34,6 +35,12 @@ describe('routes', () => {
   it('places gallery images and videos at their permanent id', () => {
     expect(artworkPath(anArtwork('alcalde-de-la-cancion'))).toBe('/galeria/alcalde-de-la-cancion/');
     expect(videoPath(aVideo('america-precolombina'))).toBe('/videos/america-precolombina/');
+  });
+
+  it('leads from a song to the gallery of its drawings (RF-29)', () => {
+    expect(artworksOfTextPath(aText('alcalde-de-la-cancion'))).toBe(
+      '/galeria/?cancion=alcalde-de-la-cancion',
+    );
   });
 
   it('serves the audio of a recording under /audio/ by its file name', () => {
