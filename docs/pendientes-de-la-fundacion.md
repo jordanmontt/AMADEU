@@ -7,8 +7,15 @@ La página **Pendientes** (`/admin/pendientes/`) muestra siempre la lista al dí
 ## Preguntas para Oscar sobre sus cambios del 28 de noviembre
 
 1. **«La enamorada del sol» quedó marcada como provisional.** ¿Fue a propósito? La marca avisa en el sitio que el texto no es definitivo.
+2. **Imágenes que se duplican al editar textos** (revisión del 30 de noviembre). ¿Qué pasos seguiste, y qué comandos no respondieron? Para poner una imagen en un texto, la imagen se abre desde su propia ficha y se elige el texto en «Textos que ilustra»; está explicado en la guía del panel (`/admin/guia/`).
 
 Resuelto el 30 de noviembre: «Luna Andina» y «Lunita lunita» eran el mismo cuadro. Quedó una sola ficha, «Luna Andina», con la inscripción «Lunita lunita», y se borraron las dos copias sin usar.
+
+## Para Rafo
+
+1. **Las intervenciones de los recitales.** Para escuchar cada canción o intervención por separado (por ejemplo Julio de la Vega, Yolanda Bedregal, Armando Soriano Badani), una lista «minuto — título» por grabación.
+2. **Las dos lecturas de *Talismán de viento*.** ¿Es «Talismán de viento (lectura)» la misma grabación que la «Presentación de Talismán de viento (1986)»? Duran casi lo mismo (31:16 y 31:24).
+3. **Probar el audio en un iPhone**: que suene y que la bolita del reproductor se pueda mover.
 
 ## Escaneos que faltan
 
