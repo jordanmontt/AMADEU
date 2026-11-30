@@ -3,6 +3,7 @@ texts: [t-cordillera]
 kind: song
 date: '1984'
 collection: 'Sangre y Sueño (1984)'
+trackNumber: 1
 durationSeconds: 60
 audio: silencio.mp3
 credits:

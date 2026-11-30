@@ -7,3 +7,10 @@ cover: dibujo-prueba
 sections:
   - { id: cancionero, title: Libro de canciones, slug: cancionero, order: 2 }
   - { id: relatos, title: Relatos poéticos, slug: relatos, order: 1 }
+  - {
+      id: disco-1984,
+      title: Disco Sangre y Sueño (1984),
+      slug: disco-1984,
+      order: 3,
+      recordings: 'Sangre y Sueño (1984)',
+    }

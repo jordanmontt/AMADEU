@@ -26,9 +26,14 @@ interface Props {
 
 const { work } = Astro.props;
 const archive = await catalog();
-const sections = archive
-  .sectionsOf(work)
-  .map((section) => ({ section, texts: archive.textsIn(work, section) }));
+const sections = archive.sectionsOf(work).map((section) => ({
+  section,
+  texts: archive.textsIn(work, section),
+  tracks: archive.tracksIn(section).map(({ recording, text }) => ({
+    title: recording.data.title,
+    href: text === undefined ? undefined : textPath(archive.workOf(text), text),
+  })),
+}));
 const cover = archive.coverOf(work);
 const coverImage = cover === undefined ? undefined : await artworkImage(cover);
 const playlist = archive

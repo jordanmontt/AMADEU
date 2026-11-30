@@ -76,6 +76,7 @@ Inicio
 ### 5.2 Página de la obra (*Sangre y Sueño*)
 
 - **RF-13.** Muestra la presentación y el contexto de la obra, y el índice de secciones y textos en el orden definido en el admin.
+  - Una parte de la obra puede ser un **disco**: muestra sus temas en el orden del disco, cada uno enlazado a su letra. *Sangre y Sueño* tiene tres partes, como la edición conmemorativa: la de 1981, el disco de 1984 y la de 1995.
 - **RF-14.** Tiene un acceso para **escuchar toda la obra** (cola de reproducción con las grabaciones principales en orden).
 - **RF-15.** Es la página a la que lleva el **QR único** del libro (ver RF-60).
 
@@ -217,8 +218,7 @@ Son tareas de la Fundación o de los editores, no decisiones de diseño. Los pen
 
 - El texto canónico de *Sangre y Sueño*, que está en elaboración.
 - El escaneo de un ejemplar de la edición de 1981, para el facsímil.
-- Las autorizaciones de derechos: TVB/Bolivisión, Discolandia, Pro-Audio, Radio Cristal, Montgomery County y Plural editores (texto).
-- El audio de los temas del LP de 1984 que faltan: *Luna Andina*, *La clara melodía del amor* y *Lago Sagrado (Titicaca)*.
+- Las autorizaciones de derechos: TVB/Bolivisión, Pro-Audio, Radio Cristal, Montgomery County y Plural editores (texto).
 - Resolver los duplicados y los nombres dudosos del archivo.
 - Relacionar los códigos del inventario de dibujos con los nombres de archivo.
 - Tener el logo en formato vectorial.

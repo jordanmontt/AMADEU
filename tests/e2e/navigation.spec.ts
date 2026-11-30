@@ -39,7 +39,19 @@ test.describe('navigation through a work @phone', () => {
     await expect(page.getByRole('heading', { level: 2 })).toHaveText([
       'Relatos poéticos',
       'Libro de canciones',
+      'Disco Sangre y Sueño (1984)',
     ]);
+  });
+
+  test('a part that is a record lists its tracks, each linked to its lyrics (RF-13)', async ({
+    page,
+  }) => {
+    await page.goto('/sangre-y-sueno/');
+
+    const disc = page.getByRole('region', { name: 'Disco Sangre y Sueño (1984)' });
+    await expect(disc.getByText('1 tema')).toBeVisible();
+    await disc.getByRole('link', { name: 'Cordillera Real' }).click();
+    await expect(page).toHaveURL('/sangre-y-sueno/cordillera-real/');
   });
 
   test('texts without cleared rights are not published (RF-57)', async ({ page }) => {
@@ -52,7 +64,10 @@ test.describe('navigation through a work @phone', () => {
 
   test('a text page shows the text and links back to its work (RF-16)', async ({ page }) => {
     await page.goto('/sangre-y-sueno/');
-    await page.getByRole('link', { name: 'Cordillera Real' }).click();
+    await page
+      .getByRole('region', { name: 'Libro de canciones' })
+      .getByRole('link', { name: 'Cordillera Real' })
+      .click();
 
     await expect(page).toHaveURL('/sangre-y-sueno/cordillera-real/');
     await expect(page.getByText('Primer verso de prueba')).toBeVisible();

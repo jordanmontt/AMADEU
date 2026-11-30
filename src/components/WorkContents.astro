@@ -1,6 +1,7 @@
 ---
 /**
- * Table of contents of a work: its sections in editorial order, each with its texts.
+ * Table of contents of a work: its sections in editorial order, each with its texts. A part
+ * that is a record (the 1984 disc) lists its tracks instead, each linked to its lyrics.
  */
 import { es } from '../i18n/es';
 import type { TextEntry, WorkEntry } from '../lib/content/collections';
@@ -10,7 +11,12 @@ import { textPath } from '../lib/routes';
 
 interface Props {
   work: WorkEntry;
-  sections: readonly { section: Section; texts: readonly TextEntry[] }[];
+  sections: readonly {
+    section: Section;
+    texts: readonly TextEntry[];
+    /** The tracks of a part that is a record; `href` leads to the lyrics, when there are any. */
+    tracks?: readonly { title: string; href: string | undefined }[];
+  }[];
   /** Heading level of the section titles, so the outline stays correct where it is used. */
   headingLevel?: 2 | 3;
   /** Each text's values for the Leer filters, by text id (RF-07). */
@@ -25,7 +31,7 @@ const valuesOf = (text: TextEntry): string | undefined => {
 const Heading = headingLevel === 3 ? 'h3' : 'h2';
 ---
 
-{sections.map(({ section, texts }) => (
+{sections.map(({ section, texts, tracks = [] }) => (
   <section
     aria-labelledby={`section-${section.id}`}
     class="section"
@@ -34,14 +40,33 @@ const Heading = headingLevel === 3 ? 'h3' : 'h2';
     <Heading id={`section-${section.id}`} class="section-title">
       {section.title}
     </Heading>
-    <p class="count">{es.work.textCount(texts.length)}</p>
-    <ol>
-      {texts.map((text) => (
-        <li data-filter-values={valuesOf(text)}>
-          <a href={textPath(work, text)}>{text.data.title}</a>
-        </li>
-      ))}
-    </ol>
+    {section.recordings === undefined ? (
+      <>
+        <p class="count">{es.work.textCount(texts.length)}</p>
+        <ol>
+          {texts.map((text) => (
+            <li data-filter-values={valuesOf(text)}>
+              <a href={textPath(work, text)}>{text.data.title}</a>
+            </li>
+          ))}
+        </ol>
+      </>
+    ) : (
+      <>
+        <p class="count">{es.work.trackCount(tracks.length)}</p>
+        <ol class="tracks">
+          {tracks.map((track) => (
+            <li>
+              {track.href === undefined ? (
+                <span>{track.title}</span>
+              ) : (
+                <a href={track.href}>{track.title}</a>
+              )}
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
   </section>
 ))}
 
@@ -68,10 +93,25 @@ const Heading = headingLevel === 3 ? 'h3' : 'h2';
     break-inside: avoid;
     border-bottom: 1px solid var(--rule);
   }
-  li a {
+  li a,
+  li span {
     display: block;
     padding: 0.45rem 0;
     text-decoration: none;
+  }
+  /* A record's tracks keep their numbers: the order is the disc's. */
+  .tracks li {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .tracks li::before {
+    content: counter(list-item) '.';
+    padding: 0.45rem 0;
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+  }
+  .tracks {
+    list-style: none;
   }
   li a:hover {
     text-decoration: underline;

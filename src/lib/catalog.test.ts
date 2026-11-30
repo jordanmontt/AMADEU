@@ -367,6 +367,53 @@ describe('Catalog', () => {
     });
   });
 
+  describe('tracksIn', () => {
+    it('lists the recordings of a disc part in track order, each with its lyrics (RF-13)', () => {
+      const disc = {
+        id: 'disco',
+        title: 'Disco 1984',
+        slug: 'disco-1984',
+        order: 2,
+        recordings: 'Sangre y Sueño (1984)',
+      } as const;
+      const work = aWork('sys', { slug: 'sangre-y-sueno', sections: [disc] });
+      const catalog = Catalog.published(
+        collections({
+          works: [work],
+          texts: [aText('cordillera', { work: 'sys', section: 'disco' })],
+          recordings: [
+            aRecording('second', {
+              collection: 'Sangre y Sueño (1984)',
+              trackNumber: 2,
+              texts: [],
+            }),
+            aRecording('first', {
+              collection: 'Sangre y Sueño (1984)',
+              trackNumber: 1,
+              texts: ['cordillera'],
+            }),
+            aRecording('home', { collection: 'Grabación casera 1', texts: ['cordillera'] }),
+          ],
+        }),
+      );
+
+      expect(catalog.tracksIn(disc).map(({ recording, text }) => [recording.id, text?.id])).toEqual(
+        [
+          ['first', 'cordillera'],
+          ['second', undefined],
+        ],
+      );
+    });
+
+    it('has no tracks in a part made of texts (RF-13)', () => {
+      const catalog = Catalog.published(collections({ works: [sangreYSueno] }));
+
+      const songs = { id: 'songs', title: 'Cancionero', slug: 'cancionero', order: 2 };
+
+      expect(catalog.tracksIn(songs)).toEqual([]);
+    });
+  });
+
   describe('recordingsByCollection', () => {
     it('groups recordings in the order of the archive list, loose recordings last (RF-24)', () => {
       const catalog = Catalog.published(
