@@ -148,7 +148,6 @@ export const recordingKindSchema = z.enum([
   'instrumental',
 ]);
 
-
 export const recordingSchema = z.object({
   title: z.string().min(1),
   altTitles: z.array(altTitleSchema).default([]),
