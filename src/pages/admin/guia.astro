@@ -1,0 +1,39 @@
+---
+/**
+ * The panel guide inside the admin (RF-66). Rendered from `docs/guia-del-panel.md`, so the
+ * guide has one copy: the file in the repository is the page.
+ */
+import PageBand from '../../components/PageBand.astro';
+import AdminNav from '../../components/admin/AdminNav.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Content, frontmatter } from '../../../docs/guia-del-panel.md';
+
+const title = (frontmatter as { title: string }).title;
+---
+
+<BaseLayout title={title} noindex>
+  <PageBand title={title} />
+  <div class="guide">
+    <AdminNav />
+    <Content />
+  </div>
+</BaseLayout>
+
+<style>
+  .guide {
+    padding: 2.5rem var(--gutter) 0;
+  }
+  .guide > :global(*) {
+    max-width: var(--measure-prose);
+  }
+  .guide :global(table) {
+    border-collapse: collapse;
+  }
+  .guide :global(th),
+  .guide :global(td) {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.4rem 0.75rem 0.4rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+</style>
