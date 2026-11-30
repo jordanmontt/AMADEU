@@ -386,6 +386,13 @@ collections:
       template: '{{title}}'
       editable: [create]
     sortable_fields: [title, date]
+    # Opens grouped by technique (Tinta, Acuarela y tinta…); Sveltia heads groups with the
+    # stored value, and the kind is stored in English, so it is not used for grouping.
+    view_groups:
+      default: por-tecnica
+      groups:
+        - { name: por-tecnica, label: Técnica, field: technique }
+        - { name: por-serie, label: Serie, field: series }
     fields:
       - { name: title, label: Título, widget: string }
       - name: image

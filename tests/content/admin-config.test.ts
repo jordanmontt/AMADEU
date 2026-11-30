@@ -276,7 +276,7 @@ describe('admin panel configuration (RF-66)', () => {
     expect(audio?.media_folder).toBe('../media/audio');
   });
 
-  it('opens texts grouped by book and audio grouped as in Escuchar (RF-66)', () => {
+  it('opens texts by book, audio as in Escuchar and images by technique (RF-66)', () => {
     const defaultField = (name: string): string | undefined => {
       const groups = collection(name).view_groups;
       return groups?.groups.find((group) => group.name === groups.default)?.field;
@@ -285,5 +285,6 @@ describe('admin panel configuration (RF-66)', () => {
     expect(defaultField('texts')).toBe('work');
     expect(collection('recordings').label).toBe('Audios');
     expect(defaultField('recordings')).toBe('collection');
+    expect(defaultField('artworks')).toBe('technique');
   });
 });
