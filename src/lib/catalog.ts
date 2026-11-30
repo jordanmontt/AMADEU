@@ -136,6 +136,22 @@ export class Catalog {
       .sort(byOrderThenTitle);
   }
 
+  /**
+   * The tracks of a part that is a record (`section.recordings`), in track order, each with
+   * the published text it sings, if any. A part made of texts has none.
+   */
+  tracksIn(section: Section): { recording: RecordingEntry; text: TextEntry | undefined }[] {
+    const group = section.recordings;
+    if (group === undefined) return [];
+    return this.recordings()
+      .filter((recording) => recording.data.collection === group)
+      .sort(
+        (a, b) =>
+          (a.data.trackNumber ?? Infinity) - (b.data.trackNumber ?? Infinity) || byTitle(a, b),
+      )
+      .map((recording) => ({ recording, text: this.textsOfRecording(recording)[0] }));
+  }
+
   /** Every text of a work, section by section. */
   textsOf(work: WorkEntry): TextEntry[] {
     return this.sectionsOf(work).flatMap((section) => this.textsIn(work, section));

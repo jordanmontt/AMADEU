@@ -60,12 +60,33 @@ const creditSchema = z.object({
   role: z.string().min(1),
 });
 
+/**
+ * The groups of the Escuchar page, in the order it shows them (Rafo's list of 30 November
+ * 2026). A fixed list, so a typo in the panel cannot create a new group.
+ */
+export const RECORDING_GROUPS = [
+  'Sangre y Sueño (1984)',
+  'Recital 1',
+  'Recital 2',
+  'Sangre y Sueño (1995–1996)',
+  'Grabación casera 1',
+  'Grabación casera 2 (solo guitarra)',
+  'Lecturas',
+  'Entrevistas',
+] as const;
+export type RecordingGroupName = (typeof RECORDING_GROUPS)[number];
+
 export const sectionSchema = z.object({
   id: entryIdSchema,
   title: z.string().min(1),
   slug: entryIdSchema,
   order: z.number().int(),
   description: z.string().optional(),
+  /**
+   * A part that is a record rather than texts, such as the 1984 disc of Sangre y Sueño: it
+   * lists the recordings of this group, in track order, each linked to its lyrics.
+   */
+  recordings: z.enum(RECORDING_GROUPS).optional(),
 });
 export type Section = z.infer<typeof sectionSchema>;
 
@@ -126,22 +147,6 @@ export const recordingKindSchema = z.enum([
   'lecture',
   'instrumental',
 ]);
-
-/**
- * The groups of the Escuchar page, in the order it shows them (Rafo's list of 30 November
- * 2026). A fixed list, so a typo in the panel cannot create a new group.
- */
-export const RECORDING_GROUPS = [
-  'Sangre y Sueño (1984)',
-  'Recital 1',
-  'Recital 2',
-  'Sangre y Sueño (1995–1996)',
-  'Grabación casera 1',
-  'Grabación casera 2 (solo guitarra)',
-  'Lecturas',
-  'Entrevistas',
-] as const;
-export type RecordingGroupName = (typeof RECORDING_GROUPS)[number];
 
 export const recordingSchema = z.object({
   title: z.string().min(1),
