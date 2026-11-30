@@ -9,6 +9,8 @@ export const es = {
     shortName: 'Marcelo de Urioste',
     tagline: 'El regocijo de vivir — poesía, música y memoria',
     skipToContent: 'Saltar al contenido',
+    backToTop: 'Volver arriba',
+    backToTopShort: 'Arriba',
     mainNavigation: 'Principal',
     footer:
       'Archivo digital de la obra de Marcelo de Urioste Nardín (La Paz, 1952 – Washington D. C., 1997). ' +

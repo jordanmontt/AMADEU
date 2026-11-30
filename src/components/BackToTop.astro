@@ -1,0 +1,51 @@
+---
+/**
+ * "Back to the top" button of long pages (RF-73). Hidden until the reader has scrolled down
+ * a screen and a half; it sits above the persistent player, never on it. Its behaviour lives
+ * in `back-to-top.ts`.
+ */
+import { es } from '../i18n/es';
+---
+
+<button type="button" class="back-to-top" aria-label={es.site.backToTop} data-back-to-top hidden>
+  <svg viewBox="0 0 16 16" aria-hidden="true">
+    <path d="M8 2l6 7h-4v5H6V9H2z" fill="currentColor"></path>
+  </svg>
+  {es.site.backToTopShort}
+</button>
+
+<script>
+  import './back-to-top';
+</script>
+
+<style>
+  .back-to-top {
+    position: fixed;
+    right: var(--gutter);
+    bottom: 1rem;
+    z-index: 6;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    padding: 0 1rem;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+    box-shadow: 0 0.25rem 1rem rgb(31 36 64 / 0.15);
+  }
+  .back-to-top[hidden] {
+    display: none;
+  }
+  .back-to-top svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  .back-to-top:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+</style>
