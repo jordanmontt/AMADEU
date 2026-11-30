@@ -45,6 +45,7 @@ export const es = {
   work: {
     contentsHeading: 'Contenido',
     textCount: (count: number) => (count === 1 ? '1 texto' : `${count} textos`),
+    trackCount: (count: number) => (count === 1 ? '1 tema' : `${count} temas`),
   },
   text: {
     backToWork: 'Volver a la obra',

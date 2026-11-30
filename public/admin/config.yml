@@ -109,6 +109,20 @@ collections:
           - { name: slug, label: Dirección en el sitio, widget: string, pattern: *kebab }
           - { name: order, label: Orden, widget: number, value_type: int }
           - { name: description, label: Descripción, widget: text, required: false }
+          - name: recordings
+            label: Disco de esta parte
+            widget: select
+            required: false
+            hint: 'Solo si la parte es un disco: muestra sus temas en orden, cada uno con su letra.'
+            options:
+              - Sangre y Sueño (1984)
+              - Recital 1
+              - Recital 2
+              - Sangre y Sueño (1995–1996)
+              - Grabación casera 1
+              - Grabación casera 2 (solo guitarra)
+              - Lecturas
+              - Entrevistas
       - { name: order, label: Orden en la portada, widget: number, value_type: int }
 
   - name: texts
