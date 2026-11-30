@@ -104,7 +104,7 @@ Las miniaturas de todas las imágenes se generaron en una carpeta temporal fuera
 - **15 programas de TVB**, en su mayoría de la serie ***Los Caminos del Hombre*** (1985), de 17 a 31 minutos cada uno. El inventario habla de 50 cortometrajes, así que **faltan digitalizar** muchos.
 - 2 videos en H.264 a 320×240: *América Latina en el Siglo de las Luces* y *América Latina Siglo XIX*.
 - **«America Precolombina» está 8 veces**, byte a byte idéntica (≈ 218 MB cada copia, ≈ 1,5 GB sobrantes). Se publica una sola.
-- **Solo tienen audio** (MP4 sin imagen): «Alcalde de la Cancion.mp4», «America.mp4» y «Amasar el viejo pan…mp4». Se tratan como grabaciones, no como videos.
+- **Solo tienen audio** (MP4 sin imagen): «Alcalde de la Cancion.mp4», «America.mp4» y «Amasar el viejo pan…mp4». Son el mismo audio que su grabación casera (misma duración y misma curva de volumen, medido el 30 de noviembre de 2026), así que no se publican.
 
 ## 5. Audio: duplicados y dudas
 
