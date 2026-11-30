@@ -418,20 +418,20 @@ describe('Catalog', () => {
         }),
       );
 
-      expect(
-        catalog
-          .tracksIn(catalog.sectionsOf(work)[0]!)
-          .map(({ recording, text }) => [recording.id, text?.id]),
-      ).toEqual([
-        ['first', 'cordillera'],
-        ['second', undefined],
-      ]);
+      expect(catalog.tracksIn(disc).map(({ recording, text }) => [recording.id, text?.id])).toEqual(
+        [
+          ['first', 'cordillera'],
+          ['second', undefined],
+        ],
+      );
     });
 
     it('has no tracks in a part made of texts (RF-13)', () => {
       const catalog = Catalog.published(collections({ works: [sangreYSueno] }));
 
-      expect(catalog.tracksIn(catalog.sectionsOf(sangreYSueno)[0]!)).toEqual([]);
+      const songs = { id: 'songs', title: 'Cancionero', slug: 'cancionero', order: 2 };
+
+      expect(catalog.tracksIn(songs)).toEqual([]);
     });
   });
 
