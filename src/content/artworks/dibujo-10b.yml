@@ -3,7 +3,8 @@ kind: drawing
 technique: Tinta sobre papel
 inscription: Esta canción es el grito…
 sheet: dibujo-10
-texts: []
+texts:
+  - salva-tu-forma-de-ser
 image: '@media/images/dibujo-10b.webp'
 sourceFile: 10B.tif
 alt: 'Viñeta a tinta: el hombre del sombrero de copa de espaldas, con un pájaro de luz en el pecho.'
