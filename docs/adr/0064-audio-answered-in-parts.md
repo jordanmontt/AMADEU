@@ -26,7 +26,7 @@ Options considered:
 
 ## Consequences
 
-- Audio plays on iPhone, and the progress bar can jump in every browser. Checked on a preview deployment before merging.
+- Audio plays on iPhone, and the progress bar can jump in every browser. While the site is in development everything goes straight to `main`, so the developer checks it on the published site, on Android (Chrome and Firefox); Rafo checks it on an iPhone later.
 - Every audio request runs the Function and reads the whole file. The free plan allows 100,000 requests a day and 10 ms of processing each; copying a 25 MiB file takes a few milliseconds, so a long recital is the case to watch. If a limit is reached, those requests fail.
 - The Function is our code standing in for a missing Cloudflare feature. If Pages starts answering ranges itself, its `206` passes through unchanged and the Function can be removed.
 - `astro dev` and the E2E build do not run the Function; its logic is checked by unit tests, and `npx wrangler pages dev dist` runs the built site with it (checked on 2026-11-30: `206` for the first two bytes, the last 100 bytes and an open range, `416` past the end, and seeking to 150 s in Chromium).

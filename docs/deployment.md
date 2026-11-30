@@ -65,5 +65,6 @@ What was left open on 2026-11-28, most urgent first. The Foundation's own list i
 7. **RF-70 decision.** A change takes 5 to 10 minutes to publish, not the 1 to 2 the requirement says. Change the requirement or speed up CI ([tests/requirements/coverage.test.ts](../tests/requirements/coverage.test.ts) notes it).
 8. **Close Dependabot's PR #16.** Dependabot is off ([ADR 0061](adr/0061-no-automatic-dependency-updates.md)); the PR is left over and fails its checks.
 9. **Upstream issue to Sveltia** (only if the user decides to open it): picking an existing image stores the global `public_folder` whatever the field says. The candidate is in `docs/upstream-issues.md`. If Sveltia fixes it, ADR 0063 can stay as it is; nothing depends on the bug.
-10. **Later, with the Foundation:** GoatCounter (step 3), the domain (step 4), the book's QR code (only once the domain is final), and one place for the digital archive's masters.
+10. **Preview deployments for pull requests**, once the site is stable: each pull request published at its own address, so the Foundation can try a change before it reaches `main`. While in development, everything goes straight to `main` (decided 2026-11-30).
+11. **Later, with the Foundation:** GoatCounter (step 3), the domain (step 4), the book's QR code (only once the domain is final), and one place for the digital archive's masters.
 
