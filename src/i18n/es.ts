@@ -296,6 +296,7 @@ export const es = {
     recordings: 'Grabaciones',
     texts: 'Textos',
     pending: 'Pendientes',
+    guide: 'Guía',
     imagesIntro:
       'Todas las imágenes del archivo, para encontrar una a simple vista. «Editar» la abre en el panel; ' +
       'su título es el que aparece al elegirla en un campo como «Imagen de portada».',

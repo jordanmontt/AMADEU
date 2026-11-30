@@ -4,7 +4,7 @@
 |---|---|---|---|
 | [01 – Requerimientos funcionales](01-requerimientos-funcionales.md) | Español | Fundación, editores, financiadores | Qué es la aplicación, qué contiene y cómo se ve. |
 | [Inventario del archivo](inventario/README.md) | Español | Fundación, editores | Material digitalizado existente y pendientes de contenido. |
-| [Guía del panel de administración](guia-del-panel.md) | Español | Fundación, editores | Cómo entrar al panel y editar el archivo. |
+| [Guía del panel de administración](guia-del-panel.md) | Español | Fundación, editores | Cómo entrar al panel y editar el archivo. También se publica dentro del panel, en `/admin/guia/`. |
 | [Lo que falta hacer](pendientes-de-la-fundacion.md) | Español | Fundación | Lo que solo la Fundación puede hacer o decidir. |
 | [Deployment](deployment.md) | English | Engineers | How the site is published, and the accounts behind it. |
 | [02 – Technical requirements](02-technical-requirements.md) | English | Engineers | Stack, content model, media, CMS, routes, quality, deployment. |

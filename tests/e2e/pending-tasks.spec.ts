@@ -90,8 +90,26 @@ test.describe("the admin's helper pages", () => {
     await expect(page.getByRole('navigation', { name: 'Ayuda del panel' })).toBeVisible();
   });
 
+  test('include the panel guide, reached from their menu (RF-66)', async ({ page }) => {
+    await page.goto('/admin/pendientes/');
+    await page
+      .getByRole('navigation', { name: 'Ayuda del panel' })
+      .getByRole('link', { name: 'Guía' })
+      .click();
+
+    await expect(page).toHaveURL('/admin/guia/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Guía del panel');
+    await expect(page.getByRole('heading', { name: 'Agregar un texto' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Poner una imagen en un texto' })).toBeVisible();
+  });
+
   test('are kept out of search engines and accessible', async ({ page }) => {
-    for (const path of ['/admin/imagenes/', '/admin/grabaciones/', '/admin/textos/']) {
+    for (const path of [
+      '/admin/imagenes/',
+      '/admin/grabaciones/',
+      '/admin/textos/',
+      '/admin/guia/',
+    ]) {
       await page.goto(path);
 
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
