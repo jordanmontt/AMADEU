@@ -74,3 +74,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0064](0064-audio-answered-in-parts.md) | Audio is answered in parts by a Pages Function | Accepted |
 | [0065](0065-fixed-recording-groups.md) | Recordings are listed in a fixed list of groups | Accepted |
 | [0066](0066-every-version-at-the-same-level.md) | A song shows every version at the same level | Accepted |
+| [0067](0067-keep-re-encoded-audio-between-builds.md) | Re-encoded audio is kept between builds | Accepted |

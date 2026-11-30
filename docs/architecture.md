@@ -198,7 +198,7 @@ Relations to filtered-out entries stay in the data; the `Catalog` simply does no
 
 ### 5.5 Audio publication
 
-`src/pages/audio/[file].ts` is a static endpoint with one path per **published** recording. At build time it reads the file from `media/audio/` and, through `audioPublishing()`, either copies it or re-encodes it to mono 64 kbps with ffmpeg when it exceeds Cloudflare Pages' 25 MiB limit ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)).
+`src/pages/audio/[file].ts` is a static endpoint with one path per **published** recording. At build time it reads the file from `media/audio/` and, through `audioPublishing()`, either copies it or re-encodes it to mono 64 kbps with ffmpeg when it exceeds Cloudflare Pages' 25 MiB limit ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)). Re-encoded copies are kept in `node_modules/.cache/reduced-audio/`, named by the recording's SHA-256, and CI keeps that folder between runs, so a recording is re-encoded only when it changes ([ADR 0067](adr/0067-keep-re-encoded-audio-between-builds.md)).
 
 On Cloudflare, every request under `/audio/` goes through a Pages Function, `functions/audio/[file].ts`, the only server code of the site. Pages ignores `Range` requests, so the Function cuts the part the browser asks for out of the static file (`partOfFile` in `src/lib/byte-range.ts`). iPhones need it to play audio at all, and every browser needs it to seek ([ADR 0064](adr/0064-audio-answered-in-parts.md)).
 
