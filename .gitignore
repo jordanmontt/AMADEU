@@ -21,3 +21,6 @@ playwright-report/
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Wrangler local runs of the Pages Function (ADR 0064)
+.wrangler/

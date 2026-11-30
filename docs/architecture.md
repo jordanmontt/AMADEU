@@ -201,6 +201,8 @@ Relations to filtered-out entries stay in the data; the `Catalog` simply does no
 
 `src/pages/audio/[file].ts` is a static endpoint with one path per **published** recording. At build time it reads the file from `media/audio/` and, through `audioPublishing()`, either copies it or re-encodes it to mono 64 kbps with ffmpeg when it exceeds Cloudflare Pages' 25 MiB limit ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)).
 
+On Cloudflare, every request under `/audio/` goes through a Pages Function, `functions/audio/[file].ts`, the only server code of the site. Pages ignores `Range` requests, so the Function cuts the part the browser asks for out of the static file (`partOfFile` in `src/lib/byte-range.ts`). iPhones need it to play audio at all, and every browser needs it to seek ([ADR 0064](adr/0064-audio-answered-in-parts.md)).
+
 ### 5.6 Persistent player
 
 ```mermaid
@@ -251,6 +253,7 @@ Media always ship with the site; there is no separate media host and no payment 
 | iOS Safari may interrupt persistent audio | Player E2E tests run in WebKit; check on a real iPhone before launch |
 | A full page reload empties the player's queue | Acceptable for v1; restore it from `sessionStorage` if needed ([ADR 0049](adr/0049-persistent-player-implementation.md)) |
 | Repository grows with media (≈ 500 MB expected) | Monitor size; migrate content to its own repository via `CONTENT_DIR` if needed ([ADR 0044](adr/0044-media-in-the-repository.md)) |
+| The audio Function runs on the free plan's limits (100,000 requests a day, 10 ms of processing each) | Few listeners expected; if the limit is reached, audio fails until the next day. Remove the Function if Pages starts answering ranges ([ADR 0064](adr/0064-audio-answered-in-parts.md)) |
 | Long audio published at reduced quality (mono 64 kbps) | Known limitation; full quality kept in the repository and on Internet Archive ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)) |
 | GoatCounter is maintained by one person | Migrate to Cloudflare Web Analytics if needed |
 | `.astro` imports are untyped for plain TypeScript tooling | Local declaration `src/astro-modules.d.ts` (see CONTRIBUTING); logged upstream |

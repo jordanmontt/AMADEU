@@ -5,6 +5,7 @@
  * no longer needs it (rights confirmed, recording linked, `review` cleared…). Runs over all
  * content, published or not.
  */
+import { es } from '../../i18n/es';
 import type { CollectionName, Collections } from './collections';
 
 /** Task kinds, in the order they are shown (most blocking first). */
@@ -13,6 +14,7 @@ export const PENDING_TASK_KINDS = [
   'review',
   'song-without-recording',
   'recording-without-text',
+  'duplicate-recording',
   'video-without-youtube',
   'provisional-text',
   'artwork-without-inventory-code',
@@ -92,6 +94,25 @@ export function pendingTasks(content: Collections): PendingTask[] {
     const isMusic = recording.data.kind === 'song' || recording.data.kind === 'instrumental';
     if (isMusic && recording.data.texts.length === 0) {
       add('recording-without-text', 'recordings', recording);
+    }
+  }
+  // The same take uploaded twice (a re-encoded copy): the same song, the same length.
+  const byId = [...content.recordings].sort((a, b) => a.id.localeCompare(b.id));
+  for (const [index, recording] of byId.entries()) {
+    const original = byId
+      .slice(0, index)
+      .find(
+        (earlier) =>
+          Math.abs(earlier.data.durationSeconds - recording.data.durationSeconds) < 1 &&
+          earlier.data.texts.some((text) => recording.data.texts.includes(text)),
+      );
+    if (original !== undefined) {
+      add(
+        'duplicate-recording',
+        'recordings',
+        recording,
+        es.pendingTasks.duplicateOf(original.data.title, original.id),
+      );
     }
   }
   for (const video of content.videos) {

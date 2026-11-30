@@ -167,6 +167,10 @@ Inicio
   - texto alternativo en las imágenes y lectura correcta con lectores de pantalla;
   - transcripciones de las entrevistas cuando existan.
 
+### 7.7 Navegación
+
+- **RF-73.** En una página larga, al bajar aparece un botón **«Volver arriba»** que lleva al principio de la página. No tapa el reproductor. Lo pidió la Fundación el 30 de noviembre de 2026.
+
 ## 8. Contenido y derechos
 
 - **RF-57.** **Solo se publica** lo que tiene el estado de derechos **«autorizado»**. Cada pieza tiene un campo de derechos (autorizado / pendiente / restringido). La Fundación gestiona las autorizaciones en paralelo y el sitio sale con lo autorizado que haya en ese momento.
