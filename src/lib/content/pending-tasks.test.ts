@@ -22,7 +22,10 @@ describe('pendingTasks', () => {
     const content = collections({
       ...done,
       texts: [...done.texts, aText('t', { kind: 'poem', rights: 'pending' })],
-      recordings: [...done.recordings, aRecording('r', { texts: ['song'], rights: 'pending' })],
+      recordings: [
+        ...done.recordings,
+        aRecording('r', { texts: ['song'], rights: 'pending', durationSeconds: 200 }),
+      ],
       artworks: [anArtwork('a', { inventoryCode: 'X', rights: 'pending' })],
       videos: [aVideo('v', { youtubeId: 'abcdefghijk', rights: 'restricted' })],
     });
@@ -85,6 +88,27 @@ describe('pendingTasks', () => {
     expect(summary(content)).toEqual([
       'recording-without-text recordings/track',
       'recording-without-text recordings/guitar',
+    ]);
+  });
+
+  it('finds a recording that repeats another: same song, same length within a second (RF-72)', () => {
+    const content = collections({
+      ...done,
+      recordings: [
+        aRecording('alcalde-casera', { texts: ['song'], kind: 'song', durationSeconds: 152 }),
+        aRecording('alcalde-mp4', { texts: ['song'], kind: 'song', durationSeconds: 152.6 }),
+        aRecording('alcalde-1984', { texts: ['song'], kind: 'song', durationSeconds: 171 }),
+        aRecording('other-song', { texts: ['other'], kind: 'song', durationSeconds: 152 }),
+      ],
+    });
+
+    const repeated = pendingTasks(content).filter((task) => task.kind === 'duplicate-recording');
+    expect(repeated).toEqual([
+      expect.objectContaining({
+        collection: 'recordings',
+        id: 'alcalde-mp4',
+        detail: expect.stringContaining('alcalde-casera') as string,
+      }),
     ]);
   });
 
