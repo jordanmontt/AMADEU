@@ -21,6 +21,7 @@ Source material (MP3s, TIFF scans, PDFs, inventory) lives **outside** the reposi
 - Code, comments, tests, technical docs and commit messages in English; UI, admin labels and URLs in Spanish.
 - Every change includes tests. Tests are isolated: no network, no files outside the repository. Use `tests/support/builders.ts`.
 - Conventional Commits. Do not push or open pull requests unless asked.
+- Bugs and gaps found in the tools we depend on go in [docs/upstream-issues.md](docs/upstream-issues.md), and only there (not in any shared or personal list). Before working around one, stop and ask the developer.
 
 ## Commands
 
