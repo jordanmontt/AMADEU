@@ -65,6 +65,11 @@ export function artworkPath(artwork: ArtworkEntry): string {
   return `/galeria/${artwork.id}/`;
 }
 
+/** The gallery showing only the artworks that illustrate a text (RF-29). */
+export function artworksOfTextPath(text: TextEntry): string {
+  return `/galeria/?cancion=${text.id}`;
+}
+
 export function videoPath(video: VideoEntry): string {
   return `/videos/${video.id}/`;
 }

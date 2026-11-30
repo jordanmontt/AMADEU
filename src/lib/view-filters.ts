@@ -20,6 +20,8 @@ export interface FilterLabels {
   readonly collection: string;
   readonly technique: string;
   readonly series: string;
+  /** The song or poem an artwork illustrates. */
+  readonly text: string;
   /** Spanish names of the kinds of texts, recordings and artworks. */
   readonly kinds: Readonly<Record<string, string>>;
 }
@@ -98,7 +100,18 @@ export function artworkFacets(catalog: Catalog, labels: FilterLabels): FacetDefi
     ),
     yearFacet(labels),
     workFacet(catalog, labels),
+    textFacet(catalog, labels),
   ];
+}
+
+/** The song or poem an artwork illustrates, by the text's id (RF-29). */
+function textFacet(catalog: Catalog, labels: FilterLabels): FacetDefinition {
+  const titles = new Map(
+    catalog
+      .works()
+      .flatMap((work) => catalog.textsOf(work).map((text) => [text.id, text.data.title])),
+  );
+  return { key: 'cancion', label: labels.text, labelOf: (id) => titles.get(id) ?? id };
 }
 
 export function artworkValues(
@@ -106,13 +119,15 @@ export function artworkValues(
   artwork: ArtworkEntry,
   labels: FilterLabels,
 ): FacetValues {
-  const works = catalog.textsIllustratedBy(artwork).map((text) => catalog.workOf(text).data.slug);
+  const texts = catalog.textsIllustratedBy(artwork);
+  const works = texts.map((text) => catalog.workOf(text).data.slug);
   return {
     tipo: kindOf(artwork.data.kind, labels),
     tecnica: slugOf(artwork.data.technique),
     serie: slugOf(artwork.data.series),
     anio: yearOfDate(artwork.data.date),
     obra: [...new Set(works)],
+    cancion: texts.map((text) => text.id),
   };
 }
 

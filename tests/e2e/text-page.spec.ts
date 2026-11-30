@@ -115,3 +115,16 @@ test.describe('drawing sheets', () => {
     ).toBeVisible();
   });
 });
+
+test.describe('drawings of a song', () => {
+  test('a drawing leads to the gallery of all the drawings of its song (RF-29)', async ({
+    page,
+  }) => {
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+    await page.getByRole('img', { name: /toca la guitarra/ }).click();
+
+    await expect(page).toHaveURL('/galeria/?cancion=t-cordillera');
+    await expect(page.getByLabel('Canción')).toHaveValue('t-cordillera');
+    await expect(page.getByRole('status')).toHaveText('1 imagen');
+  });
+});

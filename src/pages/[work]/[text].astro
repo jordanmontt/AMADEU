@@ -12,7 +12,7 @@ import type { TextEntry, WorkEntry } from '../../lib/content/collections';
 import { editionNotes, verseParts } from '../../lib/footnotes';
 import { textRecord } from '../../lib/record';
 import { pageUrl, textJsonLd } from '../../lib/seo';
-import { textSlug, workPath } from '../../lib/routes';
+import { artworksOfTextPath, textSlug, workPath } from '../../lib/routes';
 
 export const getStaticPaths = (async () => {
   const archive = await catalog();
@@ -124,6 +124,7 @@ const calls = new Set(
           {illustrations.map((artwork, index) => (
             <FramedArtwork
               artwork={artwork}
+              href={artworksOfTextPath(text)}
               sizes="(min-width: 760px) 40vw, 100vw"
               loading={index === 0 ? 'eager' : 'lazy'}
               animate
