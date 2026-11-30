@@ -35,55 +35,36 @@ export function requestedRange(header: string, size: number): RangeRequest {
   return { kind: 'part', start, end };
 }
 
-/** Passes on only the bytes from `start` to `end` (inclusive) of a stream, then stops reading. */
-function bytesBetween(start: number, end: number): TransformStream<Uint8Array, Uint8Array> {
-  let position = 0;
-  return new TransformStream({
-    transform(chunk, controller) {
-      const from = Math.max(0, start - position);
-      const to = Math.min(chunk.length, end + 1 - position);
-      if (from < to) controller.enqueue(chunk.subarray(from, to));
-      position += chunk.length;
-      if (position > end) controller.terminate();
-    },
-  });
-}
-
 /**
  * The response to `request` built from `whole`, the response for the whole file: the part
- * asked for (`206`), `416` when the range lies outside the file, or `whole` itself when the
+ * asked for (`206`), `416` when the range lies outside the file, or the whole file when the
  * request asks for no part, or for a version of the file other than this one (`If-Range`).
  * Every answer says that parts can be asked for (`Accept-Ranges`).
+ *
+ * The file is read whole to know its size: Pages does not always send its length to a
+ * Function, and a Pages file is at most 25 MiB (ADR 0045), so it fits in memory.
  */
-export function partOfFile(request: Request, whole: Response): Response {
+export async function partOfFile(request: Request, whole: Response): Promise<Response> {
   const headers = new Headers(whole.headers);
   headers.set('Accept-Ranges', 'bytes');
   const range = request.headers.get('Range');
-  const size = Number(whole.headers.get('Content-Length'));
   const ifRange = request.headers.get('If-Range');
   const sameVersion = ifRange === null || ifRange === whole.headers.get('ETag');
-  if (
-    request.method !== 'GET' ||
-    whole.status !== 200 ||
-    whole.body === null ||
-    range === null ||
-    !Number.isInteger(size) ||
-    !sameVersion
-  ) {
+  if (request.method !== 'GET' || whole.status !== 200 || range === null || !sameVersion) {
     return new Response(whole.body, { status: whole.status, headers });
   }
-  const asked = requestedRange(range, size);
-  if (asked.kind === 'whole') return new Response(whole.body, { status: 200, headers });
+  const file = new Uint8Array(await whole.arrayBuffer());
+  const asked = requestedRange(range, file.length);
+  if (asked.kind === 'whole') {
+    headers.set('Content-Length', String(file.length));
+    return new Response(file, { status: 200, headers });
+  }
   if (asked.kind === 'unsatisfiable') {
-    void whole.body.cancel();
     headers.delete('Content-Length');
-    headers.set('Content-Range', `bytes */${size}`);
+    headers.set('Content-Range', `bytes */${file.length}`);
     return new Response(null, { status: 416, headers });
   }
-  headers.set('Content-Range', `bytes ${asked.start}-${asked.end}/${size}`);
+  headers.set('Content-Range', `bytes ${asked.start}-${asked.end}/${file.length}`);
   headers.set('Content-Length', String(asked.end - asked.start + 1));
-  return new Response(whole.body.pipeThrough(bytesBetween(asked.start, asked.end)), {
-    status: 206,
-    headers,
-  });
+  return new Response(file.subarray(asked.start, asked.end + 1), { status: 206, headers });
 }
