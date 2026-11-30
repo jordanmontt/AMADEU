@@ -33,12 +33,7 @@ const { work, text } = Astro.props;
 const archive = await catalog();
 const section = archive.sectionOf(text);
 const versions = archive.recordingVersions(text);
-const credits = new Map(
-  (versions.kind === 'available' ? [versions.primary, ...versions.others] : []).map((recording) => [
-    recording.id,
-    archive.creditsOf(recording),
-  ]),
-);
+const credits = new Map(versions.map((recording) => [recording.id, archive.creditsOf(recording)]));
 const illustrations = archive.illustrationsOf(text);
 const [firstDrawing] = illustrations;
 const sharedImage = firstDrawing === undefined ? undefined : await artworkImage(firstDrawing);
@@ -66,10 +61,9 @@ const calls = new Set(
         <h2 id="recordings-heading" class="visually-hidden">
           {es.text.recordingsHeading}
         </h2>
-        {versions.kind === 'available' ? (
+        {versions.length > 0 ? (
           <RecordingList
-            recordings={[versions.primary, ...versions.others]}
-            primaryId={versions.primary.id}
+            recordings={versions}
             label={es.text.recordingsHeading}
             textHref={Astro.url.pathname}
             credits={credits}

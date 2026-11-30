@@ -53,7 +53,7 @@ Antes de publicar, el sistema revisa que todo esté bien: fechas bien escritas, 
 2. Sube el **audio** en MP3, de hasta 95 MB. Si el archivo es más grande, pide ayuda: hay que reducirlo antes.
 3. Escribe la **duración en segundos**. Por ejemplo, 4 minutos y 5 segundos son 245.
 4. En **Textos de los que es versión**, elige la canción o el poema. Así la grabación aparece en la página del texto.
-5. Si un texto tiene varias versiones, en el texto puedes elegir cuál es la **grabación principal**.
+5. Si un texto tiene varias versiones, en su página se muestran todas, al mismo nivel, en el orden de los grupos de Escuchar: el disco de 1984, los recitales, las de estudio y las caseras.
 
 ## Agregar una imagen
 

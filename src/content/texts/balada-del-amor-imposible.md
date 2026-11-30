@@ -15,7 +15,6 @@ edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
 provisional: false
-primaryRecording: balada-del-amor-imposible-casera
 rights: cleared
 ---
 Hace mil años

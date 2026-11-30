@@ -1,8 +1,8 @@
 ---
 /**
  * Recordings of a text or a collection (RF-17), each with a button that plays it in the
- * persistent player and one that adds it to the queue (RF-48). The primary version is
- * highlighted.
+ * persistent player and one that adds it to the queue (RF-48). On a text page every version
+ * is listed at the same level, in the order of the Escuchar groups (ADR 0066).
  *
  * Audio-only content needs a transcript, not captions (WCAG 1.2.1): the lyrics. On a text
  * page they are next to the list; elsewhere each recording links to its text, and so does
@@ -23,8 +23,6 @@ export interface TextLink {
 
 interface Props {
   recordings: readonly RecordingEntry[];
-  /** Id of the recording shown as the primary version. */
-  primaryId?: string | undefined;
   label: string;
   /** Links to the texts each recording is a version of, by recording id. */
   texts?: ReadonlyMap<string, readonly TextLink[]>;
@@ -43,7 +41,6 @@ interface Props {
 
 const {
   recordings,
-  primaryId,
   label,
   texts = new Map<string, readonly TextLink[]>(),
   credits = new Map<string, readonly Credit[]>(),
@@ -79,7 +76,6 @@ function details(recording: RecordingEntry): string {
     const { title } = recording.data;
     return (
       <li
-        class:list={{ primary: recording.id === primaryId }}
         data-filter-values={
           filterValues?.has(recording.id) === true
             ? JSON.stringify(filterValues.get(recording.id))
@@ -95,10 +91,7 @@ function details(recording: RecordingEntry): string {
         />
         <div class="about">
           <strong>{title}</strong>
-          <span>
-            {recording.id === primaryId && `${es.recording.primary}. `}
-            {details(recording)}
-          </span>
+          <span>{details(recording)}</span>
           {people(recording) !== undefined && <span>{people(recording)}</span>}
           {versionOf.length > 0 && (
             <span>
@@ -141,9 +134,6 @@ function details(recording: RecordingEntry): string {
     gap: 0.4rem 1rem;
     padding: 0.75rem 0.9rem;
     border: 2px solid var(--ink);
-  }
-  li.primary {
-    background: var(--sky);
   }
   .about strong {
     display: block;

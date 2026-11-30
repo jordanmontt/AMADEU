@@ -3,7 +3,8 @@ kind: painting
 technique: Pintura
 date: '1993'
 place: Nueva York
-texts: []
+texts:
+  - la-almohada-guardaba-su-olor-a-jazmin
 image: '@media/images/cuadro-14.webp'
 sourceFile: cuadro14.tif
 alt: 'Pintura en colores: una pareja desnuda recostada en una barca con forma de luna creciente, con flores y un sombrero de copa.'

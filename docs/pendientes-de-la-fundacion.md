@@ -1,14 +1,22 @@
 # Lo que falta hacer: Fundación Marcelo de Urioste
 
-Esta lista reúne lo que solo la Fundación puede hacer o decidir para que el archivo esté completo. Lo técnico (Cloudflare, el panel, la publicación, el dominio) lo hace Sebastián. Última revisión: 28 de noviembre de 2026.
+Esta lista reúne lo que solo la Fundación puede hacer o decidir para que el archivo esté completo. Lo técnico (Cloudflare, el panel, la publicación, el dominio) lo hace Sebastián. Última revisión: 30 de noviembre de 2026.
 
 La página **Pendientes** (`/admin/pendientes/`) muestra siempre la lista al día de lo que falta en cada pieza del archivo, con un enlace para abrirla en el panel.
 
 ## Preguntas para Oscar sobre sus cambios del 28 de noviembre
 
-1. **«Luna Andina» y «Lunita lunita» son el mismo cuadro.** La acuarela que se subió como «Luna Andina» ya estaba en el archivo como «Lunita lunita» (Nueva York, 1993). ¿Cuál es el título correcto? Hay que dejar una sola ficha.
-2. **Dos imágenes sin usar**, «Luna andina.jpg» y «Luna andina-1.jpg», quedaron guardadas al borrar sus fichas. Son copias del mismo cuadro. Si sobran, se borran en el panel, en **Recursos**. Aparecen en Pendientes, en «Archivos sin usar».
-3. **«La enamorada del sol» quedó marcada como provisional.** ¿Fue a propósito? La marca avisa en el sitio que el texto no es definitivo.
+1. **«La enamorada del sol» quedó marcada como provisional.** ¿Fue a propósito? La marca avisa en el sitio que el texto no es definitivo.
+
+Resuelto el 30 de noviembre: «Luna Andina» y «Lunita lunita» eran el mismo cuadro. Quedó una sola ficha, «Luna Andina», con la inscripción «Lunita lunita», y se borraron las dos copias sin usar.
+
+## Escaneos que faltan
+
+Estas imágenes llegaron como fotos de celular, torcidas y con el fondo a la vista. No se publican hasta tener un escaneo:
+
+- **Las partituras** de las canciones (llegaron dos fotos de WhatsApp).
+- **Tres páginas del cuaderno de «Alcalde de la canción»**: los peces con alas («Soy el pez que tiene alas»), el hombre del sombrero entre mariposas («Porque tengo mariposas clavadas en la razón») y el unicornio («Mi grito es un animal más antiguo que el dolor»).
+- **El recorte de periódico** sobre la presentación de *Talismán de viento*.
 
 ## Para el editor del texto canónico
 

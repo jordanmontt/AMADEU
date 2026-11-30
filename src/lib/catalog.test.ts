@@ -98,64 +98,43 @@ describe('Catalog', () => {
           recordings: [aRecording('lectura', { kind: 'reading', texts: ['romance'] })],
         }),
       );
-      const versions = catalog.recordingVersions(poem);
 
-      expect(versions.kind === 'available' && versions.primary.id).toBe('lectura');
+      expect(ids(catalog.recordingVersions(poem))).toEqual(['lectura']);
     });
 
-    it('reports that no recording is available (RF-18)', () => {
+    it('has no versions for a song without recordings (RF-18)', () => {
       const catalog = Catalog.published(collections({ works: [sangreYSueno], texts: [song] }));
 
-      expect(catalog.recordingVersions(song)).toEqual({ kind: 'unavailable' });
+      expect(catalog.recordingVersions(song)).toEqual([]);
     });
 
-    it('puts the designated primary recording first and the others by date', () => {
+    it('lists every version, none above the others, in the order of the groups (RF-17)', () => {
       const catalog = Catalog.published(
         collections({
           works: [sangreYSueno],
-          texts: [
-            aText('cordillera-real', { work: 'sys', section: 'songs', primaryRecording: 'lp' }),
-          ],
+          texts: [song],
           recordings: [
-            aRecording('home', { texts: ['cordillera-real'], date: '1994' }),
-            aRecording('lp', { texts: ['cordillera-real'], date: '1984' }),
-            aRecording('recital', { texts: ['cordillera-real'], date: '1981' }),
+            aRecording('home', { texts: ['cordillera-real'], collection: 'Grabación casera 1' }),
+            aRecording('loose', { texts: ['cordillera-real'], date: '1990' }),
+            aRecording('studio', {
+              texts: ['cordillera-real'],
+              collection: 'Sangre y Sueño (1995–1996)',
+            }),
+            aRecording('disc', { texts: ['cordillera-real'], collection: 'Sangre y Sueño (1984)' }),
+            aRecording('recital', { texts: ['cordillera-real'], collection: 'Recital 1' }),
+            aRecording('pending', { texts: ['cordillera-real'], rights: 'pending' }),
             aRecording('other-song', { texts: ['luna-andina'] }),
           ],
         }),
       );
-      const versions = catalog.recordingVersions(
-        aText('cordillera-real', { work: 'sys', section: 'songs', primaryRecording: 'lp' }),
-      );
 
-      expect(versions.kind).toBe('available');
-      if (versions.kind === 'available') {
-        expect(versions.primary.id).toBe('lp');
-        expect(ids(versions.others)).toEqual(['recital', 'home']);
-      }
-    });
-
-    it('falls back to the oldest recording when the primary one is not published', () => {
-      const text = aText('cordillera-real', {
-        work: 'sys',
-        section: 'songs',
-        primaryRecording: 'lp',
-      });
-      const catalog = Catalog.published(
-        collections({
-          works: [sangreYSueno],
-          texts: [text],
-          recordings: [
-            aRecording('lp', { texts: ['cordillera-real'], rights: 'pending' }),
-            aRecording('home', { texts: ['cordillera-real'], date: '1994' }),
-            aRecording('undated', { texts: ['cordillera-real'] }),
-          ],
-        }),
-      );
-      const versions = catalog.recordingVersions(text);
-
-      expect(versions.kind === 'available' && versions.primary.id).toBe('home');
-      expect(versions.kind === 'available' && ids(versions.others)).toEqual(['undated']);
+      expect(ids(catalog.recordingVersions(song))).toEqual([
+        'disc',
+        'recital',
+        'studio',
+        'home',
+        'loose',
+      ]);
     });
   });
 
@@ -219,19 +198,19 @@ describe('Catalog', () => {
   });
 
   describe('playlist of a work (RF-14)', () => {
-    it('plays the primary recording of each text that has one, in editorial order', () => {
+    it('plays the first version of each text that has one, in editorial order', () => {
       const catalog = Catalog.published(
         collections({
           works: [sangreYSueno],
           texts: [
             aText('song-2', { work: 'sys', section: 'songs', order: 2 }),
-            aText('song-1', { work: 'sys', section: 'songs', order: 1, primaryRecording: 'lp' }),
+            aText('song-1', { work: 'sys', section: 'songs', order: 1 }),
             aText('silent', { work: 'sys', section: 'songs', order: 3 }),
             aText('tale', { work: 'sys', section: 'tales', order: 1 }),
           ],
           recordings: [
-            aRecording('home', { texts: ['song-1'], date: '1994' }),
-            aRecording('lp', { texts: ['song-1'], date: '1984' }),
+            aRecording('home', { texts: ['song-1'], collection: 'Grabación casera 1' }),
+            aRecording('disc', { texts: ['song-1'], collection: 'Sangre y Sueño (1984)' }),
             aRecording('song-2-home', { texts: ['song-2'] }),
             aRecording('tale-reading', { texts: ['tale'] }),
           ],
@@ -242,7 +221,7 @@ describe('Catalog', () => {
 
       expect(playlist.map((item) => [item.text.id, item.recording.id])).toEqual([
         ['tale', 'tale-reading'],
-        ['song-1', 'lp'],
+        ['song-1', 'disc'],
         ['song-2', 'song-2-home'],
       ]);
     });

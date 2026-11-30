@@ -108,7 +108,7 @@ test.describe('persistent player', () => {
     await expect(player(page).getByRole('button', { name: 'Anterior' })).toBeEnabled();
   });
 
-  test('"listen to the whole work" queues the primary recording of each song (RF-14)', async ({
+  test('"listen to the whole work" queues the first version of each song (RF-14)', async ({
     page,
   }) => {
     await page.goto('/sangre-y-sueno/');
