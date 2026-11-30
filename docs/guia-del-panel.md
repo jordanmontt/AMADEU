@@ -13,9 +13,9 @@ Los menús aparecen en el idioma de tu navegador. Si salen en otro idioma, en **
 | Sección | Qué contiene |
 |---|---|
 | **Obras** | Los libros, discos y cuadernos, con sus secciones en orden. |
-| **Textos** | Los poemas y las letras de canciones. |
-| **Grabaciones** | Los audios: canciones, recitales, lecturas, entrevistas. |
-| **Imágenes** | Dibujos, acuarelas, pinturas, fotografías, documentos y afiches. |
+| **Textos** | Los poemas y las letras de canciones. Se abren agrupados por libro, como carpetas; arriba de la lista puedes agruparlos por sección. |
+| **Audios** | Las grabaciones: canciones, recitales, lecturas, entrevistas. Se abren agrupados como en Escuchar: disco de 1984, recitales, estudio, caseras, lecturas y entrevistas. |
+| **Imágenes** | Dibujos, acuarelas, pinturas, fotografías, documentos y afiches. Se abren agrupadas por técnica (tinta, acuarela…); arriba de la lista puedes agruparlas por serie. |
 | **Videos** | Programas, documentales y presentaciones. |
 | **Personas** | Quienes aparecen en los créditos de las grabaciones y los videos. |
 | **Biografía y cronología** | El texto sobre Marcelo y la lista de fechas de su vida. |

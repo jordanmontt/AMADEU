@@ -138,6 +138,13 @@ collections:
       template: '{{title}}'
       editable: [create]
     sortable_fields: [work, section, order, title]
+    # Opens grouped by book, like folders; the Foundation asked for it on 30 November 2026.
+    # Sveltia shows the stored value as the heading (the book's id, e.g. sangre-y-sueno).
+    view_groups:
+      default: por-obra
+      groups:
+        - { name: por-obra, label: Obra, field: work }
+        - { name: por-seccion, label: Sección, field: section }
     fields:
       - { name: title, label: Título, widget: string }
       - &altTitles
@@ -253,8 +260,8 @@ collections:
         }
 
   - name: recordings
-    label: Grabaciones
-    label_singular: Grabación
+    label: Audios
+    label_singular: Audio
     folder: src/content/recordings
     extension: yml
     format: yaml
@@ -264,6 +271,12 @@ collections:
       template: '{{title}}'
       editable: [create]
     sortable_fields: [title, date, collection]
+    # Opens grouped as Escuchar shows them: disc 1984, recitals, studio, home recordings…
+    view_groups:
+      default: por-grupo
+      groups:
+        - { name: por-grupo, label: Grupo, field: collection }
+        - { name: por-tipo, label: Tipo, field: kind }
     fields:
       - { name: title, label: Título, widget: string }
       - *altTitles
@@ -373,6 +386,13 @@ collections:
       template: '{{title}}'
       editable: [create]
     sortable_fields: [title, date]
+    # Opens grouped by technique (Tinta, Acuarela y tinta…); Sveltia heads groups with the
+    # stored value, and the kind is stored in English, so it is not used for grouping.
+    view_groups:
+      default: por-tecnica
+      groups:
+        - { name: por-tecnica, label: Técnica, field: technique }
+        - { name: por-serie, label: Serie, field: series }
     fields:
       - { name: title, label: Título, widget: string }
       - name: image
