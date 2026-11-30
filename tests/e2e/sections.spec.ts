@@ -13,7 +13,6 @@ test.describe('site sections', () => {
     await page.goto('/sangre-y-sueno/cordillera-real/');
 
     const recordings = page.getByRole('list', { name: 'Grabaciones' });
-    await expect(recordings.getByRole('listitem').first()).toContainText('Versión principal');
     await expect(recordings.getByRole('listitem').first()).toContainText('Sangre y Sueño (1984)');
     await expect(recordings.getByRole('listitem')).toHaveCount(2);
     await expect(page.getByRole('img', { name: /toca la guitarra/ })).toBeVisible();
@@ -113,7 +112,7 @@ test.describe('site sections', () => {
 
     await expect(result).toContainText('Cordillera de los Andes');
     await expect(result).not.toContainText(
-      /Ficha|Grabaciones|Versión principal|Notas de la edición|Enlace para citar|Ampliar/,
+      /Ficha|Grabaciones|Notas de la edición|Enlace para citar|Ampliar/,
     );
   });
 

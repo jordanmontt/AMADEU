@@ -73,7 +73,6 @@ export const es = {
     pause: (title: string) => `Pausar «${title}»`,
     enqueue: (title: string) => `Agregar «${title}» a la cola`,
     enqueueShort: 'A la cola',
-    primary: 'Versión principal',
     /** One credit of a recording: "Dirección musical: Ana Pérez". */
     credit: (role: string, name: string) =>
       `${role.charAt(0).toUpperCase()}${role.slice(1)}: ${name}`,

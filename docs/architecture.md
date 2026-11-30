@@ -139,7 +139,6 @@ erDiagram
   WORK ||--o{ SECTION : "sections[] (ordered)"
   WORK ||--o{ TEXT : "text.work"
   SECTION ||--o{ TEXT : "text.section (ordered)"
-  TEXT |o--o| RECORDING : "text.primaryRecording"
   RECORDING }o--o{ TEXT : "recording.texts[]"
   ARTWORK }o--o{ TEXT : "artwork.texts[] (illustrations)"
   TEXT }o--o{ ARTWORK : "text.facsimile[] (ordered pages)"

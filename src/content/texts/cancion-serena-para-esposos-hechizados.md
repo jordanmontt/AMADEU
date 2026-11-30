@@ -14,7 +14,6 @@ edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
 provisional: false
-primaryRecording: cancion-serena-para-esposos-hechizados-casera
 rights: cleared
 ---
 Amada

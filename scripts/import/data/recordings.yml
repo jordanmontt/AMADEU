@@ -85,7 +85,6 @@
   kind: song
   texts:
     - el-mas-tierno-esplendor
-  primary: true
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
@@ -150,7 +149,6 @@
   kind: song
   texts:
     - porque-hoy-me-agredio-la-terrible-vision
-  primary: true
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
@@ -223,7 +221,6 @@
   kind: song
   texts:
     - arbol-de-fuego-y-de-sangre
-  primary: true
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
@@ -281,7 +278,6 @@
   kind: song
   texts:
     - cancion-serena-para-esposos-hechizados
-  primary: true
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
@@ -468,7 +464,6 @@
   kind: song
   texts:
     - balada-del-amor-imposible
-  primary: true
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared
@@ -522,7 +517,6 @@
   kind: song
   texts:
     - el-reino-verdadero
-  primary: true
   collection: Grabación casera de Sangre y Sueño, voz y guitarra
   date: 1993/1995
   rights: cleared

@@ -19,7 +19,7 @@ describe('findIntegrityProblems', () => {
   it('accepts consistent content, including relations to unpublished entries', () => {
     const content = collections({
       works: [aWork('work', { cover: 'cover' })],
-      texts: [aText('song', { primaryRecording: 'lp', facsimile: ['page'] })],
+      texts: [aText('song', { facsimile: ['page'] })],
       recordings: [
         aRecording('lp', { texts: ['song'], credits: [{ person: 'einar', role: 'dirección' }] }),
       ],
@@ -39,7 +39,7 @@ describe('findIntegrityProblems', () => {
   it('reports relations that point to missing entries', () => {
     const content = collections({
       works: [aWork('work', { cover: 'no-cover' })],
-      texts: [aText('song', { facsimile: ['no-page'], primaryRecording: 'no-recording' })],
+      texts: [aText('song', { facsimile: ['no-page'] })],
       recordings: [
         aRecording('lp', { texts: ['no-text'], credits: [{ person: 'nobody', role: 'voz' }] }),
       ],
@@ -52,7 +52,6 @@ describe('findIntegrityProblems', () => {
     expect(messages(content)).toEqual([
       'works/work: cover points to missing artworks entry "no-cover"',
       'texts/song: facsimile points to missing artworks entry "no-page"',
-      'texts/song: primaryRecording points to missing recordings entry "no-recording"',
       'recordings/lp: texts points to missing texts entry "no-text"',
       'recordings/lp: credits points to missing people entry "nobody"',
       'artworks/panel: texts points to missing texts entry "no-text"',
@@ -86,18 +85,6 @@ describe('findIntegrityProblems', () => {
     expect(messages(content)).toEqual([
       'texts/song: calls note 2, which its notes do not define',
       'texts/plain: calls note 1, which its notes do not define',
-    ]);
-  });
-
-  it('reports a primary recording that is not a version of the text', () => {
-    const content = collections({
-      works: [aWork('work')],
-      texts: [aText('song', { primaryRecording: 'other' })],
-      recordings: [aRecording('other', { texts: [] })],
-    });
-
-    expect(messages(content)).toEqual([
-      'texts/song: primaryRecording "other" does not list this text',
     ]);
   });
 

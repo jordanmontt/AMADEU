@@ -17,7 +17,6 @@ edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
 provisional: false
-primaryRecording: porque-hoy-me-agredio-la-terrible-vision-casera
 rights: cleared
 ---
 Yo forjé

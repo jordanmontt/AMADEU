@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-import { withPrimaryRecording } from '../../scripts/lib/content-files';
 import { audioFileName, needsConversion, recordingData } from '../../scripts/lib/import-recordings';
 import { recordingSchema } from '../../src/lib/content/schemas';
 
@@ -38,25 +37,5 @@ describe('recording import', () => {
       rights: 'cleared',
     });
     expect(recordingSchema.safeParse(data).success).toBe(true);
-  });
-});
-
-describe('withPrimaryRecording', () => {
-  const text = '---\ntitle: Madre\nrights: cleared\n---\nverso\n';
-
-  it('adds the primary recording to a text that has none, keeping its body', () => {
-    expect(withPrimaryRecording(text, 'madre-casera')).toBe(
-      '---\ntitle: Madre\nrights: cleared\nprimaryRecording: madre-casera\n---\nverso\n',
-    );
-  });
-
-  it("keeps an editor's existing choice", () => {
-    const chosen = '---\ntitle: Madre\nprimaryRecording: otra\n---\nverso\n';
-
-    expect(withPrimaryRecording(chosen, 'madre-casera')).toBe(chosen);
-  });
-
-  it('rejects a file without frontmatter', () => {
-    expect(() => withPrimaryRecording('verso', 'x')).toThrow(/frontmatter/);
   });
 });

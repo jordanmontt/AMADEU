@@ -202,14 +202,6 @@ collections:
           required: false,
           hint: 'Marca si el texto se reemplazará por el de la edición conmemorativa.',
         }
-      - name: primaryRecording
-        label: Grabación principal
-        widget: relation
-        collection: recordings
-        required: false
-        hint: La versión que se muestra primero. Si no eliges, se muestra la más antigua.
-        search_fields: [title, collection]
-        display_fields: ['{{title}} ({{collection}})']
       - &review {
           name: review,
           label: Qué falta revisar,

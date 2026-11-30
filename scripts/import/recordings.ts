@@ -1,14 +1,14 @@
 /**
  * Imports recordings listed in scripts/import/data/recordings.yml (RT §10, step 2):
  * copies (or converts) the audio into src/content/media/audio/ and writes one entry each.
- * Marks primary versions on their texts. Usage: npx tsx scripts/import/recordings.ts [--force]
+ * Usage: npx tsx scripts/import/recordings.ts [--force]
  */
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { archivePath, contentRoot, overwrite, writeContentFile } from '../lib/archive';
-import { withPrimaryRecording, yamlEntry } from '../lib/content-files';
+import { yamlEntry } from '../lib/content-files';
 import {
   type RecordingManifestItem,
   audioFileName,
@@ -63,11 +63,6 @@ for (const item of items) {
     writeContentFile(entry, yamlEntry(recordingData(item, durationSeconds(target)))) === 'written'
   ) {
     written += 1;
-  }
-  const [firstText] = item.texts;
-  if (item.primary === true && firstText !== undefined) {
-    const textFile = join(contentRoot, 'texts', `${firstText}.md`);
-    writeFileSync(textFile, withPrimaryRecording(readFileSync(textFile, 'utf8'), item.id));
   }
 }
 console.log(`recordings: ${items.length} items (${written} entries written)`);

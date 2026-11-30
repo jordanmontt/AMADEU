@@ -15,7 +15,6 @@ edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
 provisional: false
-primaryRecording: el-mas-tierno-esplendor-casera
 rights: cleared
 ---
 En una ciudad enclavada en la niebla

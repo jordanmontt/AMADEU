@@ -111,8 +111,6 @@ export const textSchema = z.object({
     })
     .optional(),
   provisional: z.boolean().default(false),
-  /** Which of the recordings that point to this text is shown first. */
-  primaryRecording: entryIdSchema.optional(),
   ...reviewField,
   ...rightsFields,
 });

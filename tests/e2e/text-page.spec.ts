@@ -15,22 +15,21 @@ test.describe('text page @phone', () => {
     await expect(page.getByText('Segundo verso de prueba')).toBeVisible();
   });
 
-  test('shows the primary version first and the other versions with source and year (RF-17)', async ({
+  test('shows every version at the same level, in the order of the groups, with source and year (RF-17)', async ({
     page,
   }) => {
     const versions = page.getByRole('list', { name: 'Grabaciones' }).getByRole('listitem');
 
     await expect(versions).toHaveCount(2);
-    await expect(versions.nth(0)).toContainText('Versión principal');
     await expect(versions.nth(0)).toContainText('Sangre y Sueño (1984), 1984');
     await expect(versions.nth(1)).toContainText('Grabación casera 1, 1994');
-    await expect(versions.nth(1)).not.toContainText('Versión principal');
+    await expect(page.getByText('Versión principal')).toHaveCount(0);
   });
 
   test('credits the performers and the people behind each version (RF-17)', async ({ page }) => {
-    const primary = page.getByRole('list', { name: 'Grabaciones' }).getByRole('listitem').first();
+    const disc = page.getByRole('list', { name: 'Grabaciones' }).getByRole('listitem').first();
 
-    await expect(primary).toContainText(
+    await expect(disc).toContainText(
       'Marcelo de Urioste (voz y guitarra). Dirección musical: Persona de prueba.',
     );
   });
