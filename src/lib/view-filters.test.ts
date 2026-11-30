@@ -10,6 +10,8 @@ import {
   recordingValues,
   textFacets,
   textValues,
+  pendingTypeFacet,
+  pendingTypeValues,
 } from './view-filters';
 
 const labels: FilterLabels = {
@@ -129,5 +131,28 @@ describe('Leer filters (RF-07)', () => {
       tipo: ['poema'],
     });
     expect(facets.map((facet) => facet.key)).toEqual(['obra', 'tipo']);
+  });
+});
+
+describe('pending task filter', () => {
+  const names = {
+    works: 'Obras',
+    texts: 'Textos',
+    recordings: 'Audios',
+    artworks: 'Imágenes',
+    videos: 'Videos',
+    people: 'Personas',
+    'unused-files': 'Archivos sin usar',
+  };
+
+  it('gives each task the type of what it is about, Spanish for the URL (RF-72)', () => {
+    expect(pendingTypeValues('recordings', names)).toEqual({ tipo: ['audios'] });
+    expect(pendingTypeValues('unused-files', names)).toEqual({ tipo: ['archivos-sin-usar'] });
+  });
+
+  it('names each type in the filter', () => {
+    const facet = pendingTypeFacet('Tipo', names);
+    expect(facet.key).toBe('tipo');
+    expect(facet.labelOf?.('imagenes')).toBe('Imágenes');
   });
 });
