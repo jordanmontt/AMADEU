@@ -93,7 +93,7 @@ Every entry also has its `id` (the file name), which is not a field.
 - Placement: `work` (ref works), `section` (section id within the work), `order`.
 - Content: `kind` (`poem` | `song`), the body (the verses: one verse per line, stanzas separated by a blank line), `dedication`, `notes` (notes printed with the text in its source edition, one per paragraph as `[^n]: …`, called from a verse with `[^n]`; [ADR 0057](adr/0057-canonical-edition-import.md)), `criticalNotes` (optional Markdown written for this archive), `facsimile[]` (ref artworks).
 - Source: `edition` (`{ name, year, publisher, pages }`), `provisional` (boolean).
-- Related media: `primaryRecording` (ref recordings): which of the recordings pointing to this text is shown first. Recordings, illustrations and videos are linked from their own side (see below).
+- Related media: none stored on the text. Recordings, illustrations and videos are linked from their own side (see below); a text's recordings are all shown at the same level, in the order of the recording groups ([ADR 0066](adr/0066-every-version-at-the-same-level.md)).
 - Rights: `rights`, `rightsHolder`, `license`. Review: `review` (see below).
 
 **`recordings`**:
@@ -118,7 +118,7 @@ Every entry also has its `id` (the file name), which is not a field.
 - Media: `youtubeId` (the thumbnail is derived from it), `originalUrl` (Internet Archive), `texts[]` (for future poem video clips).
 - Rights: `rights`, `rightsHolder`, `license`.
 
-**Relations are stored on one side only.** Media point to the texts they belong to (`recording.texts`, `artwork.texts`, `video.texts`) and a panel points to its sheet; the `Catalog` derives the other direction, so the two sides can never disagree. The only relation stored on a text is a choice among those (`primaryRecording`) or an ordered list (`facsimile`).
+**Relations are stored on one side only.** Media point to the texts they belong to (`recording.texts`, `artwork.texts`, `video.texts`) and a panel points to its sheet; the `Catalog` derives the other direction, so the two sides can never disagree. The only relation stored on a text is an ordered list (`facsimile`).
 
 **Review field** (texts, recordings, artworks, videos): `review` says what the Foundation still has to check about the entry (a doubt, a missing date, a link to confirm). It is listed among the pending tasks (RT-37) until an editor removes it. `notes`, by contrast, are permanent archival notes about the item itself.
 
@@ -265,7 +265,7 @@ Rules:
 TypeScript scripts in `scripts/import/`, run once locally with `npx tsx scripts/import/<name>.ts` ([ADR 0047](adr/0047-initial-import.md)). Pure logic lives in `scripts/lib/` and is unit-tested in `tests/scripts/`; the scripts only do I/O. Each script reads a **reviewable manifest** in `scripts/import/data/`, reads the archive from `ARCHIVE_DIR` (default `../Archivos Digitales`), and **never overwrites an existing entry** unless run with `--force`, so editors' changes are safe.
 
 1. **Texts** (`texts.ts`, `tomo-i.yml`). Ghostscript `txtwrite -dTextFormat=1` gives every line with its position, font and size. A bold 14–16 pt line starts a text; a vertical gap larger than the 15 pt line spacing starts a stanza; 9 pt lines are page numbers, dedications or printed notes. Result: 69 songs (pp. 11–98) and 48 poetic tales (pp. 103–239) with `provisional: true`, `edition` (with page) and spaced `order` values. Obvious misprints in titles are corrected, keeping the printed form in `altTitles`. A text's id is its title's slug, with `-cancion` / `-poema` appended when a work already uses it.
-2. **Recordings** (`recordings.ts`, `recordings.yml`). One manifest item per source file, with its text links, collection, date, rights and `review`. Audio is copied (audio-only MP4s are converted to MP3) into `src/content/media/audio/`; durations come from `ffprobe`. Items marked `primary` set the text's `primaryRecording` when the text has none.
+2. **Recordings** (`recordings.ts`, `recordings.yml`). One manifest item per source file, with its text links, collection, date, rights and `review`. Audio is copied (audio-only MP4s are converted to MP3) into `src/content/media/audio/`; durations come from `ffprobe`.
 3. **Images** (`artworks.ts`, `artworks.yml`). Each scan is converted with `sharp` to a ≤ 2400 px WebP in `src/content/media/images/`. Titles, descriptions (`alt`), inscriptions, sheets/panels and proposed text links come from a visual review of each scan; proposed links carry a `review` to confirm.
 4. **Videos** (`videos.ts`, `videos.yml`). Records only, with durations from `ffprobe`; all start as `pending` until rights are confirmed and the YouTube id is added.
 

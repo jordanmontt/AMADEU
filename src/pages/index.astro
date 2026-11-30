@@ -26,17 +26,17 @@ const cover = featured === undefined ? undefined : archive.coverOf(featured);
 const art = homeDrawing ?? cover;
 const artImage = art === undefined ? undefined : await artworkImage(art);
 
-/** Songs that can be both heard and seen, each with its first drawing and main recording. */
+/** Songs that can be both heard and seen, each with its first drawing and first recording. */
 const showcase = (featured === undefined ? [] : archive.showcaseTexts(featured))
   .slice(0, 4)
   .flatMap((text) => {
-    const versions = archive.recordingVersions(text);
+    const [recording] = archive.recordingVersions(text);
     const [drawing] = archive.illustrationsOf(text);
-    return versions.kind === 'available' && drawing !== undefined
+    return recording !== undefined && drawing !== undefined
       ? [
           {
             text,
-            recording: versions.primary,
+            recording,
             drawing,
             href: textPath(archive.workOf(text), text),
           },

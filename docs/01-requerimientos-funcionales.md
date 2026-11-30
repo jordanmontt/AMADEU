@@ -83,7 +83,7 @@ Inicio
 ### 5.3 Página de un texto (poema o canción)
 
 - **RF-16.** Muestra el **texto** del poema o la letra de la canción.
-- **RF-17.** Muestra la **grabación principal** y debajo **«Otras versiones»**, cada una con su fuente, año y créditos (por ejemplo LP 1984, grabación casera 1993–95, recital en el Goethe-Institut 1981).
+- **RF-17.** Muestra **todas las versiones** grabadas de la canción, al mismo nivel, sin una principal, cada una con su fuente, año y créditos. Van en el orden de los grupos de Escuchar: el disco de 1984, los recitales, las grabaciones de estudio de 1995–1996 y las caseras. Así lo pidió la Fundación el 30 de noviembre de 2026 ([ADR 0066](adr/0066-every-version-at-the-same-level.md)).
 - **RF-18.** Si no existe grabación, el texto se muestra igual, con la nota **«Grabación no disponible en el archivo»**.
 - **RF-19.** Muestra los **dibujos que ilustran** el texto. Muchos dibujos a tinta llevan versos de las canciones escritos a mano.
 - **RF-20.** Muestra el **facsímil** (la página original escaneada) cuando exista. La lectura principal siempre es el texto transcrito.

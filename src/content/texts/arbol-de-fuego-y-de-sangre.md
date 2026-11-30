@@ -8,7 +8,6 @@ edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
 provisional: false
-primaryRecording: arbol-de-fuego-y-balada-del-amor-imposible-casera
 rights: cleared
 ---
 Conozco un molle que crece

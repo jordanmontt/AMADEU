@@ -8,8 +8,6 @@ export interface RecordingManifestItem {
   readonly title: string;
   readonly kind: string;
   readonly texts: readonly string[];
-  /** This recording is the primary version of its (first) text. */
-  readonly primary?: boolean;
   readonly collection?: string;
   readonly date?: string;
   readonly venue?: string;
