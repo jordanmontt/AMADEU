@@ -108,19 +108,6 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     for (const number of undefinedCalls(text.body, text.data.notes)) {
       report('texts', text.id, `calls note ${String(number)}, which its notes do not define`);
     }
-    const primary = text.data.primaryRecording;
-    if (primary !== undefined) {
-      const recording = content.recordings.find((entry) => entry.id === primary);
-      if (recording === undefined) {
-        report(
-          'texts',
-          text.id,
-          `primaryRecording points to missing recordings entry "${primary}"`,
-        );
-      } else if (!recording.data.texts.includes(text.id)) {
-        report('texts', text.id, `primaryRecording "${primary}" does not list this text`);
-      }
-    }
   }
   const textsInSameWork = duplicates(
     content.texts,

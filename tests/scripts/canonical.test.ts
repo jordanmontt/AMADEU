@@ -174,7 +174,6 @@ describe('planCanonical', () => {
           kind: 'song',
           edition: { name: 'Tomo I', year: '2012' },
           provisional: true,
-          primaryRecording: 'r-alcalde',
           rights: 'cleared',
         },
         body: 'Tomo I\n',
@@ -210,7 +209,6 @@ describe('planCanonical', () => {
       dedication: 'Para Guillermo Bedregal',
       edition: { name: 'Edición conmemorativa', year: '2027' },
       provisional: false,
-      primaryRecording: 'r-alcalde',
       review: 'Confirmar el título.',
     });
     expect(alcaldeEntry?.body).toContain('[^2]');

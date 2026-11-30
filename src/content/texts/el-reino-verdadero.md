@@ -8,7 +8,6 @@ edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
 provisional: false
-primaryRecording: el-reino-verdadero-casera
 rights: cleared
 ---
 Veinte siglos de templos y de manos temblorosas

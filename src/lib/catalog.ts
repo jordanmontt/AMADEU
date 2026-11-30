@@ -19,15 +19,6 @@ import { publishedCollections } from './content/publication';
 import { RECORDING_GROUPS, type RecordingGroupName, type Section } from './content/schemas';
 import { artworkPath, permalinkPath, textPath, videoPath, workPath } from './routes';
 
-/** The recordings of a text: the primary one first (RF-17), or none at all (RF-18). */
-export type RecordingVersions =
-  | { readonly kind: 'unavailable' }
-  | {
-      readonly kind: 'available';
-      readonly primary: RecordingEntry;
-      readonly others: readonly RecordingEntry[];
-    };
-
 /** Recordings that share a collection (an LP, the home recordings, recitals…). */
 /** A person's part in a recording, ready to show: "dirección musical: Ana Pérez". */
 export interface Credit {
@@ -163,19 +154,19 @@ export class Catalog {
    */
   showcaseTexts(work: WorkEntry): TextEntry[] {
     return this.textsOf(work).filter(
-      (text) =>
-        this.recordingVersions(text).kind === 'available' && this.illustrationsOf(text).length > 0,
+      (text) => this.recordingVersions(text).length > 0 && this.illustrationsOf(text).length > 0,
     );
   }
 
   /**
-   * The primary recording of every text of a work that has one, in editorial order: what
-   * "listen to the whole work" plays (RF-14).
+   * The first version of every text of a work that has one, in editorial order: what
+   * "listen to the whole work" plays (RF-14). The first version is the best recorded one,
+   * since the groups go from the 1984 disc to the home recordings.
    */
   playlistOf(work: WorkEntry): PlaylistItem[] {
     return this.textsOf(work).flatMap((text) => {
-      const versions = this.recordingVersions(text);
-      return versions.kind === 'available' ? [{ text, recording: versions.primary }] : [];
+      const [first] = this.recordingVersions(text);
+      return first === undefined ? [] : [{ text, recording: first }];
     });
   }
 
@@ -251,20 +242,18 @@ export class Catalog {
       .sort((a, b) => groupPosition(a.collection) - groupPosition(b.collection));
   }
 
-  recordingVersions(text: TextEntry): RecordingVersions {
-    const linked = this.content.recordings
+  /**
+   * Every published recording of a text, none above the others (RF-17), in the order of the
+   * Escuchar groups, then by date; empty when there is none (RF-18).
+   */
+  recordingVersions(text: TextEntry): RecordingEntry[] {
+    return this.content.recordings
       .filter((recording) => recording.data.texts.includes(text.id))
-      .sort(byDateThenTitle);
-    const designated =
-      text.data.primaryRecording === undefined
-        ? undefined
-        : this.recordingsById.get(text.data.primaryRecording);
-    const primary =
-      designated !== undefined && linked.includes(designated) ? designated : linked[0];
-    if (primary === undefined) {
-      return { kind: 'unavailable' };
-    }
-    return { kind: 'available', primary, others: linked.filter((each) => each !== primary) };
+      .sort(
+        (a, b) =>
+          groupPosition(a.data.collection) - groupPosition(b.data.collection) ||
+          byDateThenTitle(a, b),
+      );
   }
 
   /**

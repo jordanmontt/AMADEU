@@ -69,7 +69,6 @@ const KEY_ORDER = [
   'facsimile',
   'edition',
   'provisional',
-  'primaryRecording',
   'review',
   'rights',
   'rightsHolder',
