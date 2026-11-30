@@ -238,6 +238,12 @@ export const es = {
         title: 'Grabaciones sin canción',
         help: 'Grabaciones de música que todavía no están relacionadas con su letra.',
       },
+      'duplicate-recording': {
+        title: 'Grabaciones repetidas',
+        help:
+          'Grabaciones de la misma canción y con la misma duración que otra: casi seguro, el mismo ' +
+          'audio subido dos veces. Si es así, borra la ficha que sobra.',
+      },
       'video-without-youtube': {
         title: 'Videos sin publicar en YouTube',
         help: 'Falta subir el video al canal de la Fundación y anotar su identificador.',
@@ -251,6 +257,7 @@ export const es = {
         help: 'Falta relacionar la imagen con su código del inventario de dibujos.',
       },
     },
+    duplicateOf: (title: string, id: string) => `Parece la misma grabación que «${title}» (${id}).`,
     unusedFiles: {
       title: 'Archivos sin usar',
       help:
