@@ -2,7 +2,8 @@ title: Ángeles
 kind: drawing
 technique: Tinta sobre papel
 sheet: dibujo-8
-texts: []
+texts:
+  - tengo-miedo-del-encuentro-con-mi-propio-corazon
 image: '@media/images/dibujo-8c.webp'
 sourceFile: 8C.tif
 alt: 'Viñeta a tinta: figuras de ángeles alados y un corazón atravesado por una flecha.'

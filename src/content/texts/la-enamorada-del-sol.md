@@ -16,7 +16,7 @@ notes: |-
 
   [^4]: Toda esta estrofa que se repite es anulada en las ediciones 1995 y 2013.
 facsimile:
-  - luna-andina
+  - cuadro-10
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: '2027'
