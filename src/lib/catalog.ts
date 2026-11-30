@@ -81,7 +81,6 @@ export class Catalog {
   private readonly content: Collections;
   private readonly worksById: Map<string, WorkEntry>;
   private readonly artworksById: Map<string, ArtworkEntry>;
-  private readonly recordingsById: Map<string, RecordingEntry>;
   private readonly textsById: Map<string, TextEntry>;
   private readonly peopleById: Map<string, PersonEntry>;
 
@@ -90,7 +89,6 @@ export class Catalog {
     this.content = content;
     this.worksById = indexById(content.works);
     this.artworksById = indexById(content.artworks);
-    this.recordingsById = indexById(content.recordings);
     this.textsById = indexById(content.texts);
     this.peopleById = indexById(content.people);
   }

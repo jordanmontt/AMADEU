@@ -29,8 +29,18 @@ jobs:
       - run: npm run lint
       - run: npm run format:check
       - run: npm run test:coverage
+      # Re-encoded copies of the recordings over 25 MiB (ADR 0067). With the same recordings
+      # as a previous run, every copy is there and ffmpeg is not needed.
+      - name: Restore re-encoded audio
+        id: reduced-audio
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.cache/reduced-audio
+          key: reduced-audio-${{ hashFiles('src/content/media/audio/*.mp3') }}
+          restore-keys: reduced-audio-
       # The build re-encodes audio over 25 MiB with ffmpeg (ADR 0045).
       - name: Install ffmpeg
+        if: steps.reduced-audio.outputs.cache-hit != 'true'
         run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - run: npm run build
 
@@ -106,6 +116,14 @@ jobs:
       - if: steps.configured.outputs.ready == 'true'
         run: npm ci
       - if: steps.configured.outputs.ready == 'true'
+        name: Restore re-encoded audio
+        id: reduced-audio
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.cache/reduced-audio
+          key: reduced-audio-${{ hashFiles('src/content/media/audio/*.mp3') }}
+          restore-keys: reduced-audio-
+      - if: steps.configured.outputs.ready == 'true' && steps.reduced-audio.outputs.cache-hit != 'true'
         name: Install ffmpeg
         run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - if: steps.configured.outputs.ready == 'true'
