@@ -17,16 +17,16 @@ test.describe('filters', () => {
     await filters.getByLabel('Año').selectOption('1994');
 
     await expect(filters.getByRole('status')).toHaveText('2 grabaciones');
-    await expect(page.getByRole('heading', { name: 'Grabación casera' })).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'LP Discolandia 1984' })).toBeHidden();
+    await expect(page.getByRole('heading', { name: 'Grabación casera 1' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Sangre y Sueño (1984)' })).toBeHidden();
     await expect(page).toHaveURL('/escuchar/?anio=1994');
   });
 
   test('a filtered list can be shared by its address, and cleared (RF-24)', async ({ page }) => {
-    await page.goto('/escuchar/?procedencia=lp-discolandia-1984');
+    await page.goto('/escuchar/?procedencia=sangre-y-sueno-1984');
     const filters = page.getByRole('form', { name: 'Filtrar las grabaciones' });
 
-    await expect(filters.getByLabel('Procedencia')).toHaveValue('lp-discolandia-1984');
+    await expect(filters.getByLabel('Procedencia')).toHaveValue('sangre-y-sueno-1984');
     await expect(filters.getByRole('status')).toHaveText('1 grabación');
 
     await filters.getByRole('button', { name: 'Quitar filtros' }).click();
@@ -70,7 +70,7 @@ test.describe('filters without JavaScript', () => {
     await page.goto('/escuchar/');
 
     await expect(page.getByRole('form', { name: 'Filtrar las grabaciones' })).toHaveCount(0);
-    await expect(page.getByRole('heading', { name: 'LP Discolandia 1984' })).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Grabación casera' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Sangre y Sueño (1984)' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Grabación casera 1' })).toBeVisible();
   });
 });

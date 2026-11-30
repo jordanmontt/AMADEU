@@ -6,7 +6,7 @@ describe('recordingTrack', () => {
   it('describes a recording for the player, with the page of its lyrics', () => {
     const recording = aRecording('r-lp', {
       title: 'Cordillera Real',
-      collection: 'LP Discolandia 1984',
+      collection: 'Sangre y Sueño (1984)',
       durationSeconds: 201,
       audio: 'cordillera-lp.mp3',
     });
@@ -14,7 +14,7 @@ describe('recordingTrack', () => {
     expect(recordingTrack(recording, '/sangre-y-sueno/cordillera-real/')).toEqual({
       id: 'r-lp',
       title: 'Cordillera Real',
-      collection: 'LP Discolandia 1984',
+      collection: 'Sangre y Sueño (1984)',
       src: '/audio/cordillera-lp.mp3',
       durationSeconds: 201,
       href: '/sangre-y-sueno/cordillera-real/',
@@ -33,7 +33,7 @@ describe('parseTracks', () => {
   const track: Track = {
     id: 'r-lp',
     title: 'Cordillera Real',
-    collection: 'LP Discolandia 1984',
+    collection: 'Sangre y Sueño (1984)',
     src: '/audio/cordillera-lp.mp3',
     durationSeconds: 201,
     href: '/sangre-y-sueno/cordillera-real/',

@@ -50,7 +50,7 @@ test.describe('on a phone @phone', () => {
     await page.goto('/escuchar/');
 
     await page
-      .getByRole('list', { name: 'Grabación casera' })
+      .getByRole('list', { name: 'Grabación casera 1' })
       .getByRole('button', { name: 'Escuchar «Alcalde de la canción»' })
       .click();
     const player = page.getByRole('region', { name: 'Reproductor' });

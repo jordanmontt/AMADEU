@@ -9,7 +9,7 @@ const item = {
   title: 'Cordillera Real',
   kind: 'song',
   texts: ['cordillera-de-los-andes'],
-  collection: 'Grabación casera',
+  collection: 'Grabación casera 1',
   date: '1993/1995',
   rights: 'cleared' as const,
 };
@@ -32,7 +32,7 @@ describe('recording import', () => {
       texts: ['cordillera-de-los-andes'],
       kind: 'song',
       date: '1993/1995',
-      collection: 'Grabación casera',
+      collection: 'Grabación casera 1',
       durationSeconds: 132,
       audio: 'cordillera-real-casera.mp3',
       rights: 'cleared',

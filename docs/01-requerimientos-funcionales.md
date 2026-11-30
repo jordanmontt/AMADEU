@@ -93,6 +93,7 @@ Inicio
 ### 5.4 Escuchar
 
 - **RF-24.** Lista todas las grabaciones con filtros por obra, tipo (canción, recital, lectura, entrevista), año y procedencia.
+  - Las grabaciones se agrupan siempre en este orden: *Sangre y Sueño* (1984), Recital 1, Recital 2, *Sangre y Sueño* (1995–1996), Grabación casera 1, Grabación casera 2 (solo guitarra), Lecturas y Entrevistas. Es una lista fija: el panel ofrece solo estos grupos. Orden pedido por Rafo el 30 de noviembre de 2026.
 - **RF-25.** Las grabaciones largas (recitales de 30 a 46 minutos, entrevistas) se pueden escuchar completas.
   - **Limitación conocida:** el hosting gratuito no acepta archivos de más de 25 MB. Las grabaciones que lo superan (unas 8, de más de ~30 minutos) se publican recomprimidas en **mono a 64 kbps**, de forma automática. El archivo original en calidad completa se conserva en el repositorio y en Internet Archive. Una grabación de más de ~52 minutos tendría que dividirse. Mejora futura: partir los recitales en una pista por canción ([ADR 0045](adr/0045-long-audio-recompressed-at-build.md)).
 

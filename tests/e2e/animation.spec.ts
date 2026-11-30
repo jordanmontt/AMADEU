@@ -87,7 +87,7 @@ test.describe('animated drawing', () => {
   test('strums at once when reached while a song is already playing (RF-51)', async ({ page }) => {
     await page.goto('/escuchar/');
     await page
-      .getByRole('list', { name: 'LP Discolandia 1984' })
+      .getByRole('list', { name: 'Sangre y Sueño (1984)' })
       .getByRole('button', { name: 'Escuchar «Cordillera Real»' })
       .click();
     await page

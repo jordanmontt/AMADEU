@@ -127,13 +127,30 @@ export const recordingKindSchema = z.enum([
   'instrumental',
 ]);
 
+/**
+ * The groups of the Escuchar page, in the order it shows them (Rafo's list of 30 November
+ * 2026). A fixed list, so a typo in the panel cannot create a new group.
+ */
+export const RECORDING_GROUPS = [
+  'Sangre y Sueño (1984)',
+  'Recital 1',
+  'Recital 2',
+  'Sangre y Sueño (1995–1996)',
+  'Grabación casera 1',
+  'Grabación casera 2 (solo guitarra)',
+  'Lecturas',
+  'Entrevistas',
+] as const;
+export type RecordingGroupName = (typeof RECORDING_GROUPS)[number];
+
 export const recordingSchema = z.object({
   title: z.string().min(1),
   altTitles: z.array(altTitleSchema).default([]),
   texts: z.array(entryIdSchema).default([]),
   kind: recordingKindSchema,
   date: archiveDateSchema.optional(),
-  collection: z.string().optional(),
+  /** The group it is listed under in Escuchar. */
+  collection: z.enum(RECORDING_GROUPS).optional(),
   venue: z.string().optional(),
   performers: z.array(z.string().min(1)).default([]),
   credits: z.array(creditSchema).default([]),

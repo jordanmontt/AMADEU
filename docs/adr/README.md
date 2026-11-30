@@ -72,3 +72,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0062](0062-unused-media-files-are-pending-tasks.md) | Media files that no entry uses are pending tasks, not errors | Accepted |
 | [0063](0063-image-paths-through-an-alias.md) | Artwork images are named through the `@media` alias | Accepted |
 | [0064](0064-audio-answered-in-parts.md) | Audio is answered in parts by a Pages Function | Accepted |
+| [0065](0065-fixed-recording-groups.md) | Recordings are listed in a fixed list of groups | Accepted |

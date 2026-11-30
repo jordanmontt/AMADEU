@@ -389,14 +389,17 @@ describe('Catalog', () => {
   });
 
   describe('recordingsByCollection', () => {
-    it('groups recordings by collection, oldest collection first, loose recordings last', () => {
+    it('groups recordings in the order of the archive list, loose recordings last (RF-24)', () => {
       const catalog = Catalog.published(
         collections({
           recordings: [
-            aRecording('home-1', { collection: 'Casera', date: '1993/1995' }),
+            aRecording('interview', { collection: 'Entrevistas', date: '1984' }),
+            aRecording('home-1', { collection: 'Grabación casera 1', date: '1993/1995' }),
             aRecording('loose', {}),
-            aRecording('goethe', { collection: 'Recitales', date: '1981' }),
-            aRecording('home-2', { collection: 'Casera', date: '1993/1995' }),
+            aRecording('studio', { collection: 'Sangre y Sueño (1995–1996)', date: '1995/1996' }),
+            aRecording('goethe', { collection: 'Recital 1', date: '1981' }),
+            aRecording('home-2', { collection: 'Grabación casera 1', date: '1993/1995' }),
+            aRecording('disc', { collection: 'Sangre y Sueño (1984)', date: '1984' }),
           ],
         }),
       );
@@ -404,8 +407,11 @@ describe('Catalog', () => {
       expect(
         catalog.recordingsByCollection().map((group) => [group.collection, ids(group.recordings)]),
       ).toEqual([
-        ['Recitales', ['goethe']],
-        ['Casera', ['home-1', 'home-2']],
+        ['Sangre y Sueño (1984)', ['disc']],
+        ['Recital 1', ['goethe']],
+        ['Sangre y Sueño (1995–1996)', ['studio']],
+        ['Grabación casera 1', ['home-1', 'home-2']],
+        ['Entrevistas', ['interview']],
         [undefined, ['loose']],
       ]);
     });

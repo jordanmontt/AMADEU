@@ -280,13 +280,20 @@ collections:
           - { label: Conferencia, value: lecture }
           - { label: Instrumental, value: instrumental }
       - { name: date, label: Fecha, widget: string, required: false, pattern: *date }
-      - {
-          name: collection,
-          label: Procedencia,
-          widget: string,
-          required: false,
-          hint: 'Disco, serie o colección: «LP Discolandia 1984».',
-        }
+      - name: collection
+        label: Grupo en Escuchar
+        widget: select
+        required: false
+        hint: 'El grupo de la página Escuchar en el que aparece. El orden de los grupos es fijo.'
+        options:
+          - Sangre y Sueño (1984)
+          - Recital 1
+          - Recital 2
+          - Sangre y Sueño (1995–1996)
+          - Grabación casera 1
+          - Grabación casera 2 (solo guitarra)
+          - Lecturas
+          - Entrevistas
       - { name: venue, label: Lugar, widget: string, required: false }
       - {
           name: performers,

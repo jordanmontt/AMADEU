@@ -22,8 +22,8 @@ test.describe('text page @phone', () => {
 
     await expect(versions).toHaveCount(2);
     await expect(versions.nth(0)).toContainText('Versión principal');
-    await expect(versions.nth(0)).toContainText('LP Discolandia 1984, 1984');
-    await expect(versions.nth(1)).toContainText('Grabación casera, 1994');
+    await expect(versions.nth(0)).toContainText('Sangre y Sueño (1984), 1984');
+    await expect(versions.nth(1)).toContainText('Grabación casera 1, 1994');
     await expect(versions.nth(1)).not.toContainText('Versión principal');
   });
 

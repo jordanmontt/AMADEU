@@ -14,7 +14,7 @@ test.describe('site sections', () => {
 
     const recordings = page.getByRole('list', { name: 'Grabaciones' });
     await expect(recordings.getByRole('listitem').first()).toContainText('Versión principal');
-    await expect(recordings.getByRole('listitem').first()).toContainText('LP Discolandia 1984');
+    await expect(recordings.getByRole('listitem').first()).toContainText('Sangre y Sueño (1984)');
     await expect(recordings.getByRole('listitem')).toHaveCount(2);
     await expect(page.getByRole('img', { name: /toca la guitarra/ })).toBeVisible();
     await expect(page.getByText('Enlace para citar')).toBeVisible();
@@ -31,7 +31,7 @@ test.describe('site sections', () => {
   test('the listen page groups recordings by collection', async ({ page }) => {
     await page.goto('/escuchar/');
 
-    await expect(page.getByRole('heading', { name: 'LP Discolandia 1984' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Sangre y Sueño (1984)' })).toBeVisible();
   });
 
   test('the listen page credits the performers and people of each recording (RF-17)', async ({
@@ -39,7 +39,7 @@ test.describe('site sections', () => {
   }) => {
     await page.goto('/escuchar/');
 
-    await expect(page.getByRole('list', { name: 'LP Discolandia 1984' })).toContainText(
+    await expect(page.getByRole('list', { name: 'Sangre y Sueño (1984)' })).toContainText(
       'Dirección musical: Persona de prueba.',
     );
   });

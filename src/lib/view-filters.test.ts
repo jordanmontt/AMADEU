@@ -32,12 +32,16 @@ const sys = aWork('sys', { title: 'Sangre y Sueño', slug: 'sangre-y-sueno' });
 const fuego = aWork('fuego', { title: 'Fuego desvelado', slug: 'fuego-desvelado' });
 const song = aText('cordillera', { work: 'sys', title: 'Cordillera Real' });
 const poem = aText('romance', { work: 'fuego', kind: 'poem', title: 'Romance' });
-const lp = aRecording('lp', { texts: ['cordillera'], date: '1984', collection: 'LP 1984' });
+const lp = aRecording('lp', {
+  texts: ['cordillera'],
+  date: '1984',
+  collection: 'Sangre y Sueño (1984)',
+});
 const recital = aRecording('recital', {
   kind: 'recital',
   texts: ['cordillera', 'romance'],
   date: '1981-06-12',
-  collection: 'Recitales',
+  collection: 'Recital 1',
 });
 const drawing = anArtwork('dibujo', { texts: ['cordillera'], technique: 'Tinta', date: '1993' });
 const painting = anArtwork('cuadro', { kind: 'painting', technique: 'Óleo' });
@@ -56,11 +60,11 @@ describe('Escuchar filters (RF-24)', () => {
       obra: ['fuego-desvelado', 'sangre-y-sueno'],
       tipo: ['recital'],
       anio: ['1981'],
-      procedencia: ['recitales'],
+      procedencia: ['recital-1'],
     });
     expect(recordingValues(catalog, lp, labels)).toMatchObject({
       tipo: ['cancion'],
-      procedencia: ['lp-1984'],
+      procedencia: ['sangre-y-sueno-1984'],
     });
   });
 
@@ -89,7 +93,10 @@ describe('Escuchar filters (RF-24)', () => {
       'Sangre y Sueño',
     ]);
     expect(facets[1]?.options.map((option) => option.label)).toEqual(['Canción', 'Recital']);
-    expect(facets[3]?.options.map((option) => option.label)).toEqual(['LP 1984', 'Recitales']);
+    expect(facets[3]?.options.map((option) => option.label)).toEqual([
+      'Recital 1',
+      'Sangre y Sueño (1984)',
+    ]);
     expect(facets[2]?.options.map((option) => option.value)).toEqual(['1981', '1984']);
   });
 });
