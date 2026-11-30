@@ -16,7 +16,7 @@ import type {
   WorkEntry,
 } from './content/collections';
 import { publishedCollections } from './content/publication';
-import type { Section } from './content/schemas';
+import { RECORDING_GROUPS, type RecordingGroupName, type Section } from './content/schemas';
 import { artworkPath, permalinkPath, textPath, videoPath, workPath } from './routes';
 
 /** The recordings of a text: the primary one first (RF-17), or none at all (RF-18). */
@@ -43,7 +43,7 @@ export interface PlaylistItem {
 
 export interface RecordingGroup {
   /** The collection's name, or `undefined` for recordings that belong to none. */
-  readonly collection: string | undefined;
+  readonly collection: RecordingGroupName | undefined;
   readonly recordings: readonly RecordingEntry[];
 }
 
@@ -75,6 +75,11 @@ function byDateThenTitle(
   const dateA = a.data.date ?? '￿';
   const dateB = b.data.date ?? '￿';
   return dateA.localeCompare(dateB) || byTitle(a, b);
+}
+
+/** Where a group goes in Escuchar: the archive's order, recordings without a group last. */
+function groupPosition(group: RecordingGroupName | undefined): number {
+  return group === undefined ? RECORDING_GROUPS.length : RECORDING_GROUPS.indexOf(group);
 }
 
 function indexById<T extends { readonly id: string }>(entries: readonly T[]): Map<string, T> {
@@ -216,18 +221,18 @@ export class Catalog {
   }
 
   /**
-   * Recordings grouped by collection: collections ordered by their oldest recording,
-   * recordings without a collection last.
+   * Recordings grouped by collection, in the order of the archive's list of groups
+   * (`RECORDING_GROUPS`), recordings without a collection last.
    */
   recordingsByCollection(): RecordingGroup[] {
-    const groups = new Map<string | undefined, RecordingEntry[]>();
+    const groups = new Map<RecordingGroupName | undefined, RecordingEntry[]>();
     for (const recording of this.recordings()) {
       const key = recording.data.collection;
       groups.set(key, [...(groups.get(key) ?? []), recording]);
     }
     return [...groups]
       .map(([collection, recordings]) => ({ collection, recordings }))
-      .sort((a, b) => Number(a.collection === undefined) - Number(b.collection === undefined));
+      .sort((a, b) => groupPosition(a.collection) - groupPosition(b.collection));
   }
 
   recordingVersions(text: TextEntry): RecordingVersions {

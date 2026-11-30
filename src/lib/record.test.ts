@@ -50,7 +50,7 @@ describe('archival records', () => {
   it('describes a recording, including its duration in seconds and its original', () => {
     const record = recordingRecord(
       aRecording('lp', {
-        collection: 'Grabación casera',
+        collection: 'Grabación casera 1',
         date: '1993/1995',
         durationSeconds: 146,
         originalUrl: 'https://archive.org/details/x',
@@ -59,7 +59,7 @@ describe('archival records', () => {
 
     expect(record).toEqual([
       { key: 'kind', value: 'song' },
-      { key: 'collection', value: 'Grabación casera' },
+      { key: 'collection', value: 'Grabación casera 1' },
       { key: 'date', value: '1993/1995' },
       { key: 'duration', value: '146' },
       { key: 'license', value: 'all-rights-reserved' },

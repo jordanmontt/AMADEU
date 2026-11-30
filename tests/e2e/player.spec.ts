@@ -75,7 +75,7 @@ test.describe('persistent player', () => {
     page,
   }) => {
     await page.goto('/escuchar/');
-    const discolandia = page.getByRole('list', { name: 'LP Discolandia 1984' });
+    const discolandia = page.getByRole('list', { name: 'Sangre y Sueño (1984)' });
     await discolandia.getByRole('button', { name: 'Escuchar «Cordillera Real»' }).click();
     await expectSounding(page, 'Cordillera Real');
 
@@ -95,7 +95,7 @@ test.describe('persistent player', () => {
 
   test('a collection plays on by itself, in order (RF-48)', async ({ page }) => {
     await page.goto('/escuchar/');
-    const home = page.getByRole('list', { name: 'Grabación casera' });
+    const home = page.getByRole('list', { name: 'Grabación casera 1' });
 
     await home.getByRole('button', { name: 'Escuchar «Alcalde de la canción»' }).click();
 
@@ -117,7 +117,7 @@ test.describe('persistent player', () => {
     await page.getByRole('button', { name: 'Escuchar toda la obra' }).click();
 
     await expectSounding(page, 'Cordillera Real');
-    await expect(player(page).locator('[data-collection]')).toHaveText('LP Discolandia 1984');
+    await expect(player(page).locator('[data-collection]')).toHaveText('Sangre y Sueño (1984)');
     await player(page).getByRole('button', { name: 'Cola 2 grabaciones' }).click();
     const queue = player(page).getByRole('list');
     await expect(queue.getByRole('listitem')).toHaveCount(2);
@@ -128,7 +128,7 @@ test.describe('persistent player', () => {
     page,
   }) => {
     await page.goto('/escuchar/');
-    const home = page.getByRole('list', { name: 'Grabación casera' });
+    const home = page.getByRole('list', { name: 'Grabación casera 1' });
     const status = player(page).getByRole('status');
 
     await home.getByRole('button', { name: 'Agregar «Alcalde de la canción» a la cola' }).click();
@@ -170,7 +170,7 @@ test.describe('persistent player', () => {
   test('the open player and its queue are accessible (RF-56)', async ({ page, browserName }) => {
     await page.goto('/escuchar/');
     await page
-      .getByRole('list', { name: 'Grabación casera' })
+      .getByRole('list', { name: 'Grabación casera 1' })
       .getByRole('button', { name: 'Escuchar «Alcalde de la canción»' })
       .click();
     await player(page).getByRole('button', { name: /^Cola/ }).click();
