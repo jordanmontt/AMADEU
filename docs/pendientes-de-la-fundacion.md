@@ -49,7 +49,7 @@ Elegir y comprar el dominio del sitio (por ejemplo `marcelodeurioste.org`). Mien
 
 ## Más adelante
 
-- **Grabaciones que faltan.** Diez canciones no tienen grabación en el archivo: «Altiplano», «Claro de luna», «Diosa terrestre», «La clara melodía del amor», «Titicaca», «Poética», «Una canción perdida», «Vacilando entre intuición y claridad», «Distancias» y «Patria». Tampoco está el disco de 1984 de Discolandia. Si aparecen, se agregan desde el panel.
+- **Grabaciones que faltan.** Ocho canciones no tienen grabación en el archivo: «Altiplano», «Claro de luna», «Diosa terrestre», «Poética», «Una canción perdida», «Vacilando entre intuición y claridad», «Distancias» y «Patria». Si aparecen, se agregan desde el panel. El disco de 1984 ya está, con sus 12 temas.
 - **Códigos de inventario.** Las 53 imágenes no tienen código. Si la Fundación arma un inventario, se cargan desde el panel.
 - **Archivo digital único.** Acordar dónde se guardan los originales (escaneos, audios, videos) en un solo lugar. Hoy están en el drive de la Fundación.
 - ***Relatos poéticos de Diego Calahumana*.** Son otro libro. Sus textos están cargados (del Tomo I de 2012) y no se publican hasta que se decida su edición.

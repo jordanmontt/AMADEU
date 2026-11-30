@@ -1,5 +1,8 @@
 ---
 title: Nuestra Señora de La Paz
+altTitles:
+  - title: Chuquiago Marka
+    source: Disco Sangre y Sueño (1984)
 work: sangre-y-sueno
 section: cancionero-1981
 order: 80
