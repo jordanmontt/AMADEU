@@ -4,7 +4,12 @@
  * its slug, a kind or a collection by the slug of its Spanish name, a year as is.
  */
 import type { Catalog } from './catalog';
-import type { ArtworkEntry, RecordingEntry, TextEntry } from './content/collections';
+import type {
+  ArtworkEntry,
+  CollectionName,
+  RecordingEntry,
+  TextEntry,
+} from './content/collections';
 import { type FacetDefinition, type FacetValues, yearOf } from './filters';
 import { slugify } from './slug';
 
@@ -118,4 +123,22 @@ export function textFacets(catalog: Catalog, labels: FilterLabels): FacetDefinit
 
 export function textValues(catalog: Catalog, text: TextEntry, labels: FilterLabels): FacetValues {
   return { obra: [catalog.workOf(text).data.slug], tipo: kindOf(text.data.kind, labels) };
+}
+
+/** What a pending task is about: an entry of a collection, or a media file no entry uses. */
+export type PendingType = CollectionName | 'unused-files';
+
+/** The filter of the pending tasks page, by what each task is about (RF-72). */
+export function pendingTypeFacet(
+  label: string,
+  names: Readonly<Record<PendingType, string>>,
+): FacetDefinition {
+  return namedFacet('tipo', label, Object.values(names));
+}
+
+export function pendingTypeValues(
+  type: PendingType,
+  names: Readonly<Record<PendingType, string>>,
+): FacetValues {
+  return { tipo: slugOf(names[type]) };
 }

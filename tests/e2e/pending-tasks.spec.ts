@@ -18,6 +18,27 @@ test.describe('pending tasks for the Foundation', () => {
     );
   });
 
+  test('filters the tasks by type, and shows them all again (RF-72)', async ({ page }) => {
+    await page.goto('/admin/pendientes/');
+    // The listed tasks and files; the admin's menu is a list too.
+    const tasks = page.locator('li[data-filter-values]');
+    const all = await tasks.count();
+    const type = page.getByLabel('Tipo');
+
+    await type.selectOption('textos');
+
+    const shown = tasks.filter({ visible: true });
+    await expect(shown.first()).toBeVisible();
+    for (const text of await shown.allInnerTexts()) {
+      expect(text).toMatch(/^Texto: /);
+    }
+    expect(await shown.count()).toBeLessThan(all);
+    await expect(page.getByRole('region', { name: /Archivos sin usar/ })).toBeHidden();
+
+    await type.selectOption('');
+    await expect(tasks.filter({ visible: true })).toHaveCount(all);
+  });
+
   test('lists the media files that no entry uses (RF-72)', async ({ page }) => {
     await page.goto('/admin/pendientes/');
 

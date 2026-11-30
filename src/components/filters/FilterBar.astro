@@ -21,7 +21,12 @@ interface Props {
 }
 
 const { facets, view, what, total } = Astro.props;
-const counts = { listen: es.listen.count, gallery: es.gallery.count, read: es.read.count };
+const counts = {
+  listen: es.listen.count,
+  gallery: es.gallery.count,
+  read: es.read.count,
+  pending: es.pendingTasks.total,
+};
 ---
 
 {facets.length > 0 && (

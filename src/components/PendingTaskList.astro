@@ -6,6 +6,7 @@
 import { es } from '../i18n/es';
 import type { PendingTaskGroup } from '../lib/content/pending-tasks';
 import { adminEditPath } from '../lib/routes';
+import { pendingTypeValues } from '../lib/view-filters';
 
 interface Props {
   groups: readonly PendingTaskGroup[];
@@ -18,14 +19,14 @@ const total = groups.reduce((sum, group) => sum + group.tasks.length, 0);
 
 <p>{total === 0 ? strings.nothingPending : strings.total(total)}</p>
 {groups.map((group) => (
-  <section aria-labelledby={`tasks-${group.kind}`}>
+  <section aria-labelledby={`tasks-${group.kind}`} data-filter-group>
     <h2 id={`tasks-${group.kind}`}>
       {strings.kinds[group.kind].title} ({group.tasks.length})
     </h2>
     <p>{strings.kinds[group.kind].help}</p>
     <ul>
       {group.tasks.map((task) => (
-        <li>
+        <li data-filter-values={JSON.stringify(pendingTypeValues(task.collection, strings.types))}>
           <a href={adminEditPath(task.collection, task.id)} data-astro-reload>
             {strings.collections[task.collection]}: {task.title}
           </a>

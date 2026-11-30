@@ -5,6 +5,7 @@
  */
 import PageBand from '../../components/PageBand.astro';
 import PendingTaskList from '../../components/PendingTaskList.astro';
+import FilterBar from '../../components/filters/FilterBar.astro';
 import AdminNav from '../../components/admin/AdminNav.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { allContent } from '../../data/catalog';
@@ -12,11 +13,26 @@ import { es } from '../../i18n/es';
 import { contentDir } from '../../content-dir';
 import { unusedMediaFiles } from '../../lib/content/media-files';
 import { groupPendingTasks, pendingTasks } from '../../lib/content/pending-tasks';
+import { facetsOf } from '../../lib/filters';
+import { pendingTypeFacet, pendingTypeValues } from '../../lib/view-filters';
 
 const content = await allContent();
 const groups = groupPendingTasks(pendingTasks(content));
 const unused = unusedMediaFiles(contentDir, content.recordings);
 const strings = es.pendingTasks.unusedFiles;
+const types = es.pendingTasks.types;
+const unusedValues = JSON.stringify(pendingTypeValues('unused-files', types));
+// One filter, by what each task is about (RF-72).
+const facets = facetsOf(
+  [pendingTypeFacet(es.filters.kind, types)],
+  [
+    ...groups.flatMap((group) =>
+      group.tasks.map((task) => pendingTypeValues(task.collection, types)),
+    ),
+    ...unused.map(() => pendingTypeValues('unused-files', types)),
+  ],
+);
+const total = groups.reduce((sum, group) => sum + group.tasks.length, 0) + unused.length;
 ---
 
 <BaseLayout title={es.pendingTasks.title} noindex>
@@ -24,16 +40,17 @@ const strings = es.pendingTasks.unusedFiles;
   <div class="pending">
     <AdminNav />
     <p class="intro">{es.pendingTasks.intro}</p>
+    <FilterBar facets={facets} view="pending" what={es.pendingTasks.filtersLabel} total={total} />
     <PendingTaskList groups={groups} />
     {unused.length > 0 && (
-      <section aria-labelledby="unused-files">
+      <section aria-labelledby="unused-files" data-filter-group>
         <h2 id="unused-files">
           {strings.title} ({unused.length})
         </h2>
         <p>{strings.help}</p>
         <ul>
           {unused.map((file) => (
-            <li>{file}</li>
+            <li data-filter-values={unusedValues}>{file}</li>
           ))}
         </ul>
       </section>

@@ -12,12 +12,13 @@ import {
   selectionFromQuery,
 } from '../../lib/filters';
 
-export type FilterView = 'listen' | 'gallery' | 'read';
+export type FilterView = 'listen' | 'gallery' | 'read' | 'pending';
 
 const COUNTS: Readonly<Record<FilterView, (count: number) => string>> = {
   listen: es.listen.count,
   gallery: es.gallery.count,
   read: es.read.count,
+  pending: es.pendingTasks.total,
 };
 
 class FilterBar extends HTMLElement {

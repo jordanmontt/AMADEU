@@ -276,6 +276,17 @@ export const es = {
       videos: 'Video',
       people: 'Persona',
     },
+    /** The types of the filter, in plural: what each task is about. */
+    types: {
+      works: 'Obras',
+      texts: 'Textos',
+      recordings: 'Audios',
+      artworks: 'Imágenes',
+      videos: 'Videos',
+      people: 'Personas',
+      'unused-files': 'Archivos sin usar',
+    },
+    filtersLabel: 'los pendientes',
   },
   /** Read-only helper pages of the admin panel (ADR 0059). */
   adminOverview: {
