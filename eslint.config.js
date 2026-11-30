@@ -13,6 +13,7 @@ export default tseslint.config(
       'coverage/',
       'test-results/',
       'playwright-report/',
+      '.wrangler/',
       // Sveltia's own Worker template, kept as published (admin-login/README.md).
       'admin-login/',
     ],

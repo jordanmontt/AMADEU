@@ -4,6 +4,7 @@ dist-e2e/
 coverage/
 test-results/
 playwright-report/
+.wrangler/
 package-lock.json
 # Documentation is formatted by hand (tables, Spanish typography)
 *.md
