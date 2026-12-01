@@ -14,7 +14,7 @@ const NOT_CHECKED_YET: Readonly<Record<string, string>> = {
   'RF-46': 'design tone: reviewed by eye; visual tests postponed until after v1',
   'RF-55': 'Spanish only, every string in src/i18n/es.ts: enforced by code review',
   'RF-70':
-    'checked by hand: CI took 5 to 7½ minutes from push to live (2026-11-30), not 1 to 2; ADR 0067 trims the build; decision pending',
+    'checked by hand on 2026-11-30: 4¼ minutes from push to live with ADR 0067 (5½ to 7½ before), not 1 to 2; decision pending',
   'RF-80': 'Android app, after v1',
   'RF-81': 'Android app, after v1',
   'RF-82': 'Android app, after v1',
