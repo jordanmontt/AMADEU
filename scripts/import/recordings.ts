@@ -1,7 +1,8 @@
 /**
  * Imports recordings listed in scripts/import/data/recordings.yml (RT §10, step 2):
  * copies (or converts) the audio into src/content/media/audio/ and writes one entry each.
- * Usage: npx tsx scripts/import/recordings.ts [--force]
+ * Usage: npx tsx scripts/import/recordings.ts [manifest] [--force]
+ * The manifest defaults to scripts/import/data/recordings.yml.
  */
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
@@ -16,9 +17,10 @@ import {
   recordingData,
 } from '../lib/import-recordings';
 
-const items = parse(
-  readFileSync('scripts/import/data/recordings.yml', 'utf8'),
-) as RecordingManifestItem[];
+const manifest =
+  process.argv.slice(2).find((arg) => !arg.startsWith('--')) ??
+  'scripts/import/data/recordings.yml';
+const items = parse(readFileSync(manifest, 'utf8')) as RecordingManifestItem[];
 const audioDir = join(contentRoot, 'media', 'audio');
 mkdirSync(audioDir, { recursive: true });
 

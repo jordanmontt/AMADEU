@@ -1,0 +1,543 @@
+# Songs recorded in 1996 (folder "Sangre y Sueño ProAudio 1996" on the disk) that were not yet
+# on the site (RF-85), from the copy of the digital archive:
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/recordings.ts scripts/import/data/recordings-1996.yml
+- source: SYS-03 Hija mía/SYS-03-AUD-03.mp3
+  id: sangre-de-mi-propia-sangre-1996
+  title: Hija mía
+  kind: song
+  texts:
+    - sangre-de-mi-propia-sangre
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-03-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Sangre de mi propia sangre.mp3»).'
+- source: SYS-04 Alcalde de la Canción/SYS-04-AUD-03.mp3
+  id: alcalde-de-la-cancion-1996
+  title: Alcalde de la Canción
+  kind: song
+  texts:
+    - alcalde-de-la-cancion
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-04-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Alcalde de la Cancion.mp3»).'
+- source: SYS-07 Niñez/SYS-07-AUD-03.mp3
+  id: aquel-antiguo-deseo-de-llorar-1996
+  title: Niñez
+  kind: song
+  texts:
+    - aquel-antiguo-deseo-de-llorar
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-07-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Niñez.mp3»).'
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-AUD-03.mp3
+  id: navigari-neccesse-est-vivire-non-neccesse-1996
+  title: Navigari neccesse est, vivire non neccesse
+  kind: song
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-10-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Navigari neccesse est, vivire non neccesse.mp3»).'
+- source: SYS-11 Mis hermanos/SYS-11-AUD-03.mp3
+  id: mis-hermanos-1996
+  title: Mis hermanos
+  kind: song
+  texts:
+    - mis-hermanos
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-11-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Mis hermanos.mp3»).'
+- source: SYS-15 Los decretos del amor/SYS-15-AUD-03.mp3
+  id: los-decretos-del-amor-1996
+  title: Los decretos del amor
+  kind: song
+  texts:
+    - los-decretos-del-amor
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-15-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Los decretos del amor.mp3»).'
+- source: SYS-16 Árbol de fuego/SYS-16-AUD-03.mp3
+  id: arbol-que-nace-de-ti-1996
+  title: Árbol de fuego
+  kind: song
+  texts:
+    - arbol-que-nace-de-ti
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-16-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Arbol que nace de ti.mp3»).'
+- source: SYS-17 Persistiré/SYS-17-AUD-02.mp3
+  id: persistire-1996
+  title: Persistiré
+  kind: song
+  texts:
+    - persistire
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-17-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Persistire.mp3»).'
+- source: SYS-20 No pudo ser/SYS-20-AUD-03.mp3
+  id: no-pudo-ser-1996
+  title: No pudo ser
+  kind: song
+  texts:
+    - no-pudo-ser
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-20-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «No pudo ser.mp3»).'
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-AUD-03.mp3
+  id: naturaleza-muerta-con-juglar-1996
+  title: Naturaleza muerta con juglar
+  kind: song
+  texts:
+    - naturaleza-muerta-con-juglar
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-26-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Naturaleza muerta con juglar.mp3»).'
+- source: SYS-29 No hay más que decir/SYS-29-AUD-03.mp3
+  id: por-el-duro-camino-de-la-libertad-1996
+  title: No hay más que decir
+  kind: song
+  texts:
+    - por-el-duro-camino-de-la-libertad
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-29-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Por el duro camino de la libertad.mp3»).'
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-AUD-03.mp3
+  id: el-recinto-sagrado-de-tu-soledad-1996
+  title: Canción para encontrar a Sylvia
+  kind: song
+  texts:
+    - el-recinto-sagrado-de-tu-soledad
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-30-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «El recinto sagrado de tu soledad.mp3»).'
+- source: SYS-31 El albañil/SYS-31-AUD-02.mp3
+  id: el-albanil-y-alcalde-de-la-cancion-1996
+  title: El albañil y Alcalde de la canción
+  kind: song
+  texts:
+    - el-albanil
+    - alcalde-de-la-cancion
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-31-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «El albañil y Alcalde de la Cancion.mp3»).'
+- source: SYS-32 Compañera/SYS-32-AUD-03.mp3
+  id: mujer-1996
+  title: Compañera
+  kind: song
+  texts:
+    - mujer
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-32-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Mujer.mp3»).'
+- source: SYS-33 Naturaleza gitana/SYS-33-AUD-03.mp3
+  id: la-casa-de-la-libertad-1996
+  title: Naturaleza gitana
+  kind: song
+  texts:
+    - la-casa-de-la-libertad
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-33-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «La casa de la libertad.mp3»).'
+- source: SYS-34 Balada del amor imposible/SYS-34-AUD-03.mp3
+  id: balada-del-amor-imposible-1996
+  title: Balada del amor imposible
+  kind: song
+  texts:
+    - balada-del-amor-imposible
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-34-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Balada del amor imposible.mp3»).'
+  review: Puede ser la misma toma que la segunda parte de «Árbol de fuego y Balada del amor
+    imposible»; confirmar de oído.
+- source: SYS-37 El cacique de la soledad/SYS-37-AUD-02.mp3
+  id: el-cacique-de-la-soledad-1996
+  title: El cacique de la soledad
+  kind: song
+  texts:
+    - el-cacique-de-la-soledad
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-37-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «El Cacique de la Soledad.mp3»).'
+- source: SYS-38 La espada de la paz/SYS-38-AUD-03.mp3
+  id: porque-hoy-me-agredio-la-terrible-vision-1996
+  title: La espada de la paz
+  kind: song
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-38-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Porque hoy me agredio la terrible vision.mp3»).'
+- source: SYS-39 Salva tu forma de ser/SYS-39-AUD-02.mp3
+  id: salva-tu-forma-de-ser-1996
+  title: Salva tu forma de ser
+  kind: song
+  texts:
+    - salva-tu-forma-de-ser
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-39-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Salva tu forma de ser.mp3»).'
+- source: SYS-41 La suerte está echada/SYS-41-AUD-03.mp3
+  id: en-nombre-del-amor-1996
+  title: La suerte está echada
+  kind: song
+  texts:
+    - en-nombre-del-amor
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-41-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «En nombre del amor.mp3»).'
+- source: SYS-42 Altiplano/SYS-42-AUD-02.mp3
+  id: altiplano-1996
+  title: Altiplano
+  kind: song
+  texts:
+    - altiplano
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-42-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Altiplano.mp3»).'
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-AUD-03.mp3
+  id: amasar-el-viejo-pan-con-nueva-harina-1996
+  title: Amasar el viejo pan con nueva harina
+  kind: song
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-43-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Amasar el viejo pan con nueva harina.mp3»).'
+- source: SYS-44 América/SYS-44-AUD-03.mp3
+  id: america-1996
+  title: América
+  kind: song
+  texts:
+    - america
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-44-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «America.mp3»).'
+- source: SYS-45 Amiga mía/SYS-45-AUD-03.mp3
+  id: amiga-mia-1996
+  title: Amiga mía
+  kind: song
+  texts:
+    - amiga-mia
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-45-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Amiga mia.mp3»).'
+- source: SYS-46 Árbol de fuego y de sangre/SYS-46-AUD-03.mp3
+  id: arbol-de-fuego-y-de-sangre-1996
+  title: Árbol de fuego y de sangre
+  kind: song
+  texts:
+    - arbol-de-fuego-y-de-sangre
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-46-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Arbol de fuego y de sangre con 1 2 3 al inicio.mp3»). Empieza con la cuenta
+    «1, 2, 3».'
+  review: Parece la misma toma que la primera parte de «Árbol de fuego y Balada del amor imposible»;
+    confirmar de oído.
+- source: SYS-47 Balada de la doncella, el ruiseñor y la fuente/SYS-47-AUD-03.mp3
+  id: balada-de-la-doncella-el-ruisenor-y-la-fuente-1996
+  title: Balada de la doncella, el ruiseñor y la fuente
+  kind: song
+  texts:
+    - balada-de-la-doncella-el-ruisenor-y-la-fuente
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-47-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Balada de la doncellla el ruiseñor y la fuente.mp3»).'
+- source: SYS-48 Barcos lejanos, sagradas siembras/SYS-48-AUD-03.mp3
+  id: barcos-lejanos-sagradas-siembras-1996
+  title: Barcos lejanos, sagradas siembras
+  kind: song
+  texts:
+    - barcos-lejanos-sagradas-siembras
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-48-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Barcos lejanos sagradas siembras.mp3»).'
+- source: SYS-49 Caballeros andantes/SYS-49-AUD-03.mp3
+  id: caballeros-andantes-1996
+  title: Caballeros andantes
+  kind: song
+  texts:
+    - caballeros-andantes
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-49-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Caballeros andantes.mp3»).'
+- source: SYS-50 Capitana de la miel/SYS-50-AUD-03.mp3
+  id: capitana-de-la-miel-1996
+  title: Capitana de la miel
+  kind: song
+  texts:
+    - capitana-de-la-miel
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-50-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Capitana de la miel.mp3»).'
+- source: SYS-51 Carta a Rafael/SYS-51-AUD-03.mp3
+  id: carta-a-rafael-1996
+  title: Carta a Rafael
+  kind: song
+  texts:
+    - carta-a-rafael
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-51-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Carta a Rafael.mp3»).'
+- source: SYS-52 Claro de luna/SYS-52-AUD-01.mp3
+  id: claro-de-luna-1996
+  title: Claro de luna
+  kind: song
+  texts:
+    - claro-de-luna
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-52-AUD-01.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Claro de Luna.mp3»).'
+- source: SYS-53 Diosa terrestre/SYS-53-AUD-02.mp3
+  id: diosa-terrestre-1996
+  title: Diosa terrestre
+  kind: song
+  texts:
+    - diosa-terrestre
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-53-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Diosa Terrestre con 1 2 3 al inicio.mp3»). Empieza con la cuenta «1, 2, 3».'
+  review: Puede ser la misma toma que la primera parte de «Diosa terrestre y El reino verdadero»;
+    confirmar de oído.
+- source: SYS-53 Diosa terrestre/SYS-53-AUD-03.mp3
+  id: diosa-terrestre-y-el-reino-verdadero-1996
+  title: Diosa terrestre y El reino verdadero
+  kind: song
+  texts:
+    - diosa-terrestre
+    - el-reino-verdadero
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-53-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Diosa Terestre y El Reino Verdadero.mp3»).'
+  review:
+    Une «Diosa terrestre» y «El reino verdadero»; puede repetir tomas que ya están en el sitio.
+    Confirmar de oído.
+- source: SYS-54 Dúo del violín y el mar/SYS-54-AUD-02.mp3
+  id: duo-del-violin-y-el-mar-1996
+  title: Dúo del violín y el mar
+  kind: song
+  texts:
+    - duo-del-violin-y-el-mar
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-54-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Duo de violin y mar.mp3»).'
+- source: SYS-56 En la melodía de un viejo cantor/SYS-56-AUD-02.mp3
+  id: en-la-melodia-de-un-viejo-cantor-1996
+  title: En la melodía de un viejo cantor
+  kind: song
+  texts:
+    - en-la-melodia-de-un-viejo-cantor
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-56-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «En la melodia de un viejo cantor.mp3»).'
+- source: SYS-58 El Principito/SYS-58-AUD-02.mp3
+  id: el-principito-1996
+  title: El Principito
+  kind: song
+  texts:
+    - el-principito
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-58-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «El Principito.mp3»).'
+- source: SYS-59 En todas las trincheras del amor/SYS-59-AUD-03.mp3
+  id: en-todas-las-trincheras-del-amor-1996
+  title: En todas las trincheras del amor
+  kind: song
+  texts:
+    - en-todas-las-trincheras-del-amor
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-59-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «En todas las trincheras del amor.mp3»).'
+- source: SYS-60 El árbol de la vida/SYS-60-AUD-04.mp3
+  id: el-arbol-de-la-vida-1996
+  title: El árbol de la vida
+  kind: song
+  texts:
+    - el-arbol-de-la-vida
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-60-AUD-04.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «El arbol de la vida.mp3»).'
+- source: SYS-61 Hacia un país de agua fresca/SYS-61-AUD-03.mp3
+  id: hacia-un-pais-de-agua-fresca-1996
+  title: Hacia un país de agua fresca
+  kind: song
+  texts:
+    - hacia-un-pais-de-agua-fresca
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-61-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Hacia un pais de agua fresca.mp3»).'
+- source: SYS-62 Hasta la muerte/SYS-62-AUD-03.mp3
+  id: hasta-la-muerte-1996
+  title: Hasta la muerte
+  kind: song
+  texts:
+    - hasta-la-muerte
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-62-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Hasta la muerte.mp3»).'
+- source: SYS-63 La almohada guardaba su olor a jazmín/SYS-63-AUD-02.mp3
+  id: la-almohada-guardaba-su-olor-a-jazmin-1996
+  title: La almohada guardaba su olor a jazmín
+  kind: song
+  texts:
+    - la-almohada-guardaba-su-olor-a-jazmin
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-63-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «La almohada guardaba su olor a jazmin.mp3»).'
+- source: SYS-64 La emperatriz del amor/SYS-64-AUD-03.mp3
+  id: la-emperatriz-del-amor-1996
+  title: La emperatriz del amor
+  kind: song
+  texts:
+    - la-emperatriz-del-amor
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-64-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «La empreratriz del amor.mp3»).'
+- source: SYS-65 Madre/SYS-65-AUD-03.wma
+  id: madre-1996
+  title: Madre
+  kind: song
+  texts:
+    - madre
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-65-AUD-03.wma (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Madre.wma»).'
+- source: SYS-66 Para verte/SYS-66-AUD-03.mp3
+  id: para-verte-1996
+  title: Para verte
+  kind: song
+  texts:
+    - para-verte
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-66-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Para verte.mp3»).'
+- source: SYS-67 Plan de viaje/SYS-67-AUD-02.mp3
+  id: plan-de-viaje-1996
+  title: Plan de viaje
+  kind: song
+  texts:
+    - plan-de-viaje
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-67-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Plan de viaje.mp3»).'
+- source: SYS-68 Sombra de Hitler/SYS-68-AUD-02.mp3
+  id: sombra-de-hitler-1996
+  title: Sombra de Hitler
+  kind: song
+  texts:
+    - sombra-de-hitler
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-68-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Sombra de Hitler.mp3»).'
+- source: SYS-69 Soy una lágrima oscura que va rodando hacia el mar/SYS-69-AUD-02.mp3
+  id: soy-una-lagrima-oscura-que-va-rodando-hacia-el-mar-1996
+  title: Soy una lágrima oscura que va rodando hacia el mar
+  kind: song
+  texts:
+    - soy-una-lagrima-oscura-que-va-rodando-hacia-el-mar
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-69-AUD-02.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Soy una lagrima oscura que va rodando hacia el mar.mp3»).'
+- source: SYS-74 Ya que la vida es así/SYS-74-AUD-03.mp3
+  id: ya-que-la-vida-es-asi-1996
+  title: Ya que la vida es así
+  kind: song
+  texts:
+    - ya-que-la-vida-es-asi
+  collection: Sangre y Sueño (1995–1996)
+  date: '1996'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-74-AUD-03.mp3 (carpeta «Sangre y Sueño ProAudio 1996»
+    del disco, archivo «Ya que la vida es asi.mp3»).'
