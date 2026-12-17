@@ -41,6 +41,7 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     videos: new Set(content.videos.map((entry) => entry.id)),
     people: new Set(content.people.map((entry) => entry.id)),
     events: new Set(content.events.map((entry) => entry.id)),
+    series: new Set(content.series.map((entry) => entry.id)),
   };
   const expectExisting = (
     collection: CollectionName,
@@ -136,12 +137,16 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     }
   }
 
+  const seriesTitles = new Set(content.series.map((entry) => entry.data.title));
   for (const artwork of content.artworks) {
     for (const text of artwork.data.texts) {
       expectExisting('artworks', artwork.id, 'texts', 'texts', text);
     }
     if (artwork.data.sheet !== undefined) {
       expectExisting('artworks', artwork.id, 'sheet', 'artworks', artwork.data.sheet);
+    }
+    if (artwork.data.series !== undefined && !seriesTitles.has(artwork.data.series)) {
+      report('artworks', artwork.id, `series "${artwork.data.series}" is not a series`);
     }
   }
 

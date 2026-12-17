@@ -11,12 +11,14 @@ import type {
   TextEntry,
   VideoEntry,
   WorkEntry,
+  SeriesEntry,
   WorkEventEntry,
 } from '../../src/lib/content/collections';
 import {
   artworkSchema,
   personSchema,
   recordingSchema,
+  seriesSchema,
   textSchema,
   videoSchema,
   workEventSchema,
@@ -108,6 +110,11 @@ export function anEvent(id: string, fields: Input = {}): WorkEventEntry {
   };
 }
 
+/** A series of the gallery (RF-89). */
+export function aSeries(id: string, fields: Input = {}): SeriesEntry {
+  return { id, data: seriesSchema.parse({ title: `Series ${id}`, order: 1, ...fields }) };
+}
+
 export function collections(parts: Partial<Collections> = {}): Collections {
   return {
     works: [],
@@ -117,6 +124,7 @@ export function collections(parts: Partial<Collections> = {}): Collections {
     videos: [],
     people: [],
     events: [],
+    series: [],
     ...parts,
   };
 }

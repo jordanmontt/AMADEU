@@ -48,6 +48,16 @@ export interface ChronicleEvent {
   readonly texts: readonly TextEntry[];
 }
 
+/**
+ * A section of the gallery (RF-89): the pictures of a work, of a series, or the rest, which
+ * has no title.
+ */
+export interface GalleryGroup {
+  readonly title: string | undefined;
+  readonly description?: string | undefined;
+  readonly artworks: readonly ArtworkEntry[];
+}
+
 /** Picks the entries named by `ids` that are in `byId`, in the order of `ids`. */
 function entriesNamed<T>(ids: readonly string[], byId: ReadonlyMap<string, T>): T[] {
   return ids.flatMap((id) => {
@@ -393,6 +403,51 @@ export class Catalog {
 
   artworks(): ArtworkEntry[] {
     return [...this.content.artworks].sort(byDateThenTitle);
+  }
+
+  /**
+   * The gallery in sections (RF-89): the pictures of each published work (of its texts, its
+   * printed pages, its cover and its chronology), then each series in its order, then the
+   * rest. Each picture is in one section only, the first that claims it.
+   */
+  galleryGroups(): GalleryGroup[] {
+    const placed = new Set<string>();
+    const take = (artworks: readonly ArtworkEntry[]): ArtworkEntry[] => {
+      const fresh = artworks.filter((artwork) => !placed.has(artwork.id));
+      for (const artwork of fresh) {
+        placed.add(artwork.id);
+      }
+      return this.inArchiveOrder(fresh);
+    };
+    const works = this.publishedWorks().map((work) => ({
+      title: work.data.title,
+      artworks: take(this.artworksOfWork(work)),
+    }));
+    const series = [...this.content.series]
+      .sort((a, b) => a.data.order - b.data.order)
+      .map((entry) => ({
+        title: entry.data.title,
+        description: entry.data.description,
+        artworks: take(
+          this.content.artworks.filter((artwork) => artwork.data.series === entry.data.title),
+        ),
+      }));
+    const rest = { title: undefined, artworks: take(this.content.artworks) };
+    return [...works, ...series, rest].filter((group) => group.artworks.length > 0);
+  }
+
+  /** Every picture a work shows: of its texts, its printed pages, its cover and its events. */
+  private artworksOfWork(work: WorkEntry): ArtworkEntry[] {
+    const texts = this.content.texts.filter((text) => text.data.work === work.id);
+    const ids = new Set([
+      ...texts.flatMap((text) => text.data.facsimile),
+      ...(work.data.cover === undefined ? [] : [work.data.cover]),
+      ...this.chronicleOf(work).flatMap(({ artworks }) => artworks.map((artwork) => artwork.id)),
+    ]);
+    const textIds = new Set(texts.map((text) => text.id));
+    return this.content.artworks.filter(
+      (artwork) => ids.has(artwork.id) || artwork.data.texts.some((id) => textIds.has(id)),
+    );
   }
 
   videos(): VideoEntry[] {

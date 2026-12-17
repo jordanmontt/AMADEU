@@ -11,6 +11,7 @@ import {
   artworkSchema,
   personSchema,
   recordingSchema,
+  seriesSchema,
   textSchema,
   videoSchema,
   workEventSchema,
@@ -85,5 +86,6 @@ export function loadContent(contentDir: string): Collections {
     videos: yamlEntries(join(contentDir, 'videos'), videoSchema),
     people: yamlEntries(join(contentDir, 'people'), personSchema),
     events: yamlEntries(join(contentDir, 'events'), workEventSchema),
+    series: yamlEntries(join(contentDir, 'series'), seriesSchema),
   };
 }

@@ -138,6 +138,7 @@ export const es = {
   gallery: {
     title: 'Galería',
     intro: 'Dibujos, acuarelas, pinturas y documentos de Marcelo de Urioste.',
+    otherPictures: 'Otras imágenes',
     sheetHeading: 'Hoja completa',
     panelsHeading: 'Viñetas de esta hoja',
     illustratesHeading: 'Ilustra',
@@ -298,6 +299,7 @@ export const es = {
       videos: 'Video',
       people: 'Persona',
       events: 'Hecho de la cronología',
+      series: 'Serie',
     },
     /** The types of the filter, in plural: what each task is about. */
     types: {
@@ -308,6 +310,7 @@ export const es = {
       videos: 'Videos',
       people: 'Personas',
       events: 'Cronología',
+      series: 'Series',
       'unused-files': 'Archivos sin usar',
     },
     filtersLabel: 'los pendientes',

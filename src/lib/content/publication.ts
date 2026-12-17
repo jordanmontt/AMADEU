@@ -30,5 +30,6 @@ export function publishedCollections(all: Collections): Collections {
     videos: all.videos.filter(isCleared),
     people: all.people,
     events: all.events.filter((event) => publishedWorkIds.has(event.data.work)),
+    series: all.series,
   };
 }

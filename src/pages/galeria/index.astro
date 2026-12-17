@@ -16,8 +16,13 @@ const filterValues = new Map(
   artworks.map((artwork) => [artwork.id, artworkValues(archive, artwork, labels)]),
 );
 const facets = facetsOf(artworkFacets(archive, labels), [...filterValues.values()]);
-const items = await Promise.all(
-  artworks.map(async (artwork) => ({ artwork, image: await artworkImage(artwork) })),
+const groups = await Promise.all(
+  archive.galleryGroups().map(async (group) => ({
+    ...group,
+    items: await Promise.all(
+      group.artworks.map(async (artwork) => ({ artwork, image: await artworkImage(artwork) })),
+    ),
+  })),
 );
 ---
 
@@ -29,28 +34,49 @@ const items = await Promise.all(
     what={es.gallery.filtersLabel}
     total={artworks.length}
   />
-  <ul class="gallery">
-    {items.map(({ artwork, image }) => (
-      <li data-filter-values={JSON.stringify(filterValues.get(artwork.id))}>
-        <a href={artworkPath(artwork)}>
-          <Image
-            src={image}
-            alt={artwork.data.alt}
-            widths={[320, 480, 640]}
-            sizes="(min-width: 760px) 22vw, 45vw"
-          />
-          <span>{artwork.data.title}</span>
-        </a>
-      </li>
-    ))}
-  </ul>
+  {groups.map((group, index) => {
+    const heading = group.title ?? es.gallery.otherPictures;
+    return (
+      <section aria-labelledby={`gallery-group-${index}`} data-filter-group class="group">
+        <h2 id={`gallery-group-${index}`}>{heading}</h2>
+        {group.description !== undefined && <p class="description">{group.description}</p>}
+        <ul class="gallery">
+          {group.items.map(({ artwork, image }) => (
+            <li data-filter-values={JSON.stringify(filterValues.get(artwork.id))}>
+              <a href={artworkPath(artwork)}>
+                <Image
+                  src={image}
+                  alt={artwork.data.alt}
+                  widths={[320, 480, 640]}
+                  sizes="(min-width: 760px) 22vw, 45vw"
+                />
+                <span>{artwork.data.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
 </BaseLayout>
 
 <style>
+  .group {
+    padding: 2.5rem var(--gutter) 0;
+  }
+  .group h2 {
+    font-size: var(--step-2);
+    margin: 0 0 0.5rem;
+  }
+  .description {
+    max-width: var(--measure-prose);
+    color: var(--ink-soft);
+    margin: 0 0 1.25rem;
+  }
   .gallery {
     list-style: none;
     margin: 0;
-    padding: 2.5rem var(--gutter) 0;
+    padding: 0;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
     gap: 2rem 1.5rem;

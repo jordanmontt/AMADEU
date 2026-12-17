@@ -14,6 +14,7 @@ import {
   pageSchema,
   personSchema,
   recordingSchema,
+  seriesSchema,
   textSchema,
   timelineEventSchema,
   videoSchema,
@@ -183,6 +184,7 @@ describe('admin panel configuration (RF-66)', () => {
     ['videos', videoSchema, []],
     ['people', personSchema, []],
     ['events', workEventSchema, []],
+    ['series', seriesSchema, []],
   ] as const)('edits %s with exactly the fields of its schema', (name, schema, extra) => {
     expect(differences(schema, collection(name).fields ?? [], name, extra)).toEqual([]);
   });
@@ -211,6 +213,7 @@ describe('admin panel configuration (RF-66)', () => {
       videos: 'src/content/videos.yml',
       people: 'src/content/people.yml',
       events: 'src/content/events.yml',
+      series: 'src/content/series.yml',
     });
     expect(file('pages', 'marcelo').file).toBe('src/content/pages/marcelo.md');
     expect(file('pages', 'timeline').file).toBe('src/content/timeline.yml');
@@ -225,6 +228,7 @@ describe('admin panel configuration (RF-66)', () => {
       'videos',
       'people',
       'events',
+      'series',
     ] as const) {
       expect(adminEditPath(name, 'x')).toBe(
         `/admin/#/collections/${collection(name).name}/entries/x`,

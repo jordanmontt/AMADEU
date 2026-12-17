@@ -7,6 +7,7 @@ import {
   aWork,
   anArtwork,
   anEvent,
+  aSeries,
   collections,
 } from '../../../tests/support/builders';
 import { findIntegrityProblems } from './integrity';
@@ -83,6 +84,18 @@ describe('findIntegrityProblems', () => {
       'events/recital: videos points to missing videos entry "no-video"',
       'events/recital: texts points to missing texts entry "no-text"',
     ]);
+  });
+
+  it('reports a picture of a series that does not exist (RF-89)', () => {
+    const content = collections({
+      artworks: [
+        anArtwork('horse', { series: 'Caballos' }),
+        anArtwork('lorca', { series: 'Lorca' }),
+      ],
+      series: [aSeries('horses', { title: 'Caballos' })],
+    });
+
+    expect(messages(content)).toEqual(['artworks/lorca: series "Lorca" is not a series']);
   });
 
   it('reports a text whose URL is taken by a page of its work (RF-88)', () => {

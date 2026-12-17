@@ -7,6 +7,7 @@ import {
   aWork,
   anArtwork,
   anEvent,
+  aSeries,
   collections,
 } from '../../tests/support/builders';
 import { Catalog } from './catalog';
@@ -44,6 +45,47 @@ describe('Catalog', () => {
 
       expect(ids(catalog.publishedWorks())).toEqual(['live']);
       expect(ids(catalog.upcomingWorks())).toEqual(['soon']);
+    });
+  });
+
+  describe('gallery', () => {
+    it('shows the pictures of each work first, then each series in its order, then the rest (RF-89)', () => {
+      const catalog = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [aText('alcalde', { work: 'sys', section: 'songs', facsimile: ['page'] })],
+          artworks: [
+            anArtwork('photo'),
+            anArtwork('horse-2', { series: 'Caballos', sourceFile: 'Caballos/2.tif' }),
+            anArtwork('lorca', { series: 'García Lorca' }),
+            anArtwork('drawing', { texts: ['alcalde'] }),
+            anArtwork('horse-10', { series: 'Caballos', sourceFile: 'Caballos/10.tif' }),
+            anArtwork('page', { kind: 'document' }),
+            anArtwork('poster', { kind: 'poster' }),
+          ],
+          series: [
+            aSeries('lorca', { title: 'García Lorca', order: 2 }),
+            aSeries('horses', { title: 'Caballos', order: 1, description: 'Caballos libres.' }),
+          ],
+          events: [anEvent('recital', { work: 'sys', artworks: ['poster'] })],
+        }),
+      );
+
+      const groups = catalog.galleryGroups();
+
+      expect(groups.map((group) => group.title)).toEqual([
+        'Work sys',
+        'Caballos',
+        'García Lorca',
+        undefined,
+      ]);
+      expect(groups.map((group) => ids(group.artworks))).toEqual([
+        ['drawing', 'page', 'poster'],
+        ['horse-2', 'horse-10'],
+        ['lorca'],
+        ['photo'],
+      ]);
+      expect(groups[1]?.description).toBe('Caballos libres.');
     });
   });
 

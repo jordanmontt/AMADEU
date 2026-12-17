@@ -427,7 +427,14 @@ collections:
       - { name: dimensions, label: Medidas, widget: string, required: false }
       - { name: date, label: Fecha, widget: string, required: false, pattern: *date }
       - { name: place, label: Lugar, widget: string, required: false }
-      - { name: series, label: Serie, widget: string, required: false }
+      - name: series
+        label: Serie
+        widget: relation
+        collection: series
+        value_field: title
+        search_fields: [title]
+        display_fields: ['{{title}}']
+        required: false
       - name: sheet
         label: Hoja de la que es una viñeta
         widget: relation
@@ -582,6 +589,30 @@ collections:
         required: false
         search_fields: [title]
         display_fields: ['{{title}}']
+
+  - name: series
+    label: Series de la galería
+    label_singular: Serie
+    description: Las series de dibujos y pinturas; la galería muestra cada una en su sección, en este orden.
+    folder: src/content/series
+    extension: yml
+    format: yaml
+    create: true
+    identifier_field: title
+    slug:
+      template: '{{title}}'
+      editable: [create]
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: Título, widget: string }
+      - {
+          name: order,
+          label: Orden en la galería,
+          widget: number,
+          value_type: int,
+          hint: 'Las series se muestran de menor a mayor, después de las obras.',
+        }
+      - { name: description, label: Descripción, widget: text, required: false }
 
   - name: people
     label: Personas

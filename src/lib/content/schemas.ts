@@ -242,6 +242,17 @@ export const pageSchema = z.object({
 export type Page = z.infer<typeof pageSchema>;
 
 /**
+ * A series of drawings or paintings in the gallery (RF-89), such as «Caballos»: the gallery
+ * shows each series in its own section, in this order. Pictures name their series by title.
+ */
+export const seriesSchema = z.object({
+  title: z.string().min(1),
+  order: z.number().int(),
+  description: z.string().optional(),
+});
+export type Series = z.infer<typeof seriesSchema>;
+
+/**
  * An event in the chronology of a work (RF-88): what happened, when the archive says it did,
  * where it says so, and the recordings, pictures, videos and texts it keeps of it.
  */
