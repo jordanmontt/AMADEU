@@ -1,3 +1,4 @@
+import type { Locator, Page } from '@playwright/test';
 import { expect, test } from './support/test';
 
 /**
@@ -126,5 +127,60 @@ test.describe('drawings of a song', () => {
     await expect(page).toHaveURL('/galeria/?cancion=t-cordillera');
     await expect(page.getByLabel('Canción')).toHaveValue('t-cordillera');
     await expect(page.getByRole('status')).toHaveText('1 imagen');
+  });
+});
+
+/**
+ * The poem beside its drawings (RF-77) and the calls at the top of the page (RF-78), on
+ * "Cordillera Real", which has two recordings, a drawing and a printed page in the fixture.
+ */
+test.describe('text page layout', () => {
+  const versesColumn = (page: Page): Locator => page.getByRole('region', { name: 'Letra' });
+
+  test('keeps the whole poem in view beside the drawings while the page scrolls (RF-77)', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+    const verses = await versesColumn(page).boundingBox();
+    const drawings = await page.getByRole('region', { name: 'Dibujos' }).boundingBox();
+
+    expect(verses?.x ?? 0).toBeLessThan(drawings?.x ?? 0);
+    await expect(versesColumn(page)).toHaveCSS('position', 'sticky');
+  });
+
+  test('lets a poem taller than the screen scroll with the page (RF-77)', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 120 });
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+
+    await expect(versesColumn(page)).toHaveCSS('position', 'static');
+  });
+
+  test('puts the poem first and the drawings after it on a phone (RF-77) @phone', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+    const verses = await versesColumn(page).boundingBox();
+    const drawings = await page.getByRole('region', { name: 'Dibujos' }).boundingBox();
+
+    expect(verses?.y ?? 0).toBeLessThan(drawings?.y ?? 0);
+  });
+
+  test('calls each kind of material at the top, with how much there is (RF-78) @phone', async ({
+    page,
+  }) => {
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+    const calls = page.getByRole('navigation', { name: 'En esta página' }).getByRole('link');
+
+    await expect(calls).toHaveText([/Grabaciones\s*2/, /Dibujos\s*1/, /Página original\s*1/]);
+    await calls.filter({ hasText: 'Dibujos' }).click();
+    await expect(page).toHaveURL(/#dibujos$/);
+  });
+
+  test('leaves out the calls for what a text does not have (RF-78)', async ({ page }) => {
+    await page.goto('/sangre-y-sueno/luna-andina/');
+
+    await expect(page.getByRole('navigation', { name: 'En esta página' })).toHaveCount(0);
   });
 });

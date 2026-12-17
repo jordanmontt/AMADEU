@@ -89,6 +89,8 @@ Inicio
 - **RF-20.** Muestra el **facsímil** (la página original escaneada) cuando exista. La lectura principal siempre es el texto transcrito.
 - **RF-21.** Muestra **notas críticas** (comentarios del editor, variantes entre ediciones) solo cuando tengan contenido.
 - **RF-22.** Indica la **edición o fuente** del texto. Mientras no exista el texto canónico, se usa el del Tomo I de *El Regocijo de Vivir* (Plural, 2012), marcado internamente como provisional (ver §8).
+- **RF-77.** La **letra entera** queda a la izquierda y los **dibujos** a la derecha. Mientras pasan los dibujos, la letra sigue a la vista; si no cabe en la pantalla, baja con la página para que no quede ningún verso escondido. En el teléfono va primero la letra y después los dibujos. Es la forma B que se aprobó el 17 de diciembre de 2026 sobre las maquetas de «Alcalde de la Canción» y «Cordillera Real».
+- **RF-78.** Al principio de la página hay **llamadas** a cada clase de material que tiene el texto (grabaciones, dibujos, página original), con cuántas piezas hay de cada una. Llevan a su sección. Las que el texto no tiene no aparecen.
 - **RF-23.** Si hay lecturas en voz de Marcelo de ese poema, se incluyen como una grabación más. Existen muy pocas.
 
 ### 5.4 Escuchar

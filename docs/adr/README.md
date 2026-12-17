@@ -76,3 +76,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0066](0066-every-version-at-the-same-level.md) | A song shows every version at the same level | Accepted |
 | [0067](0067-keep-re-encoded-audio-between-builds.md) | Re-encoded audio is kept between builds | Accepted |
 | [0069](0069-encuentros-is-its-own-text.md) | "Encuentros" is its own text, and text boxes are not text | Accepted |
+| [0070](0070-poem-beside-its-drawings.md) | A text page shows the whole poem beside its drawings | Accepted |
