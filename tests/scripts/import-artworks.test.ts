@@ -37,4 +37,20 @@ describe('artwork import', () => {
     });
     expect(artworkSchema.safeParse(data).success).toBe(true);
   });
+
+  it('keeps the series and the whole path on the disk, where the file name alone repeats (RF-89)', () => {
+    const data = artworkData({
+      ...item,
+      source: 'Dibujos, Acuarelas/Dibujos Folder Rojo - Federico Garcia Lorca - 10/3.tif',
+      series: 'Federico García Lorca',
+      keepPath: true,
+      texts: [],
+    });
+
+    expect(data).toMatchObject({
+      series: 'Federico García Lorca',
+      sourceFile: 'Dibujos, Acuarelas/Dibujos Folder Rojo - Federico Garcia Lorca - 10/3.tif',
+    });
+    expect(artworkSchema.safeParse(data).success).toBe(true);
+  });
 });
