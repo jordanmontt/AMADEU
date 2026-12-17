@@ -7,13 +7,23 @@
  * - `play` replaces the queue with `tracks` and plays from `start`. A button that plays a
  *   single recording (`toggles`) turns into a pause button while that recording sounds.
  * - `enqueue` adds `tracks` at the end of the queue.
+ *
+ * A button inside a list of recordings leaves out `tracks`: it reads them from the closest
+ * element that holds them (`data-player-tracks`, see RecordingList.astro), so a list of n
+ * recordings writes its tracks once instead of once per button (RF-54). With `only`, such a
+ * button takes just the track at `start`.
  */
 import type { Track } from '../../lib/player/track';
 
 interface Props {
   action: 'play' | 'enqueue';
-  tracks: readonly Track[];
+  /** The tracks to hand over; left out by a button whose list holds them. */
+  tracks?: readonly Track[];
   start?: number;
+  /** Take only the track at `start` of the list's tracks. */
+  only?: boolean;
+  /** The id of the track at `start`, for a toggling button whose list holds the tracks. */
+  trackId?: string;
   /**
    * Accessible name while not playing. With a visible `text`, it must contain that text
    * (WCAG 2.5.3, label in name), e.g. text "A la cola", label "Agregar «X» a la cola".
@@ -31,13 +41,15 @@ const {
   action,
   tracks,
   start = 0,
+  only = false,
+  trackId,
   label,
   pauseLabel,
   text,
   variant = 'round',
   class: className,
 } = Astro.props;
-const toggles = pauseLabel === undefined ? undefined : tracks[start]?.id;
+const toggles = pauseLabel === undefined ? undefined : (trackId ?? tracks?.[start]?.id);
 ---
 
 <button
@@ -45,8 +57,9 @@ const toggles = pauseLabel === undefined ? undefined : tracks[start]?.id;
   type="button"
   class:list={['player-button', variant, className]}
   data-player-action={action}
-  data-player-tracks={JSON.stringify(tracks)}
+  data-player-tracks={tracks === undefined ? undefined : JSON.stringify(tracks)}
   data-player-start={start}
+  data-player-only={only ? '' : undefined}
   data-player-track={toggles}
   data-label-play={label}
   data-label-pause={pauseLabel}

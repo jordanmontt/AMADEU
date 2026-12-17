@@ -70,7 +70,7 @@ function details(recording: RecordingEntry): string {
 }
 ---
 
-<ul class="recordings" aria-label={label}>
+<ul class="recordings" aria-label={label} data-player-tracks={JSON.stringify(tracks)}>
   {recordings.map((recording, index) => {
     const versionOf = texts.get(recording.id) ?? [];
     const { title } = recording.data;
@@ -84,8 +84,9 @@ function details(recording: RecordingEntry): string {
       >
         <PlayerButton
           action="play"
-          tracks={continuous ? tracks : tracks.slice(index, index + 1)}
-          start={continuous ? index : 0}
+          start={index}
+          only={!continuous}
+          trackId={recording.id}
           label={es.recording.play(title)}
           pauseLabel={es.recording.pause(title)}
         />
@@ -108,7 +109,8 @@ function details(recording: RecordingEntry): string {
         <span class="duration">{formatDuration(recording.data.durationSeconds)}</span>
         <PlayerButton
           action="enqueue"
-          tracks={tracks.slice(index, index + 1)}
+          start={index}
+          only
           label={es.recording.enqueue(title)}
           text={es.recording.enqueueShort}
           variant="quiet"
