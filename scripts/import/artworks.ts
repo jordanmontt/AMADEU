@@ -2,7 +2,8 @@
  * Imports the drawings, paintings, photos and posters listed in
  * scripts/import/data/artworks.yml (RT §10, step 3): stores a ≤ 2400 px WebP of each scan in
  * src/content/media/images/ and writes one entry each.
- * Usage: npx tsx scripts/import/artworks.ts [--force]
+ * Usage: npx tsx scripts/import/artworks.ts [manifest] [--force]
+ * The manifest defaults to scripts/import/data/artworks.yml.
  */
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -17,9 +18,9 @@ import {
   imageFileName,
 } from '../lib/import-artworks';
 
-const items = parse(
-  readFileSync('scripts/import/data/artworks.yml', 'utf8'),
-) as ArtworkManifestItem[];
+const manifest =
+  process.argv.slice(2).find((arg) => !arg.startsWith('--')) ?? 'scripts/import/data/artworks.yml';
+const items = parse(readFileSync(manifest, 'utf8')) as ArtworkManifestItem[];
 const imageDir = join(contentRoot, 'media', 'images');
 mkdirSync(imageDir, { recursive: true });
 

@@ -59,14 +59,24 @@ function byOrderThenTitle(
 }
 
 /** Dated entries first, oldest first; undated entries last, by title. */
+function byDate(
+  a: Entry<{ date?: string | undefined }>,
+  b: Entry<{ date?: string | undefined }>,
+): number {
+  const dateA = a.data.date ?? '￿';
+  const dateB = b.data.date ?? '￿';
+  return dateA.localeCompare(dateB);
+}
+
 function byDateThenTitle(
   a: Entry<{ date?: string | undefined; title: string }>,
   b: Entry<{ date?: string | undefined; title: string }>,
 ): number {
-  const dateA = a.data.date ?? '￿';
-  const dateB = b.data.date ?? '￿';
-  return dateA.localeCompare(dateB) || byTitle(a, b);
+  return byDate(a, b) || byTitle(a, b);
 }
+
+/** Sorts after every source file, so artworks not traced to the archive come last. */
+const NOT_IN_THE_ARCHIVE = '￿';
 
 /** Where a group goes in Escuchar: the archive's order, recordings without a group last. */
 function groupPosition(group: RecordingGroupName | undefined): number {
@@ -278,11 +288,30 @@ export class Catalog {
     );
   }
 
-  /** Artworks that illustrate a text (their `texts` field points to it). */
+  /**
+   * Artworks that illustrate a text (their `texts` field points to it), oldest first. Among
+   * artworks of the same date, each sheet comes right before its panels, in the order of the
+   * archive (RF-79); the ones not traced to the archive come last, by title.
+   */
   illustrationsOf(text: TextEntry): ArtworkEntry[] {
     return this.content.artworks
       .filter((artwork) => artwork.data.texts.includes(text.id))
-      .sort(byDateThenTitle);
+      .sort(
+        (a, b) =>
+          byDate(a, b) ||
+          collator.compare(this.placeInArchive(a), this.placeInArchive(b)) ||
+          byTitle(a, b),
+      );
+  }
+
+  /** Where an artwork sits in the archive, by source file: a panel sits right after its sheet. */
+  private placeInArchive(artwork: ArtworkEntry): string {
+    const ownPlace = artwork.data.sourceFile ?? NOT_IN_THE_ARCHIVE;
+    const sheet = this.artworksById.get(artwork.data.sheet ?? '');
+    if (sheet === undefined) {
+      return ownPlace;
+    }
+    return `${sheet.data.sourceFile ?? NOT_IN_THE_ARCHIVE}/${ownPlace}`;
   }
 
   /** The scanned pages of a text, in the order listed on the text. */

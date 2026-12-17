@@ -184,6 +184,7 @@ Inicio
   - tiene un **enlace permanente** (`/id/<id>/`) que siempre lleva a su página actual aunque cambien el título y la URL. Ese es el enlace para citar; las URLs basadas en el título pueden cambiar.
 - **RF-59.** La carga inicial de *Sangre y Sueño* se hace de forma automatizada. Después, la Fundación completa y corrige las fichas desde el admin.
 - **RF-76.** La parte de 1981 tiene los **41 textos del libro de 1981**, cada uno con su página. «Encuentros», que el Word del editor escribe en negrita y no como título, es un texto aparte y no el final de «Nuestra Señora de La Paz». Los números de página del Word no aparecen entre los versos. Se decidió el 17 de diciembre de 2026.
+- **RF-79.** Cada dibujo del **block de dibujos con versos** («Proyectos Block Dibujos Gris») que ilustra un poema de *Sangre y Sueño* está en el sitio, en la página de su poema, con su descripción y con su **signatura del Archivo Digital** (por ejemplo `SYS-04-DIB-03.tif`), que dice en qué carpeta de la copia está el original. Cada viñeta recortada apunta a la hoja de la que sale. Los títulos, descripciones y relaciones se propusieron mirando cada dibujo, y la Fundación los confirma desde el admin.
 
 ## 9. QR, medición y panel de administración
 

@@ -254,6 +254,40 @@ describe('Catalog', () => {
       expect(ids(catalog.illustrationsOf(song))).toEqual(['sketch', 'final']);
     });
 
+    it('shows each sheet followed by its panels, in the order of the archive (RF-79)', () => {
+      const storyboard = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [song],
+          artworks: [
+            anArtwork('panel-b', {
+              texts: ['alcalde'],
+              sheet: 'sheet',
+              title: 'A panel',
+              sourceFile: 'SYS-04-DIB-07.tif',
+            }),
+            anArtwork('other', { texts: ['alcalde'], title: 'B', sourceFile: 'SYS-04-DIB-01.tif' }),
+            anArtwork('untraced', { texts: ['alcalde'], title: 'A' }),
+            anArtwork('sheet', { texts: ['alcalde'], title: 'Z', sourceFile: 'SYS-04-DIB-05.tif' }),
+            anArtwork('panel-a', {
+              texts: ['alcalde'],
+              sheet: 'sheet',
+              title: 'Z panel',
+              sourceFile: 'SYS-04-DIB-06.tif',
+            }),
+          ],
+        }),
+      );
+
+      expect(ids(storyboard.illustrationsOf(song))).toEqual([
+        'other',
+        'sheet',
+        'panel-a',
+        'panel-b',
+        'untraced',
+      ]);
+    });
+
     it('keeps the facsimile pages in the order listed on the text, skipping unpublished ones', () => {
       expect(ids(catalog.facsimileOf(song))).toEqual(['p2', 'p1']);
     });

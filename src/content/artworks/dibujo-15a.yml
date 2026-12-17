@@ -1,10 +1,11 @@
 title: Mi primera verdad
 kind: drawing
 technique: Tinta sobre papel
+sheet: dibujo-15
 inscription: Mi primera verdad…
 texts:
   - el-recinto-sagrado-de-tu-soledad
 image: '@media/images/dibujo-15a.webp'
-sourceFile: 15A.tif
+sourceFile: SYS-30-DIB-02.tif
 alt: Dibujo a tinta de un dormitorio con cama, mesa, ventana y silla.
 rights: cleared

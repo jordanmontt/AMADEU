@@ -1,0 +1,1890 @@
+# Drawings with verses of the block "Proyectos Block Dibujos Gris - Varios Dibujos con Versos"
+# (disk TOSHIBA EXT, folder "Dibujos, Acuarelas") that illustrate Sangre y Sueño and were not
+# yet on the site (RF-79). Sources are relative to the copy of the digital archive, so each
+# entry keeps its signature there (for example SYS-04-DIB-03.tif):
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-sangre-y-sueno.yml
+# Titles, descriptions (alt) and links to poems were written from a visual review of each scan
+# and its handwritten verses; the Foundation confirms or corrects them from the admin.
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-02.tif
+  id: dibujo-1
+  title: Alcalde de la canción (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Sangre y Sueño
+  texts:
+    - alcalde-de-la-cancion
+  alt:
+    'Hoja titulada «Sangre y Sueño» con cinco viñetas a tinta de «Alcalde de la canción»: el juglar
+    con su guitarra frente a una iglesia, peces con alas, un hombre con una paleta, un hombre con
+    mariposas en el sombrero y un unicornio.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-04.tif
+  id: dibujo-1b
+  title: Peces con alas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-1
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Viñeta a tinta: tres peces con alas vuelan dentro de un marco titulado «Alcalde de la canción».'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-05.tif
+  id: dibujo-1c
+  title: El juglar de la paleta
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-1
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Viñeta a tinta: un hombre de sombrero sostiene una paleta de pintor; versos escritos a mano
+    rodean el marco.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-06.tif
+  id: dibujo-1d
+  title: Mariposas en el sombrero
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-1
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Viñeta a tinta: un hombre con el rostro cubierto de mariposas y una pluma en el sombrero.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-07.tif
+  id: dibujo-1e
+  title: El unicornio
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-1
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Viñeta a tinta: un unicornio junto al agua, al pie de una montaña, bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-08.tif
+  id: dibujo-2
+  title: El juglar del sombrero de copa
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: El gremio de los juglares me ha nombrado fundador
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Dibujo a tinta: el hombre del sombrero de copa con pluma, de traje y corbata, entre nubes y
+    montañas, con la primera estrofa de la canción escrita a mano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-09.tif
+  id: dibujo-3
+  title: El juglar de las mariposas
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Me nombran solemnemente Alcalde de la canción
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Dibujo a tinta: el hombre del sombrero de copa, con mariposas en el sombrero y en el hombro,
+    abre una mano; abajo, la segunda estrofa escrita a mano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-08.tif
+  id: dibujo-4
+  title: Titicaca (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Titicaca
+  texts:
+    - titicaca
+    - una-cancion-perdida
+  alt: 'Hoja de viñetas a tinta: paisajes del lago Titicaca con totoras, barcas, nubes y montañas, y
+    dos viñetas de «Una canción perdida»: un hombre frente a un paisaje con árboles y una figura a
+    caballo entre pinos.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-09.tif
+  id: dibujo-4a
+  title: Titicaca (viñetas 1 y 2)
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-4
+  texts:
+    - titicaca
+  alt: 'Dos viñetas a tinta del lago Titicaca: una orilla con totoras y aves, y nubes sobre la
+    cordillera, con versos escritos a mano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-10.tif
+  id: dibujo-4b
+  title: Titicaca (viñetas 3 y 4)
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-4
+  texts:
+    - titicaca
+  alt: 'Dos viñetas a tinta del lago: una fila de figuras sobre el agua y un lago tranquilo con
+    barcas, con versos escritos a mano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-12 Una canción perdida/SYS-12-DIB-01.tif
+  id: dibujo-4c
+  title: Una canción perdida (viñetas)
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-4
+  texts:
+    - una-cancion-perdida
+  alt:
+    'Dos viñetas a tinta bajo el título «Una canción perdida (para guitarra sola en el Montículo)»:
+    un hombre mira un paisaje con árboles, y una figura a caballo pasa entre pinos.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-10.tif
+  id: dibujo-5
+  title: Peces con alas (Alcalde de la canción)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Soy el pez que tiene alas
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Dibujo a tinta: tres peces con alas dentro de un marco titulado «Alcalde de la canción».'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-08.tif
+  id: dibujo-6
+  title: Árbol de fuego (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Árbol de fuego
+  texts:
+    - arbol-que-nace-de-ti
+    - vacilando-entre-intuicion-y-claridad
+  alt: 'Hoja de viñetas a tinta: un árbol que irradia luz, árboles en flor, una mujer con un ramo y
+    figuras que vuelan; abajo, tres viñetas de «Vacilando entre intuición y claridad».'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-09.tif
+  id: dibujo-6a
+  title: Un árbol de fuego
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-6
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Viñeta a tinta: un árbol que irradia rayos de luz sobre la hierba.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-10.tif
+  id: dibujo-6b
+  title: Árboles en flor
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-6
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Viñeta a tinta: tres árboles cargados de flores.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-11.tif
+  id: dibujo-6c
+  title: Mujer con un ramo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-6
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Viñeta a tinta: una mujer con sombrero abraza un ramo de flores entre árboles.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-12.tif
+  id: dibujo-6d
+  title: Figuras en vuelo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-6
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Viñeta a tinta: figuras con alas vuelan sobre una mujer tendida.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-19 Vacilando entre intuición y claridad/SYS-19-DIB-01.tif
+  id: dibujo-6e
+  title: Vacilando entre intuición y claridad (viñetas)
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-6
+  texts:
+    - vacilando-entre-intuicion-y-claridad
+  alt: 'Tres viñetas a tinta: una mujer entre pájaros, una mujer que suelta pájaros y una mujer
+    sentada bajo una cruz.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-DIB-01.tif
+  id: dibujo-7
+  title: Amasar el viejo pan con nueva harina (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Amasar el viejo pan con nueva harina
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Hoja de cuatro viñetas a tinta: una figura alada sobre un campo, tres rostros con melena, un
+    hombre con una bandera y personas que bailan en un campo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-DIB-02.tif
+  id: dibujo-7a
+  title: Figura alada sobre el campo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-7
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Viñeta a tinta: una figura alada vuela bajo la luna sobre un campo donde trabajan personas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-DIB-03.tif
+  id: dibujo-7b
+  title: Tres rostros
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-7
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Viñeta a tinta: tres rostros de ojos grandes bajo una misma melena.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-DIB-04.tif
+  id: dibujo-7c
+  title: El hombre de la bandera
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-7
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Viñeta a tinta: un hombre corre con una bandera en alto.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-DIB-05.tif
+  id: dibujo-7d
+  title: Danza en el campo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-7
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Viñeta a tinta: personas bailan con los brazos en alto en un campo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-27 Tengo miedo/SYS-27-DIB-05.tif
+  id: dibujo-8a
+  title: El hombre del sombrero de copa
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-8
+  texts:
+    - tengo-miedo-del-encuentro-con-mi-propio-corazon
+  alt:
+    'Viñeta a tinta: el hombre del sombrero de copa, de chaqueta negra, sostiene un pincel frente a
+    un marco.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-06 Ayer nomás/SYS-06-DIB-04.tif
+  id: dibujo-9c
+  title: Perfil en sombra
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-9
+  texts:
+    - ayer-nomas
+  alt: 'Viñeta a tinta: el perfil de una cabeza cubierto por un sombreado oscuro.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-34 Balada del amor imposible/SYS-34-DIB-05.tif
+  id: dibujo-11d
+  title: Diosa del sueño
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-11
+  texts:
+    - balada-del-amor-imposible
+  alt: 'Viñeta a tinta: una mujer desnuda, de pie, con grandes alas abiertas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-05.tif
+  id: dibujo-13b
+  title: Árbol que nace de ti
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-13
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Viñeta a tinta: un árbol hecho de espirales sobre las colinas, bajo el sol.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-07.tif
+  id: dibujo-13d
+  title: Árbol entre montañas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-13
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Viñeta a tinta: un árbol delgado crece entre montañas y nubes.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-DIB-01.tif
+  id: dibujo-15
+  title: Canción para encontrar a Sylvia (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Canción para encontrar a Sylvia
+  texts:
+    - el-recinto-sagrado-de-tu-soledad
+  alt:
+    'Hoja de cuatro viñetas a tinta titulada «Canción para encontrar a Sylvia»: una habitación con
+    un piano y una ventana, tres músicos, un árbol con una figura, y una mujer con un caballo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-04.tif
+  id: dibujo-16
+  title: Titicaca (hoja 2)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Titicaca
+  texts:
+    - titicaca
+  alt: 'Hoja de tres viñetas a tinta titulada «Titicaca»: el lago con una barca, el sol que se pone
+    sobre el agua y una figura tachada, con versos escritos a mano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-05.tif
+  id: dibujo-16a
+  title: Barca en el lago
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-16
+  texts:
+    - titicaca
+  alt: 'Viñeta a tinta: el lago tranquilo con una barca de vela.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-06.tif
+  id: dibujo-16b
+  title: Atardecer en el lago
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-16
+  texts:
+    - titicaca
+  alt: 'Viñeta a tinta: el sol se pone sobre el agua.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-DIB-07.tif
+  id: dibujo-16c
+  title: Figura tachada
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-16
+  texts:
+    - titicaca
+  alt: 'Viñeta a tinta: una figura apenas esbozada y tachada.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-DIB-05.tif
+  id: dibujo-17
+  title: Canción serena para esposos hechizados (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Canción serena para esposos hechizados
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt: 'Hoja de cuatro viñetas a tinta titulada «Canción serena para esposos hechizados»: un músico
+    bajo un balcón y la luna, un jinete con sombrero de copa, una pareja que baila y una noche con
+    luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-DIB-06.tif
+  id: dibujo-17a
+  title: Serenata bajo la luna
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-17
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt: 'Viñeta a tinta: bajo la luna, un músico toca mientras una mujer espera en un balcón.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-DIB-07.tif
+  id: dibujo-17b
+  title: El jinete
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-17
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa monta un caballo bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-DIB-08.tif
+  id: dibujo-17c
+  title: La pareja que baila
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-17
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt:
+    'Viñeta a tinta: el hombre del sombrero de copa baila con una mujer de vestido largo; él lleva
+    una guitarra.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-DIB-09.tif
+  id: dibujo-17d
+  title: Noche con luna
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-17
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt: 'Viñeta a tinta: una luna creciente en un cielo vacío y, abajo, un pequeño caballo al galope.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-18 Quiero decir que faltas/SYS-18-DIB-04.tif
+  id: dibujo-18
+  title: Quiero decir que faltas (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Quiero decir que faltas
+  texts:
+    - quiero-decir-que-faltas
+    - poetica
+  alt: 'Hoja de seis viñetas a tinta: «Quiero decir que faltas», con un hombre de traje y una mujer
+    bajo la luna, y «Poética», con arqueros, una figura alada sobre tumbas y un jinete.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-18 Quiero decir que faltas/SYS-18-DIB-05.tif
+  id: dibujo-18a
+  title: Quiero decir que faltas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-18
+  texts:
+    - quiero-decir-que-faltas
+  alt: 'Viñeta a tinta: un hombre de traje oscuro con el rostro tapado por una franja negra.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-01 Poética/SYS-01-DIB-01.tif
+  id: dibujo-18b
+  title: La mujer y la luna
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-18
+  texts:
+    - poetica
+  alt: 'Viñeta a tinta: una mujer de cabello rizado bajo una luna creciente atravesada por una espada.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-01 Poética/SYS-01-DIB-02.tif
+  id: dibujo-18c
+  title: Los arqueros
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-18
+  texts:
+    - poetica
+  alt: 'Viñeta a tinta titulada «Poética»: arqueros apuntan sus flechas a una figura de pie.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-01 Poética/SYS-01-DIB-03.tif
+  id: dibujo-18d
+  title: Figura alada sobre las tumbas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-18
+  texts:
+    - poetica
+  alt: 'Viñeta a tinta: una figura alada vuela sobre un cementerio de tumbas con cruces.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-01 Poética/SYS-01-DIB-04.tif
+  id: dibujo-18e
+  title: El jinete con la lanza
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-18
+  texts:
+    - poetica
+  alt: 'Viñeta a tinta: un jinete con lanza sobre un caballo al galope.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-01.tif
+  id: dibujo-19
+  title: Ciudad del más tierno esplendor (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Ciudad del más tierno esplendor
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Hoja de seis viñetas a tinta titulada «Ciudad del más tierno esplendor»: una mujer en una
+    calle con árboles, el hombre del sombrero de copa que vuela con flores, una ventana con luna y
+    otras escenas de la ciudad.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-02.tif
+  id: dibujo-19a
+  title: La mujer en la ciudad
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-19
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Viñeta a tinta: una mujer camina en una calle con árboles y edificios.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-03.tif
+  id: dibujo-19b
+  title: El hombre que vuela con flores
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-19
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa vuela entre nubes con un ramo de flores.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-04.tif
+  id: dibujo-19c
+  title: La ventana y la luna
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-19
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Viñeta a tinta: una mujer mira por una ventana a un hombre que lleva flores bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-05.tif
+  id: dibujo-19d
+  title: La nave sobre la nube
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-19
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Viñeta a tinta: dos figuras pequeñas viajan sobre una nube en forma de nave, sobre el mar.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-06.tif
+  id: dibujo-19e
+  title: El navegante
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-19
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa en una barca, frente a un velero en el mar.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-DIB-07.tif
+  id: dibujo-19f
+  title: El abrazo junto a la ventana
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-19
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Viñeta a tinta: una pareja abrazada junto a una ventana con la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-01.tif
+  id: dibujo-21
+  title: Compañera (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Compañera
+  texts:
+    - mujer
+  alt:
+    'Hoja de seis viñetas a tinta titulada «Compañera»: jinetes con lanzas, una pareja y un corazón
+    atravesado por una flecha, globos aerostáticos, cuerpos que flotan entre la luna y el sol, un
+    grupo de personas y una pareja bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-02.tif
+  id: dibujo-21a
+  title: Los jinetes
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-21
+  texts:
+    - mujer
+  alt: 'Viñeta a tinta: un tropel de jinetes con lanzas en alto.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-03.tif
+  id: dibujo-21b
+  title: El corazón y la flecha
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-21
+  texts:
+    - mujer
+  alt: 'Viñeta a tinta: una pareja abrazada junto a un gran corazón atravesado por una flecha.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-04.tif
+  id: dibujo-21c
+  title: Globos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-21
+  texts:
+    - mujer
+  alt: 'Viñeta a tinta: tres globos aerostáticos en el cielo; en la canasta de uno va una pareja.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-05.tif
+  id: dibujo-21d
+  title: Entre la luna y el sol
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-21
+  texts:
+    - mujer
+  alt:
+    'Viñeta a tinta: dos cuerpos desnudos flotan entre una luna atravesada por una flecha y un sol
+    con rostro.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-06.tif
+  id: dibujo-21e
+  title: Hermanos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-21
+  texts:
+    - mujer
+  alt: 'Viñeta a tinta: un grupo de hombres y mujeres de pie, uno de ellos con una larga lanza.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-DIB-07.tif
+  id: dibujo-21f
+  title: La pareja bajo la luna
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-21
+  texts:
+    - mujer
+  alt: 'Viñeta a tinta: una pareja de espaldas, abrazada, bajo la luna creciente.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-04.tif
+  id: dibujo-23
+  title: Cordillera Real (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Cordillera Real
+  texts:
+    - cordillera-de-los-andes
+  alt:
+    'Hoja de seis viñetas a tinta titulada «Cordillera Real»: montañas nevadas bajo nubes y lluvia,
+    picos sobre un lago, un atardecer, la cordillera a lo lejos y un pequeño caminante al pie de un
+    cerro.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-05.tif
+  id: dibujo-23a
+  title: Espadas de nieve
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-23
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Viñeta a tinta: la cordillera nevada bajo nubes y lluvia.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-06.tif
+  id: dibujo-23b
+  title: Gigantes de nieve
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-23
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Viñeta a tinta: picos nevados sobre un lago, entre nubes.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-07.tif
+  id: dibujo-23c
+  title: Atardecer en la cordillera
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-23
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Viñeta a tinta: la cordillera bajo un cielo de rayos al atardecer.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-08.tif
+  id: dibujo-23d
+  title: Sol y piedra
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-23
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Viñeta a tinta: la cordillera a lo lejos, más allá de un lago.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-09.tif
+  id: dibujo-23e
+  title: El caminante al pie del cerro
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-23
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Viñeta a tinta: una figura diminuta al pie de un cerro alto.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-DIB-10.tif
+  id: dibujo-23f
+  title: La cordillera y las nubes
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-23
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Viñeta a tinta: la línea de la cordillera bajo nubes pequeñas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-01.tif
+  id: dibujo-25
+  title: Cristo (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Cristo
+  texts:
+    - el-reino-verdadero
+  alt:
+    'Hoja de seis viñetas a tinta titulada «Cristo»: un volcán sobre el lago, un paisaje con nubes,
+    Cristo entre la gente, Cristo que vuela sobre una escuela y una iglesia, una mesa de comensales
+    y Cristo con los brazos abiertos.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-02.tif
+  id: dibujo-25a
+  title: Plegarias silenciosas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-25
+  texts:
+    - el-reino-verdadero
+  alt: 'Viñeta a tinta: un volcán sobre el lago y, en la orilla, una iglesia pequeña.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-03.tif
+  id: dibujo-25b
+  title: El horizonte
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-25
+  texts:
+    - el-reino-verdadero
+  alt: 'Viñeta a tinta: nubes que estallan sobre el horizonte y una cruz en primer plano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-04.tif
+  id: dibujo-25c
+  title: Cristo entre la gente
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-25
+  texts:
+    - el-reino-verdadero
+  alt: 'Viñeta a tinta: Cristo con la aureola, de pie, rodeado de hombres, mujeres y niños.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-05.tif
+  id: dibujo-25d
+  title: Cristo sobre la escuela
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-25
+  texts:
+    - el-reino-verdadero
+  alt: 'Viñeta a tinta: Cristo vuela sobre una escuela, una iglesia y unos árboles.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-06.tif
+  id: dibujo-25e
+  title: La mesa
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-25
+  texts:
+    - el-reino-verdadero
+  alt: 'Viñeta a tinta: Cristo con los brazos abiertos ante una mesa redonda rodeada de personas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-DIB-07.tif
+  id: dibujo-25f
+  title: Cristo con los brazos abiertos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-25
+  texts:
+    - el-reino-verdadero
+  alt: 'Viñeta a tinta: Cristo de pie, con los brazos abiertos, dentro de un círculo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-31 El albañil/SYS-31-DIB-01.tif
+  id: dibujo-26
+  title: El albañil (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: El albañil
+  texts:
+    - el-albanil
+  alt: 'Hoja de tres viñetas a tinta titulada «El albañil»: el hombre del sombrero de copa ante unas
+    tumbas y unas cometas, un soldado alado con un arcabuz y un albañil en una puerta de piedra.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-31 El albañil/SYS-31-DIB-02.tif
+  id: dibujo-26a
+  title: Las cometas y las tumbas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-26
+  texts:
+    - el-albanil
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa mira unas cometas sobre un cementerio.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-31 El albañil/SYS-31-DIB-03.tif
+  id: dibujo-26b
+  title: El arcabucero alado
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-26
+  texts:
+    - el-albanil
+  alt: 'Viñeta a tinta: un soldado alado con sombrero de copa carga un arcabuz.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-31 El albañil/SYS-31-DIB-04.tif
+  id: dibujo-26c
+  title: El albañil
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-26
+  texts:
+    - el-albanil
+  alt: 'Viñeta a tinta: un hombre con un pico en una puerta de piedra.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-DIB-06.tif
+  id: dibujo-27
+  title: El cacique de la soledad (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: El cacique de la soledad
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Hoja de cinco viñetas a tinta titulada «El cacique de la soledad»: un galeón, un hombre con
+    cananas y machete, un hombre con poncho, un monolito junto a una casa y el altiplano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-DIB-07.tif
+  id: dibujo-27a
+  title: El galeón
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-27
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Viñeta a tinta: un galeón de velas sobre el mar.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-DIB-08.tif
+  id: dibujo-27b
+  title: El hombre de las cananas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-27
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa con cananas cruzadas y un machete.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-DIB-10.tif
+  id: dibujo-27d
+  title: El monolito
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-27
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Viñeta a tinta: un monolito de piedra junto a una casa.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-DIB-11.tif
+  id: dibujo-27e
+  title: El altiplano
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-27
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Viñeta a tinta: una figura pequeña en la llanura del altiplano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-04.tif
+  id: dibujo-28
+  title: El camino de tu boca (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: El camino de tu boca
+  texts:
+    - juglar-amador
+  alt: 'Hoja de seis viñetas a tinta titulada «El camino de tu boca»: una pareja que vuela bajo la
+    luna, una torre junto al mar, una figura tendida en el paisaje, mujeres aladas, el rostro de una
+    mujer con sombrero y una pareja a caballo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-05.tif
+  id: dibujo-28a
+  title: La pareja que vuela
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-28
+  texts:
+    - juglar-amador
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa vuela abrazado a una mujer bajo una luna
+    atravesada por una flecha.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-06.tif
+  id: dibujo-28b
+  title: La torre junto al mar
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-28
+  texts:
+    - juglar-amador
+  alt: 'Viñeta a tinta: un hombre pequeño frente a una torre alta, a la orilla del mar.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-07.tif
+  id: dibujo-28c
+  title: La figura tendida
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-28
+  texts:
+    - juglar-amador
+  alt: 'Viñeta a tinta: una figura oscura tendida sobre el paisaje, ante las montañas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-08.tif
+  id: dibujo-28d
+  title: Mujeres aladas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-28
+  texts:
+    - juglar-amador
+  alt: 'Viñeta a tinta: cuatro mujeres desnudas con alas, en vuelo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-09.tif
+  id: dibujo-28e
+  title: El rostro con sombrero
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-28
+  texts:
+    - juglar-amador
+  alt: 'Viñeta a tinta: el rostro de una mujer de cabello largo con un sombrero de ala ancha.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-DIB-10.tif
+  id: dibujo-28f
+  title: La pareja a caballo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-28
+  texts:
+    - juglar-amador
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa y una mujer montan un unicornio.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-04.tif
+  id: dibujo-29
+  title: El prisionero del amor (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: El prisionero del amor
+  texts:
+    - prisionero-del-amor
+  alt: 'Hoja de seis viñetas a tinta titulada «El prisionero del amor»: un hombre tras las rejas, un
+    guitarrista, un hombre que trepa una torre de noche, un hombre alado, pájaros alrededor de una
+    mujer y un grupo de figuras.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-05.tif
+  id: dibujo-29a
+  title: El prisionero
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-29
+  texts:
+    - prisionero-del-amor
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa se aferra a los barrotes de una reja.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-07.tif
+  id: dibujo-29c
+  title: El que trepa la torre
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-29
+  texts:
+    - prisionero-del-amor
+  alt: 'Viñeta a tinta: un hombre trepa el muro de una torre en una noche de luna y estrellas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-08.tif
+  id: dibujo-29d
+  title: El hombre alado
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-29
+  texts:
+    - prisionero-del-amor
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa vuela con grandes alas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-09.tif
+  id: dibujo-29e
+  title: Los pájaros
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-29
+  texts:
+    - prisionero-del-amor
+  alt: 'Viñeta a tinta: pájaros con rostro vuelan alrededor de una mujer.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-10.tif
+  id: dibujo-29f
+  title: Los músicos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-29
+  texts:
+    - prisionero-del-amor
+  alt: 'Viñeta a tinta: una pareja que baila y cuatro músicos con sombrero de copa, bajo una ventana.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-09 Encuentro/SYS-09-DIB-01.tif
+  id: dibujo-30
+  title: Encuentro (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Encuentro
+  texts:
+    - encuentros
+  alt: 'Hoja de cuatro viñetas a tinta titulada «Encuentro»: una mujer desnuda que vuela, una mujer
+    tendida bajo una ventana, figuras entre rosas y dos manos que se tocan.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-09 Encuentro/SYS-09-DIB-02.tif
+  id: dibujo-30a
+  title: Dos palomas desnudas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-30
+  texts:
+    - encuentros
+  alt: 'Viñeta a tinta: una mujer desnuda, de cabello largo, con los brazos abiertos.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-09 Encuentro/SYS-09-DIB-03.tif
+  id: dibujo-30b
+  title: La mujer tendida
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-30
+  texts:
+    - encuentros
+  alt: 'Viñeta a tinta: una mujer tendida bajo una ventana en arco.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-09 Encuentro/SYS-09-DIB-04.tif
+  id: dibujo-30c
+  title: Entre amapolas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-30
+  texts:
+    - encuentros
+  alt: 'Viñeta a tinta: figuras abrazadas que vuelan entre rosas y amapolas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-09 Encuentro/SYS-09-DIB-05.tif
+  id: dibujo-30d
+  title: Las manos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-30
+  texts:
+    - encuentros
+  alt: 'Viñeta a tinta: dos manos que se tocan.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-04.tif
+  id: dibujo-31
+  title: Hija mía (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Hija mía
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt:
+    'Hoja de siete viñetas a tinta titulada «Hija mía»: el retrato de una niña llamada Camila, una
+    madre encinta bajo la luna, una madre con su bebé, un padre con su hija y un globo, y un padre
+    que alza a su hija.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-05.tif
+  id: dibujo-31a
+  title: Camila
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Viñeta a tinta: el contorno del rostro y el cabello de una niña, con el nombre «Camila».'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-06.tif
+  id: dibujo-31b
+  title: La madre encinta
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Viñeta a tinta: una mujer encinta, con un vestido largo, bajo la luna creciente.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-07.tif
+  id: dibujo-31c
+  title: La mujer encinta (boceto)
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Boceto a tinta: una mujer encinta, de perfil.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-08.tif
+  id: dibujo-31d
+  title: La madre y el bebé
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Viñeta a tinta: una mujer abraza a su bebé junto a una guitarra.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-09.tif
+  id: dibujo-31e
+  title: Sangre que viene de lejos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Viñeta a tinta: una figura que vuela junto a un trazo enmarañado.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-10.tif
+  id: dibujo-31f
+  title: El padre, la hija y el globo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa lleva de la mano a una niña que sostiene un
+    globo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-DIB-11.tif
+  id: dibujo-31g
+  title: El padre alza a su hija
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-31
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa abraza a una niña pequeña.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-04.tif
+  id: dibujo-32
+  title: La clara melodía del amor (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: La clara melodía del amor
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Hoja de seis viñetas a tinta titulada «La clara melodía del amor»: músicos con sombrero de
+    copa, una mujer con sombrero, un hombre arrodillado ante una ventana, un hombre de espaldas, una
+    mujer junto al mar y una pareja alada.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-05.tif
+  id: dibujo-32a
+  title: Los músicos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-32
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Viñeta a tinta: cuatro hombres con sombrero de copa tocan y bailan.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-06.tif
+  id: dibujo-32b
+  title: La mujer del sombrero
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-32
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Viñeta a tinta: una mujer de espaldas con un sombrero de ala ancha.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-07.tif
+  id: dibujo-32c
+  title: El hombre arrodillado
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-32
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Viñeta a tinta: un hombre arrodillado con flores mira a una mujer asomada a una ventana.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-08.tif
+  id: dibujo-32d
+  title: El hombre de espaldas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-32
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Viñeta a tinta: un hombre de espaldas con un sombrero de copa adornado con una pluma.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-09.tif
+  id: dibujo-32e
+  title: La mujer junto al mar
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-32
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Viñeta a tinta: una mujer de vestido largo junto al mar, con pájaros en el cielo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-10.tif
+  id: dibujo-32f
+  title: La pareja alada
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-32
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Viñeta a tinta: un hombre y una mujer con alas corren de la mano bajo el sol.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-DIB-02.tif
+  id: dibujo-33
+  title: La espada de la paz (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: La espada de la paz
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Hoja de seis recuadros a tinta titulada «La espada de la paz», cuatro con viñetas y dos
+    vacíos: un sombrero con flores, un hombre con un paraguas y una niña, una nube sobre una figura
+    pequeña y una espada bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-DIB-03.tif
+  id: dibujo-33a
+  title: La espada de la paz (hoja limpia)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: La espada de la paz
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Hoja de cuatro viñetas a tinta titulada «La espada de la paz»: un sombrero con flores, un
+    hombre con un paraguas y una niña, una nube sobre una figura pequeña y una espada bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-DIB-04.tif
+  id: dibujo-33b
+  title: El sombrero con flores
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-33
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Viñeta a tinta: flores que brotan de un gran sombrero.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-DIB-05.tif
+  id: dibujo-33c
+  title: El paraguas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-33
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa con un paraguas da la mano a una niña.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-DIB-06.tif
+  id: dibujo-33d
+  title: La terrible visión
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-33
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Viñeta a tinta: una nube en forma de hongo se alza sobre el horizonte, ante un hombre y una
+    niña.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-DIB-07.tif
+  id: dibujo-33e
+  title: La espada
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-33
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Viñeta a tinta: una espada atraviesa el cielo bajo la luna.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-DIB-01.tif
+  id: dibujo-34
+  title: La suerte está echada (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: La suerte está echada
+  texts:
+    - en-nombre-del-amor
+  alt: 'Hoja de seis viñetas a tinta titulada «La suerte está echada»: un grupo de personas de pie,
+    una ronda, una multitud que avanza, una bandera de Bolivia, un hombre frente a un esqueleto y
+    una danza con un esqueleto.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-DIB-02.tif
+  id: dibujo-34a
+  title: La ronda
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-34
+  texts:
+    - en-nombre-del-amor
+  alt: 'Dos viñetas a tinta: un grupo de personas de pie, y una ronda de figuras tomadas de la mano.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-DIB-03.tif
+  id: dibujo-34b
+  title: La multitud
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-34
+  texts:
+    - en-nombre-del-amor
+  alt: 'Viñeta a tinta: una multitud avanza bajo pájaros en vuelo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-DIB-04.tif
+  id: dibujo-34c
+  title: La bandera
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-34
+  texts:
+    - en-nombre-del-amor
+  alt: 'Viñeta a tinta: una bandera con la palabra «Bolivia» y una figura dentro de un óvalo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-DIB-05.tif
+  id: dibujo-34d
+  title: Frente a la muerte
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-34
+  texts:
+    - en-nombre-del-amor
+  alt: 'Dos viñetas a tinta: un hombre con una bandera frente a un esqueleto, y un hombre que baila
+    con un esqueleto.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-05 Luna Andina/SYS-05-DIB-06.tif
+  id: dibujo-35
+  title: Luna andina (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Luna andina
+  texts:
+    - la-enamorada-del-sol
+  alt:
+    'Hoja de tres viñetas a tinta titulada «Luna andina»: una bailarina de pollera junto a la luna
+    oscura, un hombre ante la luna llena y un cóndor negro estrellado.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-05 Luna Andina/SYS-05-DIB-07.tif
+  id: dibujo-35a
+  title: La bailarina de pollera
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-35
+  texts:
+    - la-enamorada-del-sol
+  alt: 'Viñeta a tinta: una mujer de pollera baila junto a una luna oscura, entre estrellas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-05 Luna Andina/SYS-05-DIB-08.tif
+  id: dibujo-35b
+  title: Lunita
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-35
+  texts:
+    - la-enamorada-del-sol
+  alt: 'Viñeta a tinta: el hombre del sombrero de copa en una colina, recortado contra la luna llena.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-05 Luna Andina/SYS-05-DIB-09.tif
+  id: dibujo-35c
+  title: El cóndor negro
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-35
+  texts:
+    - la-enamorada-del-sol
+  alt: 'Viñeta a tinta: un cóndor negro de alas abiertas, cubierto de estrellas, sobre las montañas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-11 Mis hermanos/SYS-11-DIB-01.tif
+  id: dibujo-36
+  title: Mis hermanos y Naturaleza gitana (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Mis hermanos
+  texts:
+    - mis-hermanos
+    - la-casa-de-la-libertad
+  alt:
+    'Hoja de viñetas a tinta en dos columnas: «Mis hermanos», con una fila de figuras, un bosque de
+    pinos y pájaros en vuelo, y «Naturaleza gitana», con una mujer que baila entre flores y un campo
+    de flores.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-11 Mis hermanos/SYS-11-DIB-02.tif
+  id: dibujo-36a
+  title: Pedazos de mi carne
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-36
+  texts:
+    - mis-hermanos
+  alt: 'Viñeta a tinta: una fila de figuras pequeñas y redondeadas sobre una línea.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-11 Mis hermanos/SYS-11-DIB-03.tif
+  id: dibujo-36b
+  title: El bosque de pinos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-36
+  texts:
+    - mis-hermanos
+  alt: 'Viñeta a tinta: una fila de pinos junto al agua, con pájaros en el cielo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-11 Mis hermanos/SYS-11-DIB-04.tif
+  id: dibujo-36c
+  title: Pájaros de sangre
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-36
+  texts:
+    - mis-hermanos
+  alt: 'Viñeta a tinta: cinco pájaros con rostro se dispersan en vuelo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-33 Naturaleza gitana/SYS-33-DIB-01.tif
+  id: dibujo-36d
+  title: La mujer entre flores
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-36
+  texts:
+    - la-casa-de-la-libertad
+  alt: 'Viñeta a tinta: una mujer baila con los brazos abiertos entre flores.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-33 Naturaleza gitana/SYS-33-DIB-02.tif
+  id: dibujo-36e
+  title: El campo de flores
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-36
+  texts:
+    - la-casa-de-la-libertad
+  alt: 'Viñeta a tinta: un campo de flores frente a una iglesia.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-DIB-04.tif
+  id: dibujo-37
+  title: Naturaleza muerta con juglar y otras (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Naturaleza muerta con juglar
+  texts:
+    - por-el-duro-camino-de-la-libertad
+    - naturaleza-muerta-con-juglar
+    - navigari-neccesse-est-vivire-non-neccesse
+    - aquel-antiguo-deseo-de-llorar
+  alt:
+    'Hoja de viñetas a tinta en dos columnas, con «Naturaleza muerta con juglar», «Navigare necesse
+    est», «Niñez» y «No hay más que decir»: una fuente sobre un piso ajedrezado, un velero,
+    guerreros ante una muralla, una casa de noche, una abuela y una figura con un pájaro.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-DIB-05.tif
+  id: dibujo-37a
+  title: La fuente
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-37
+  texts:
+    - naturaleza-muerta-con-juglar
+  alt: 'Viñeta a tinta: una fuente con un rostro sobre un piso ajedrezado.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-DIB-01.tif
+  id: dibujo-37b
+  title: El velero
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-37
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  alt: 'Viñeta a tinta: un velero con banderas sobre las olas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-DIB-02.tif
+  id: dibujo-37c
+  title: Ante los muros de Troya
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-37
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  alt: 'Viñeta a tinta: guerreros con escudos y lanzas ante una muralla.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-07 Niñez/SYS-07-DIB-01.tif
+  id: dibujo-37d
+  title: La noche de la infancia
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-37
+  texts:
+    - aquel-antiguo-deseo-de-llorar
+  alt:
+    'Viñeta a tinta: una casa de techo de tejas en una noche de luna y estrellas, con un niño en la
+    puerta.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-07 Niñez/SYS-07-DIB-02.tif
+  id: dibujo-37e
+  title: La abuela
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-37
+  texts:
+    - aquel-antiguo-deseo-de-llorar
+  alt: 'Viñeta a tinta: una anciana sentada entre plantas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-29 No hay más que decir/SYS-29-DIB-02.tif
+  id: dibujo-37f
+  title: La niña de la bandera
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-37
+  texts:
+    - por-el-duro-camino-de-la-libertad
+  alt: 'Viñeta a tinta: una niña con una bandera entre trazos sueltos.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-DIB-01.tif
+  id: dibujo-38
+  title: Nuestra Señora de La Paz y Nunca (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Nuestra Señora de La Paz
+  texts:
+    - nuestra-senora-de-la-paz
+    - son-tigres-de-papel
+  alt: 'Hoja de seis viñetas a tinta, con «Nuestra Señora de La Paz» y «Nunca»: la ciudad bajo las
+    montañas y las estrellas, el rostro de un hombre, fantasmas en un paisaje lunar, un ángel con
+    espada, una figura sobre las nubes y un ángel sobre la multitud.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-DIB-02.tif
+  id: dibujo-38a
+  title: Las estrellas de la ciudad
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-38
+  texts:
+    - nuestra-senora-de-la-paz
+  alt: 'Viñeta a tinta: las montañas sobre una ciudad cubierta de luces como estrellas.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-DIB-03.tif
+  id: dibujo-38b
+  title: El amigo
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-38
+  texts:
+    - nuestra-senora-de-la-paz
+  alt: 'Viñeta a tinta: el rostro de un hombre de cabello largo y bigote.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-DIB-04.tif
+  id: dibujo-38c
+  title: Los fantasmas
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-38
+  texts:
+    - nuestra-senora-de-la-paz
+  alt: 'Viñeta a tinta: figuras como fantasmas en un paisaje lunar.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-25 Nunca/SYS-25-DIB-01.tif
+  id: dibujo-38d
+  title: El ángel de la espada
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-38
+  texts:
+    - son-tigres-de-papel
+  alt: 'Viñeta a tinta titulada «Nunca»: un ángel con sombrero empuña una espada.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-25 Nunca/SYS-25-DIB-02.tif
+  id: dibujo-38e
+  title: La frutera sin ojos
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-38
+  texts:
+    - son-tigres-de-papel
+  alt: 'Viñeta a tinta: una figura pequeña con sombrero flota sobre las nubes.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-25 Nunca/SYS-25-DIB-03.tif
+  id: dibujo-38f
+  title: El ángel sobre la multitud
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-38
+  texts:
+    - son-tigres-de-papel
+  alt: 'Viñeta a tinta: un ángel alado vuela sobre una multitud.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-DIB-03.tif
+  id: dibujo-39
+  title: Pecona de luz y Patria (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Pecona de luz
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+    - patria
+  alt: 'Hoja de viñetas a tinta, con «Pecona de luz» y «Patria»: un ángel sobre el sombrero, una
+    figura con una espada en la luz, un pavo real, un niño con un corazón, ventanas con figuras y
+    una pareja.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-DIB-04.tif
+  id: dibujo-39a
+  title: El canto que va brotando
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-39
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  alt: 'Viñeta a tinta: un ángel con las alas abiertas sobre un gran sombrero de copa.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-DIB-05.tif
+  id: dibujo-39b
+  title: La espada en el sol
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-39
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  alt: 'Viñeta a tinta: una figura oscura levanta una espada en medio de un estallido de luz.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-DIB-06.tif
+  id: dibujo-39c
+  title: El pavo real
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-39
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  alt: 'Viñeta a tinta: un pavo real con la cola abierta.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-35 Patria/SYS-35-DIB-01.tif
+  id: dibujo-39d
+  title: Patria
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-39
+  texts:
+    - patria
+  alt:
+    'Viñeta a tinta titulada «Patria»: ocho ventanas, cada una con una escena: paisajes, figuras y
+    el hombre del sombrero de copa.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-DIB-07.tif
+  id: dibujo-39e
+  title: El niño del corazón
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-39
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  alt: 'Viñeta a tinta: un niño sonriente, con un corazón en el pecho, abre los brazos.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-35 Patria/SYS-35-DIB-02.tif
+  id: dibujo-39f
+  title: Su dolor es mi dolor
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-39
+  texts:
+    - patria
+  alt: 'Viñeta a tinta: una mujer con sombrero abraza a un niño.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-17 Persistiré/SYS-17-DIB-01.tif
+  id: dibujo-40
+  title: Persistiré y otras (hoja)
+  kind: drawing
+  technique: Tinta sobre papel
+  inscription: Persistiré
+  texts:
+    - quiero-decir-que-faltas
+    - persistire
+    - los-decretos-del-amor
+  alt: 'Hoja de viñetas a tinta en dos columnas, con «Persistiré», «Los decretos del amor» y «Quiero
+    decir que faltas»: un arquero y una mujer entre palmeras, una cabeza de espaldas con una
+    lágrima, una mujer desnuda ante la luna, flores, un árbol entre nubes y un recuadro vacío.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-17 Persistiré/SYS-17-DIB-02.tif
+  id: dibujo-40a
+  title: El arquero
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-40
+  texts:
+    - persistire
+  alt:
+    'Viñeta a tinta: el hombre del sombrero de copa apunta con un arco a una mujer entre palmeras,
+    bajo el sol.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-15 Los decretos del amor/SYS-15-DIB-01.tif
+  id: dibujo-40b
+  title: La lágrima
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-40
+  texts:
+    - los-decretos-del-amor
+  alt: 'Viñeta a tinta: una cabeza de espaldas con una lágrima y una mano sobre el pecho.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-17 Persistiré/SYS-17-DIB-03.tif
+  id: dibujo-40c
+  title: La mujer ante la luna
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-40
+  texts:
+    - persistire
+  alt: 'Viñeta a tinta: una mujer desnuda, de espaldas, ante la luna llena.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-18 Quiero decir que faltas/SYS-18-DIB-06.tif
+  id: dibujo-40d
+  title: Quiero decir que faltas (viñeta)
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-40
+  texts:
+    - quiero-decir-que-faltas
+  alt: 'Viñeta a tinta: un árbol frondoso entre nubes y montañas, con un sombrero de copa en el cielo.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-17 Persistiré/SYS-17-DIB-04.tif
+  id: dibujo-40e
+  title: Las flores
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-40
+  texts:
+    - persistire
+  alt: 'Viñeta a tinta: flores que brotan de la tierra.'
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+- source: SYS-18 Quiero decir que faltas/SYS-18-DIB-07.tif
+  id: dibujo-40f
+  title: Recuadro vacío
+  kind: drawing
+  technique: Tinta sobre papel
+  sheet: dibujo-40
+  texts:
+    - quiero-decir-que-faltas
+  alt: Recuadro vacío dibujado a tinta, con dos versos escritos a mano debajo.
+  review: Título, descripción y relación con la canción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
