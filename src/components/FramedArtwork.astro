@@ -9,6 +9,7 @@ import { Image } from 'astro:assets';
 import { artworkImage } from '../data/catalog';
 import { animationOf } from '../lib/animations/registry';
 import type { ArtworkEntry } from '../lib/content/collections';
+import { formatArchiveDate } from '../lib/format';
 import { artworkPath } from '../lib/routes';
 import AnimatedDrawing from './animations/AnimatedDrawing.astro';
 
@@ -38,7 +39,12 @@ const {
 } = Astro.props;
 const animation = animate ? animationOf(artwork.id) : undefined;
 const image: ImageMetadata = await artworkImage(artwork);
-const captionText = [artwork.data.title, artwork.data.technique, artwork.data.date]
+const { date } = artwork.data;
+const captionText = [
+  artwork.data.title,
+  artwork.data.technique,
+  date === undefined ? undefined : formatArchiveDate(date),
+]
   .filter((part) => part !== undefined)
   .join('. ');
 ---
