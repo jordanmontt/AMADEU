@@ -1,0 +1,167 @@
+# Colour paintings of the poems of Sangre y Sueño that were not on the site (RF-87), from the
+# copy of the digital archive:
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-pinturas.yml
+- source: SYS-04 Alcalde de la Canción/SYS-04-DIB-01.tif
+  id: pintura-sys-04-dib-01
+  title: Alcalde de la canción
+  kind: watercolor
+  technique: Acuarela y lápiz
+  date: '1996'
+  inscription: Alcalde de la canción
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Acuarela amarilla con dibujos a lápiz: el alcalde de la canción con su guitarra entre casas,
+    pájaros, mariposas y corazones.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-04-DIB-01.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-13 La clara melodía del amor/SYS-13-DIB-02.tif
+  id: pintura-sys-13-dib-02
+  title: Músicos en las nubes
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Acuarela: músicos de sombrero de copa tocan sobre las nubes mientras una mujer vuela en el
+    cielo azul.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-13-DIB-02.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-16 Árbol de fuego/SYS-16-DIB-02.tif
+  id: pintura-sys-16-dib-02
+  title: Árbol
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - arbol-que-nace-de-ti
+  alt: 'Acuarela: un árbol grande con las raíces al aire, entre estrellas, sobre un fondo gris.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-16-DIB-02.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-18 Quiero decir que faltas/SYS-18-DIB-02.tif
+  id: pintura-sys-18-dib-02
+  title: Entre las nubes
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - quiero-decir-que-faltas
+  alt:
+    'Acuarela: el hombre del sombrero de copa flota entre las nubes, junto al sol, con un paraguas
+    de colores.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-18-DIB-02.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-21 Sangre y sueño/SYS-21-DIB-02.tif
+  id: pintura-sys-21-dib-02
+  title: Mujer y caballos
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - sangre-y-sueno-cancion
+  alt: 'Acuarela en grises: el rostro de una mujer de pelo largo y, detrás, caballos blancos.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-21-DIB-02.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-23 Titicaca/SYS-23-DIB-02.tif
+  id: pintura-sys-23-dib-02
+  title: Lago entre montañas
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - titicaca
+  alt: 'Acuarela: un lago entre montañas nevadas, con una luna pequeña, y frutas en primer plano.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-23-DIB-02.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-DIB-04.tif
+  id: pintura-sys-24-dib-04
+  title: Músicos voladores
+  kind: photo
+  technique: Fotografía de una pintura
+  date: '1993'
+  inscription: Soy ala, soy verso, juglar combatiente
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt: 'Fotografía de una pintura: músicos de sombrero de copa vuelan por el cielo con sus
+    instrumentos.'
+  rights: cleared
+  notes:
+    'Original en el Archivo Digital: SYS-24-DIB-04.tif. Solo se conserva esta foto del álbum; la
+    pintura no está en el disco.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-DIB-02.tif
+  id: pintura-sys-26-dib-02
+  title: Naturaleza muerta
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - naturaleza-muerta-con-juglar
+  alt:
+    'Acuarela: manzanas verdes, una naranja y un plátano sobre la tierra, con montañas y un sol al
+    fondo.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-26-DIB-02.tif. Al pie dice «sin juglar».'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-37 El cacique de la soledad/SYS-37-DIB-03.tif
+  id: pintura-sys-37-dib-03
+  title: La rosa
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - el-cacique-de-la-soledad
+  alt:
+    'Acuarela: el hombre del sombrero de copa lleva al hombro una rosa enorme, por un prado frente
+    a montañas nevadas.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-37-DIB-03.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-40 Prisionero del amor/SYS-40-DIB-02.tif
+  id: pintura-sys-40-dib-02
+  title: Mujer de sombrero con pájaros
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - prisionero-del-amor
+  alt: 'Acuarela: una mujer de vestido y sombrero con pluma, sin rostro, entre pájaros dibujados a
+    tinta, sobre fondo amarillo.'
+  rights: cleared
+  notes:
+    'Original en el Archivo Digital: SYS-40-DIB-02.tif. Hay otro escaneo de la misma pintura, con
+    colores más vivos: SYS-40-DIB-03.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-58 El Principito/SYS-58-DIB-02.tif
+  id: pintura-sys-58-dib-02
+  title: Pescadores en el cielo
+  kind: watercolor
+  technique: Acuarela
+  date: '1993'
+  texts:
+    - el-principito
+  alt:
+    'Acuarela: el hombre del sombrero de copa y un niño pescan en el cielo, entre peces y animales
+    marinos de colores.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-58-DIB-02.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-64 La emperatriz del amor/SYS-64-DIB-01.tif
+  id: pintura-sys-64-dib-01
+  title: La Emperatriz del Amor
+  kind: drawing
+  technique: Tinta
+  date: '1996'
+  inscription: La Emperatriz del Amor
+  texts:
+    - la-emperatriz-del-amor
+  alt: 'Dibujo a tinta: una mujer desnuda con alas y anteojos oscuros, de pie sobre una curva, entre
+    estrellas.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-64-DIB-01.tif.'
+  review: Título, técnica y descripción propuestos a ojo en diciembre de 2026; confirmar.
