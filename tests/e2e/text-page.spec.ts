@@ -126,7 +126,8 @@ test.describe('drawings of a song', () => {
 
     await expect(page).toHaveURL('/galeria/?cancion=t-cordillera');
     await expect(page.getByLabel('Canción')).toHaveValue('t-cordillera');
-    await expect(page.getByRole('status')).toHaveText('1 imagen');
+    // Its drawing and, since RF-84, its score.
+    await expect(page.getByRole('status')).toHaveText('2 imágenes');
   });
 });
 
@@ -173,9 +174,24 @@ test.describe('text page layout', () => {
     await page.goto('/sangre-y-sueno/cordillera-real/');
     const calls = page.getByRole('navigation', { name: 'En esta página' }).getByRole('link');
 
-    await expect(calls).toHaveText([/Grabaciones\s*2/, /Dibujos\s*1/, /Página original\s*1/]);
+    await expect(calls).toHaveText([
+      /Grabaciones\s*2/,
+      /Dibujos\s*1/,
+      /Partituras\s*1/,
+      /Página original\s*1/,
+    ]);
     await calls.filter({ hasText: 'Dibujos' }).click();
     await expect(page).toHaveURL(/#dibujos$/);
+  });
+
+  test('shows the scores in their own section, apart from the drawings (RF-84) @phone', async ({
+    page,
+  }) => {
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+    const scores = page.getByRole('region', { name: 'Partituras' });
+
+    await expect(scores.getByRole('img')).toHaveCount(1);
+    await expect(page.getByRole('region', { name: 'Dibujos' }).getByRole('img')).toHaveCount(1);
   });
 
   test('leaves out the calls for what a text does not have (RF-78)', async ({ page }) => {

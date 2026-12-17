@@ -289,19 +289,34 @@ export class Catalog {
   }
 
   /**
-   * Artworks that illustrate a text (their `texts` field points to it), oldest first. Among
-   * artworks of the same date, each sheet comes right before its panels, in the order of the
-   * archive (RF-79); the ones not traced to the archive come last, by title.
+   * Artworks that illustrate a text (their `texts` field points to it), scores aside, oldest
+   * first. Among artworks of the same date, each sheet comes right before its panels, in the
+   * order of the archive (RF-79); the ones not traced to the archive come last, by title.
    */
   illustrationsOf(text: TextEntry): ArtworkEntry[] {
-    return this.content.artworks
-      .filter((artwork) => artwork.data.texts.includes(text.id))
-      .sort(
-        (a, b) =>
-          byDate(a, b) ||
-          collator.compare(this.placeInArchive(a), this.placeInArchive(b)) ||
-          byTitle(a, b),
-      );
+    return this.inArchiveOrder(
+      this.artworksOf(text).filter((artwork) => artwork.data.kind !== 'score'),
+    );
+  }
+
+  /** The score pages of a text, in the order of the archive (RF-84). */
+  scoresOf(text: TextEntry): ArtworkEntry[] {
+    return this.inArchiveOrder(
+      this.artworksOf(text).filter((artwork) => artwork.data.kind === 'score'),
+    );
+  }
+
+  private artworksOf(text: TextEntry): ArtworkEntry[] {
+    return this.content.artworks.filter((artwork) => artwork.data.texts.includes(text.id));
+  }
+
+  private inArchiveOrder(artworks: ArtworkEntry[]): ArtworkEntry[] {
+    return artworks.sort(
+      (a, b) =>
+        byDate(a, b) ||
+        collator.compare(this.placeInArchive(a), this.placeInArchive(b)) ||
+        byTitle(a, b),
+    );
   }
 
   /** Where an artwork sits in the archive, by source file: a panel sits right after its sheet. */

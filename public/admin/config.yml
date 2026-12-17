@@ -376,7 +376,7 @@ collections:
   - name: artworks
     label: Imágenes
     label_singular: Imagen
-    description: Dibujos, acuarelas, pinturas, fotografías, documentos y afiches.
+    description: Dibujos, acuarelas, pinturas, fotografías, documentos, afiches y partituras.
     folder: src/content/artworks
     extension: yml
     format: yaml
@@ -419,6 +419,7 @@ collections:
           - { label: Fotografía, value: photo }
           - { label: Documento, value: document }
           - { label: Afiche, value: poster }
+          - { label: Partitura, value: score }
       - { name: inventoryCode, label: Código de inventario, widget: string, required: false }
       - { name: inscription, label: Inscripción, widget: string, required: false }
       - { name: technique, label: Técnica, widget: string, required: false }

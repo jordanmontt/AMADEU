@@ -39,6 +39,7 @@ const illustrations = archive.illustrationsOf(text);
 const [firstDrawing] = illustrations;
 const sharedImage = firstDrawing === undefined ? undefined : await artworkImage(firstDrawing);
 const jsonLd = textJsonLd(archive, text, pageUrl(Astro.site, Astro.url.pathname));
+const scores = archive.scoresOf(text);
 const facsimile = archive.facsimileOf(text);
 const record = textRecord(archive, text);
 const subtitle = es.kinds[text.data.kind];
@@ -46,6 +47,7 @@ const notes = editionNotes(text.data.notes ?? '');
 const materials = pageCalls({
   recordings: versions.length,
   drawings: illustrations.length,
+  scores: scores.length,
   facsimile: facsimile.length,
 });
 const calls = new Set(
@@ -129,6 +131,18 @@ const calls = new Set(
         </section>
       )}
     </div>
+    {scores.length > 0 && (
+      <section id="partituras" aria-labelledby="scores-heading" class="scores">
+        <h2 id="scores-heading" data-pagefind-ignore>
+          {es.text.scoresHeading}
+        </h2>
+        <div class="score-pages">
+          {scores.map((score) => (
+            <FramedArtwork artwork={score} sizes="(min-width: 760px) 25vw, 100vw" />
+          ))}
+        </div>
+      </section>
+    )}
     <div class="after">
       {notes.length > 0 && (
         <section aria-labelledby="notes-heading" class="notes">
@@ -231,6 +245,16 @@ const calls = new Set(
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
     gap: clamp(1.25rem, 3vw, 2.5rem);
     align-items: end;
+  }
+  .scores h2 {
+    font-size: 1.4rem;
+    margin: 2.5rem 0 0.75rem;
+  }
+  .score-pages {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+    align-items: start;
   }
   .after {
     display: grid;

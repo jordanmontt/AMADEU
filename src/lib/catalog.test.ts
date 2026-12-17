@@ -254,6 +254,32 @@ describe('Catalog', () => {
       expect(ids(catalog.illustrationsOf(song))).toEqual(['sketch', 'final']);
     });
 
+    it('keeps the scores of a text apart from its drawings, in the order of the archive (RF-84)', () => {
+      const withScores = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [song],
+          artworks: [
+            anArtwork('page-2', {
+              kind: 'score',
+              texts: ['alcalde'],
+              sourceFile: 'SYS-04-PAR-02.tif',
+            }),
+            anArtwork('drawing', { texts: ['alcalde'] }),
+            anArtwork('page-1', {
+              kind: 'score',
+              texts: ['alcalde'],
+              sourceFile: 'SYS-04-PAR-01.tif',
+            }),
+            anArtwork('other-song', { kind: 'score', texts: ['other'] }),
+          ],
+        }),
+      );
+
+      expect(ids(withScores.scoresOf(song))).toEqual(['page-1', 'page-2']);
+      expect(ids(withScores.illustrationsOf(song))).toEqual(['drawing']);
+    });
+
     it('shows each sheet followed by its panels, in the order of the archive (RF-79)', () => {
       const storyboard = Catalog.published(
         collections({

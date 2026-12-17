@@ -175,6 +175,8 @@ export const artworkKindSchema = z.enum([
   'photo',
   'document',
   'poster',
+  /** A page of a score (RF-84). */
+  'score',
 ]);
 
 export const artworkSchema = z.object({

@@ -65,6 +65,7 @@ export const es = {
     noteBack: (number: number) => `Volver al verso de la nota ${String(number)}`,
     criticalNotesHeading: 'Notas críticas',
     illustrationsHeading: 'Dibujos',
+    scoresHeading: 'Partituras',
     /** The column with the whole poem, beside the drawings (RF-77). */
     versesHeading: 'Letra',
     /** The links at the top of a text page to each kind of material it has (RF-78). */
@@ -188,6 +189,7 @@ export const es = {
     painting: 'Pintura',
     photo: 'Fotografía',
     document: 'Documento',
+    score: 'Partitura',
     poster: 'Afiche',
   },
   record: {
