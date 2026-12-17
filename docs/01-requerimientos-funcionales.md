@@ -181,6 +181,7 @@ Inicio
   - su **orden** es explícito y editable;
   - tiene un **enlace permanente** (`/id/<id>/`) que siempre lleva a su página actual aunque cambien el título y la URL. Ese es el enlace para citar; las URLs basadas en el título pueden cambiar.
 - **RF-59.** La carga inicial de *Sangre y Sueño* se hace de forma automatizada. Después, la Fundación completa y corrige las fichas desde el admin.
+- **RF-76.** La parte de 1981 tiene los **41 textos del libro de 1981**, cada uno con su página. «Encuentros», que el Word del editor escribe en negrita y no como título, es un texto aparte y no el final de «Nuestra Señora de La Paz». Los números de página del Word no aparecen entre los versos. Se decidió el 17 de diciembre de 2026.
 
 ## 9. QR, medición y panel de administración
 

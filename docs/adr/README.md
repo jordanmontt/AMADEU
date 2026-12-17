@@ -67,7 +67,7 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0057](0057-canonical-edition-import.md) | Canonical edition: its order, titles and notes; verses only where the PDF has them | Accepted; refined by 0060 |
 | [0058](0058-e2e-build-own-root.md) | The E2E site is built from its own Astro root | Accepted |
 | [0059](0059-admin-login-with-additions.md) | Admin login with Sveltia CMS Additions; Sveltia 5, in Spanish | Accepted |
-| [0060](0060-canonical-edition-from-word.md) | The canonical edition is imported from the editor's Word document | Accepted |
+| [0060](0060-canonical-edition-from-word.md) | The canonical edition is imported from the editor's Word document | Accepted; refined by 0069 |
 | [0061](0061-no-automatic-dependency-updates.md) | No automatic dependency updates | Accepted |
 | [0062](0062-unused-media-files-are-pending-tasks.md) | Media files that no entry uses are pending tasks, not errors | Accepted |
 | [0063](0063-image-paths-through-an-alias.md) | Artwork images are named through the `@media` alias | Accepted |
@@ -75,3 +75,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0065](0065-fixed-recording-groups.md) | Recordings are listed in a fixed list of groups | Accepted |
 | [0066](0066-every-version-at-the-same-level.md) | A song shows every version at the same level | Accepted |
 | [0067](0067-keep-re-encoded-audio-between-builds.md) | Re-encoded audio is kept between builds | Accepted |
+| [0069](0069-encuentros-is-its-own-text.md) | "Encuentros" is its own text, and text boxes are not text | Accepted |

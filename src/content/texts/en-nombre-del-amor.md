@@ -56,5 +56,4 @@ La vida crece
 en el coraje de mirarla frente a frente
 y en nombre del amor ya está echada nuestra suerte.
 
-y en nombre del amor ya está echada nuestra suerte.265
-265
+y en nombre del amor ya está echada nuestra suerte.

@@ -12,7 +12,12 @@ import { parse } from 'yaml';
 import { contentRoot, overwrite } from '../lib/archive';
 import { docxFootnotes, docxParagraphs, splitDocx, styleNames } from '../lib/canonical';
 import { markdownEntry } from '../lib/content-files';
-import { type ExistingText, type Manifest, planCanonical } from '../lib/import-canonical';
+import {
+  type ExistingText,
+  type Manifest,
+  planCanonical,
+  plainTitles,
+} from '../lib/import-canonical';
 
 const manifest = parse(readFileSync('scripts/import/data/canonical.yml', 'utf8')) as Manifest & {
   document: string;
@@ -47,6 +52,7 @@ const existing = new Map<string, ExistingText>(
 const book = splitDocx(
   docxParagraphs(docxPart('word/document.xml'), styleNames(docxPart('word/styles.xml'))),
   docxFootnotes(docxPart('word/footnotes.xml')),
+  plainTitles(manifest),
 );
 const printed = new Map(
   manifest.sections.map((section) => [section.id, book.get(section.heading) ?? []] as const),
