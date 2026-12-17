@@ -20,6 +20,8 @@ notes: |-
   [^5]: “Invasiones moradas derrumban todo el cielo”
 
   [^6]: “La transparencia expone sus bordes requemados”
+facsimile:
+  - libro-1981-paginas-14-y-15
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

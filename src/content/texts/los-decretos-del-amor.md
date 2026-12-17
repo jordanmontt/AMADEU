@@ -9,6 +9,8 @@ notes: |-
   [^1]: Esta cita del poeta Walt Withman no aparece en las futuras ediciones
 
   [^2]: “asiste a su funeral”
+facsimile:
+  - libro-1981-paginas-16-y-17
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

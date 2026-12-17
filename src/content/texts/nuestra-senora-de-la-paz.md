@@ -26,6 +26,8 @@ notes: |-
   [^8]: En las futuras ediciones “Y habita los ecos de su sequedad”
 
   [^9]: En las futuras ediciones “que muerden en los bordes de su soledad”
+facsimile:
+  - libro-1981-paginas-10-y-11
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

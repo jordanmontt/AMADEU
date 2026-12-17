@@ -17,6 +17,8 @@ notes: |-
   [^4]: En las futuras ediciones “¡Violentas amapolas nos cercan y revientan!”
 
   [^5]: En las futuras ediciones “En la estación tranquila del alba yacen quietas / tus manos y las mías desnudas, juntas, muertas”
+facsimile:
+  - libro-1981-paginas-10-y-11
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: '2027'

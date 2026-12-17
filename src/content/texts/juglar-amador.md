@@ -11,6 +11,8 @@ notes: |-
   [^1]: En las futuras ediciones “Juglar amador”
 
   [^2]: “Un largo camino me llevó a tu boca”
+facsimile:
+  - libro-1981-paginas-30-y-31
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

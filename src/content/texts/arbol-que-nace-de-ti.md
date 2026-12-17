@@ -19,6 +19,8 @@ notes: |-
   [^5]: “Un silencio intenso y largo”
 
   [^6]: “Hay una herida invisible que se agranda”
+facsimile:
+  - libro-1981-paginas-18-y-19
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

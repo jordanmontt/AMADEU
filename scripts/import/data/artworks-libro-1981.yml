@@ -1,0 +1,253 @@
+# Pages of the printed book "Sangre y Sueño" (1981), scanned as open spreads, from the copy
+# of the digital archive (RF-83). Each poem of 1981 lists its spread among its facsimile pages.
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-libro-1981.yml
+- source: SYS-00 General/SYS-00-LIB-01.tif
+  id: libro-1981-tapa
+  title: 'Sangre y Sueño (1981): tapa'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: 'Tapa del libro «Sangre y Sueño» de Marcelo Urioste, de 1981: un grabado de un caballero con
+    armadura y lanza, a caballo.'
+- source: SYS-00 General/SYS-00-LIB-02.tif
+  id: libro-1981-portada
+  title: 'Sangre y Sueño (1981): portada'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Portada del libro con el título «Sangre y Sueño» y el nombre de Marcelo Urioste.
+- source: SYS-00 General/SYS-00-LIB-03.tif
+  id: libro-1981-indice
+  title: 'Sangre y Sueño (1981): índice'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: 'Índice del libro, en la página 44: los 41 poemas con sus páginas.'
+- source: SYS-00 General/SYS-00-LIB-04.tif
+  id: libro-1981-contratapa
+  title: 'Sangre y Sueño (1981): contratapa'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: 'Contratapa del libro: un pequeño caballo negro al galope dentro de un recuadro.'
+- source: SYS-01 Poética/SYS-01-LIB-01.tif
+  id: libro-1981-pagina-3
+  title: 'Sangre y Sueño (1981): página 3'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Página 3 del libro «Sangre y Sueño» de 1981, con el poema «Poética».
+- source: SYS-02 Paloma de luz/SYS-02-LIB-01.tif
+  id: libro-1981-paginas-4-y-5
+  title: 'Sangre y Sueño (1981): páginas 4 y 5'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 4 y 5 del libro «Sangre y Sueño» de 1981, con los poemas «Paloma de luz» y «Hija mía».
+- source: SYS-04 Alcalde de la Canción/SYS-04-LIB-01.tif
+  id: libro-1981-paginas-6-y-7
+  title: 'Sangre y Sueño (1981): páginas 6 y 7'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 6 y 7 del libro «Sangre y Sueño» de 1981, con los poemas «Alcalde de la Canción» y
+    «Luna Andina».
+- source: SYS-06 Ayer nomás/SYS-06-LIB-01.tif
+  id: libro-1981-paginas-8-y-9
+  title: 'Sangre y Sueño (1981): páginas 8 y 9'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 8 y 9 del libro «Sangre y Sueño» de 1981, con los poemas «Ayer nomás» y «Niñez».
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-LIB-01.tif
+  id: libro-1981-paginas-10-y-11
+  title: 'Sangre y Sueño (1981): páginas 10 y 11'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 10 y 11 del libro «Sangre y Sueño» de 1981, con los poemas «Nuestra Señora de La Paz» y
+    «Encuentro».
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-LIB-01.tif
+  id: libro-1981-paginas-12-y-13
+  title: 'Sangre y Sueño (1981): páginas 12 y 13'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 12 y 13 del libro «Sangre y Sueño» de 1981, con los poemas «Navigari neccesse est,
+    vivire non neccesse» y «Mis hermanos».
+- source: SYS-12 Una canción perdida/SYS-12-LIB-01.tif
+  id: libro-1981-paginas-14-y-15
+  title: 'Sangre y Sueño (1981): páginas 14 y 15'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 14 y 15 del libro «Sangre y Sueño» de 1981, con los poemas «Una canción perdida» y «La
+    clara melodía del amor».
+- source: SYS-14 Cordillera Real/SYS-14-LIB-01.tif
+  id: libro-1981-paginas-16-y-17
+  title: 'Sangre y Sueño (1981): páginas 16 y 17'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 16 y 17 del libro «Sangre y Sueño» de 1981, con los poemas «Cordillera Real» y «Los
+    decretos del amor».
+- source: SYS-16 Árbol de fuego/SYS-16-LIB-01.tif
+  id: libro-1981-paginas-18-y-19
+  title: 'Sangre y Sueño (1981): páginas 18 y 19'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 18 y 19 del libro «Sangre y Sueño» de 1981, con los poemas «Árbol de fuego» y
+    «Persistiré».
+- source: SYS-18 Quiero decir que faltas/SYS-18-LIB-01.tif
+  id: libro-1981-paginas-20-y-21
+  title: 'Sangre y Sueño (1981): páginas 20 y 21'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 20 y 21 del libro «Sangre y Sueño» de 1981, con los poemas «Quiero decir que faltas» y
+    «Vacilando entre intuición y claridad».
+- source: SYS-20 No pudo ser/SYS-20-LIB-01.tif
+  id: libro-1981-paginas-22-y-23
+  title: 'Sangre y Sueño (1981): páginas 22 y 23'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 22 y 23 del libro «Sangre y Sueño» de 1981, con los poemas «No pudo ser» y «Sangre y
+    sueño».
+- source: SYS-22 Distancias/SYS-22-LIB-01.tif
+  id: libro-1981-paginas-24-y-25
+  title: 'Sangre y Sueño (1981): páginas 24 y 25'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 24 y 25 del libro «Sangre y Sueño» de 1981, con los poemas «Distancias» y «Titicaca».
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-LIB-01.tif
+  id: libro-1981-paginas-26-y-27
+  title: 'Sangre y Sueño (1981): páginas 26 y 27'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 26 y 27 del libro «Sangre y Sueño» de 1981, con los poemas «Canción serena para esposos
+    hechizados» y «Nunca».
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-LIB-01.tif
+  id: libro-1981-paginas-28-y-29
+  title: 'Sangre y Sueño (1981): páginas 28 y 29'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 28 y 29 del libro «Sangre y Sueño» de 1981, con los poemas «Naturaleza muerta con
+    juglar» y «Tengo miedo».
+- source: SYS-28 El camino de tu boca/SYS-28-LIB-01.tif
+  id: libro-1981-paginas-30-y-31
+  title: 'Sangre y Sueño (1981): páginas 30 y 31'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 30 y 31 del libro «Sangre y Sueño» de 1981, con los poemas «El camino de tu boca» y «No
+    hay más que decir».
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-LIB-01.tif
+  id: libro-1981-paginas-32-y-33
+  title: 'Sangre y Sueño (1981): páginas 32 y 33'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 32 y 33 del libro «Sangre y Sueño» de 1981, con los poemas «Canción para encontrar a
+    Sylvia» y «El albañil».
+- source: SYS-32 Compañera/SYS-32-LIB-01.tif
+  id: libro-1981-paginas-34-y-35
+  title: 'Sangre y Sueño (1981): páginas 34 y 35'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 34 y 35 del libro «Sangre y Sueño» de 1981, con los poemas «Compañera» y «Naturaleza
+    gitana».
+- source: SYS-34 Balada del amor imposible/SYS-34-LIB-01.tif
+  id: libro-1981-paginas-36-y-37
+  title: 'Sangre y Sueño (1981): páginas 36 y 37'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 36 y 37 del libro «Sangre y Sueño» de 1981, con los poemas «Balada del amor imposible»
+    y «Patria».
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-LIB-01.tif
+  id: libro-1981-paginas-38-y-39
+  title: 'Sangre y Sueño (1981): páginas 38 y 39'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 38 y 39 del libro «Sangre y Sueño» de 1981, con los poemas «Ciudad del más tierno
+    esplendor» y «El cacique de la soledad».
+- source: SYS-38 La espada de la paz/SYS-38-LIB-01.tif
+  id: libro-1981-paginas-40-y-41
+  title: 'Sangre y Sueño (1981): páginas 40 y 41'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt: Páginas 40 y 41 del libro «Sangre y Sueño» de 1981, con los poemas «La espada de la paz» y
+    «Salva tu forma de ser».
+- source: SYS-40 Prisionero del amor/SYS-40-LIB-01.tif
+  id: libro-1981-paginas-42-y-43
+  title: 'Sangre y Sueño (1981): páginas 42 y 43'
+  kind: document
+  technique: Libro impreso
+  date: '1981'
+  texts: []
+  rights: cleared
+  alt:
+    Páginas 42 y 43 del libro «Sangre y Sueño» de 1981, con los poemas «Prisionero del amor» y «La
+    suerte está echada».

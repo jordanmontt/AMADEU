@@ -16,6 +16,8 @@ notes: |-
   [^5]: “que abren las puertas del porvenir.”
 
   [^6]: “Y aún más urgente tener camisas”
+facsimile:
+  - libro-1981-paginas-22-y-23
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

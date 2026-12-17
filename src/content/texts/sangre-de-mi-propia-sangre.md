@@ -13,6 +13,8 @@ notes: |-
   [^2]: En las ediciones 1995 y 2013 el verso queda así: “Siento un nuevo corazón: tu pequeño corazón”
 
   [^3]: En las siguientes ediciones la estrofa queda así: “Que felicidad más grande, hijita / Que milagro cotidiano / Sangre de mi propia sangre”
+facsimile:
+  - libro-1981-paginas-4-y-5
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: '2027'

@@ -11,6 +11,8 @@ notes: |-
   [^1]: En las futuras ediciones “El más tierno esplendor”
 
   [^2]: En el Archivo Musical se escucha “Quemé mi destino en tu piel”
+facsimile:
+  - libro-1981-paginas-38-y-39
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

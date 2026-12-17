@@ -87,6 +87,7 @@ Inicio
 - **RF-18.** Si no existe grabación, el texto se muestra igual, con la nota **«Grabación no disponible en el archivo»**.
 - **RF-19.** Muestra los **dibujos que ilustran** el texto. Muchos dibujos a tinta llevan versos de las canciones escritos a mano.
 - **RF-20.** Muestra el **facsímil** (la página original escaneada) cuando exista. La lectura principal siempre es el texto transcrito.
+- **RF-83.** Cada poema de la parte de 1981 muestra como página original las **páginas del libro impreso de 1981** donde está, escaneadas, con su signatura del Archivo Digital (por ejemplo `SYS-04-LIB-01.tif`). La tapa, la portada, el índice y la contratapa del libro también están en el archivo del sitio.
 - **RF-21.** Muestra **notas críticas** (comentarios del editor, variantes entre ediciones) solo cuando tengan contenido.
 - **RF-22.** Indica la **edición o fuente** del texto. Mientras no exista el texto canónico, se usa el del Tomo I de *El Regocijo de Vivir* (Plural, 2012), marcado internamente como provisional (ver §8).
 - **RF-77.** La **letra entera** queda a la izquierda y los **dibujos** a la derecha. Mientras pasan los dibujos, la letra sigue a la vista; si no cabe en la pantalla, baja con la página para que no quede ningún verso escondido. En el teléfono va primero la letra y después los dibujos. Es la forma B que se aprobó el 17 de diciembre de 2026 sobre las maquetas de «Alcalde de la Canción» y «Cordillera Real».

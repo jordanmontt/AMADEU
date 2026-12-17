@@ -17,6 +17,8 @@ notes: |-
   [^4]: En Fuego desvelado se cambia “ardiente” por “ardiendo”.
 
   [^5]: En Fuego desvelado se introduce la siguiente variante: “Quiere seguir temblando de amor cuando te vayas.”
+facsimile:
+  - libro-1981-pagina-3
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

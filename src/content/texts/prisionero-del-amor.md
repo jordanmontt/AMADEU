@@ -10,6 +10,8 @@ notes: |-
   [^2]: “Prisionero del amor”
 
   [^3]: “Rompe puertas y ventanas”
+facsimile:
+  - libro-1981-paginas-42-y-43
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

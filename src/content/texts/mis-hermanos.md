@@ -4,6 +4,8 @@ work: sangre-y-sueno
 section: cancionero-1981
 order: 100
 kind: song
+facsimile:
+  - libro-1981-paginas-12-y-13
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

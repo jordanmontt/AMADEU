@@ -11,6 +11,8 @@ notes: |-
   [^1]: “luego aquel día largo y feroz”
 
   [^2]: “Tu remojaste mi voz y la dejaste con sed.”
+facsimile:
+  - libro-1981-paginas-36-y-37
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

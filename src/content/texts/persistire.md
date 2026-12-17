@@ -10,6 +10,8 @@ notes: |-
   [^2]: “sabe luchar, sufrir, resplandecer.”
 
   [^3]: “Aunque una muerte indescriptible / rompa mi cuerpo, amor, persistiré.”
+facsimile:
+  - libro-1981-paginas-18-y-19
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

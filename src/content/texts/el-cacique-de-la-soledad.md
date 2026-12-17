@@ -8,6 +8,8 @@ notes: |-
   [^1]: “Aún no acuñaba los mitos con mis manos”
 
   [^2]: “La dinamita es mi manera”.
+facsimile:
+  - libro-1981-paginas-38-y-39
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

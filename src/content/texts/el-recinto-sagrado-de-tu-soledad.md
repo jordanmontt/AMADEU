@@ -11,6 +11,8 @@ notes: |-
   [^1]: En las siguientes ediciones “El recinto sagrado de tu soledad”
 
   [^2]: “Tu color es morder un gemido / bajo el árbol prohibido del bíblico amor.”
+facsimile:
+  - libro-1981-paginas-32-y-33
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

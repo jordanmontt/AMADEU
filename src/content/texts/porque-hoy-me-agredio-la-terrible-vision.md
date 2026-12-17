@@ -13,6 +13,8 @@ notes: |-
   [^2]: “Vi la lluvia de atómica luz”
 
   [^3]: “Hoy grabé en mi espada el deber de luchar”
+facsimile:
+  - libro-1981-paginas-40-y-41
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

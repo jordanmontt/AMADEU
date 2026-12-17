@@ -14,6 +14,8 @@ notes: |-
   [^4]: “Aunque te aparten, te escupan, te maten”
 
   [^5]: Existe una estrofa más que no figura en la edición de 1981: “Esta canción es la fuerza que emerge / de tu más íntima piel / Ábrete, yérguete, ríete, canta / Salva tu forma, salva tu forma, salva tu forma de ser”
+facsimile:
+  - libro-1981-paginas-40-y-41
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

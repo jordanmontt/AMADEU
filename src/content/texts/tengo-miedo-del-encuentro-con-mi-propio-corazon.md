@@ -11,6 +11,8 @@ notes: |-
   [^1]: En las futuras ediciones “Tengo miedo del encuentro con mi propio corazón”
 
   [^2]: “de estrellas en mi voz”
+facsimile:
+  - libro-1981-paginas-28-y-29
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

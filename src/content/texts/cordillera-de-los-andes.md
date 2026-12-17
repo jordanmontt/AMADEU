@@ -17,6 +17,8 @@ notes: |-
   [^4]: En la versión del Disco el verso queda “de mis abuelos dormidos / nieve, jai”
 
   [^5]: Antes de esta estrofa, en la versión del disco, se incluye una estrofa previa con esta variación: “Estos gigantes de nieve, jai / Capitanes de la puna, jai / levantan en todo el cielo / —sol y piedra, sol y piedra / el azul recién nacido / cielo jai”.
+facsimile:
+  - libro-1981-paginas-16-y-17
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

@@ -15,6 +15,8 @@ notes: |-
   [^3]: En las versiones de 1995 y 2013 esta estrofa es dividida en dos, de tres versos cada una. Además se eliminan las comillas y los tres puntos seguidos.
 
   [^4]: En las ediciones de 1995 y 2013 estos tres últimos versos se unen y queda así: “y la espada de un guerrero vibra y se clava en el sol”
+facsimile:
+  - libro-1981-paginas-4-y-5
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

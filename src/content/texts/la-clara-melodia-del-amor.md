@@ -16,6 +16,8 @@ notes: |-
   [^5]: En el Disco “la imagen de tu anhelo”
 
   [^6]: En el Disco: “crecer en mi”
+facsimile:
+  - libro-1981-paginas-14-y-15
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

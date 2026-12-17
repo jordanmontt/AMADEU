@@ -10,6 +10,8 @@ notes: |-
   [^2]: En las furas ediciones “El poeta ciego”
 
   [^3]: En las futuras ediciones “que ahorca las doncellas”
+facsimile:
+  - libro-1981-paginas-12-y-13
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

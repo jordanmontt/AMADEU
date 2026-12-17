@@ -13,6 +13,8 @@ notes: |-
   [^2]: “Titicaca, Padre de agua / Mil sapos se han vuelto ciegos / buscando el fondo de tu alma / Poderoso, cruel guerrero / Tus rocas de piedra y sangre / vieron nacer el imperio.”
 
   [^3]: Titicaca, dios del alma. / Cuando el sol muere a lo lejos / siembra mil peces de plata. / Agua andina, con qué pena cosechas / melancolía del cielo y la cordillera.”
+facsimile:
+  - libro-1981-paginas-24-y-25
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

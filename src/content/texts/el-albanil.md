@@ -5,6 +5,8 @@ section: cancionero-1981
 order: 300
 kind: song
 notes: "[^1]: Sin altibajas, en ninguno de los versos, en las futuras ediciones."
+facsimile:
+  - libro-1981-paginas-32-y-33
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

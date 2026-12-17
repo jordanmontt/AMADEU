@@ -11,6 +11,8 @@ notes: |-
   [^1]: En las siguientes ediciones “Por el duro camino de la libertad”
 
   [^2]: Sin altibajas en las futuras ediciones
+facsimile:
+  - libro-1981-paginas-30-y-31
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

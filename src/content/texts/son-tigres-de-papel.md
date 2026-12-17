@@ -17,6 +17,8 @@ notes: |-
   [^4]: “No van a degollar”
 
   [^5]: En las futuras ediciones se añaden estos dos versos “Mira bien, las calles tienen miedo. / Ríete, son tigres de papel.”
+facsimile:
+  - libro-1981-paginas-26-y-27
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
