@@ -6,6 +6,7 @@ import {
   aVideo,
   aWork,
   anArtwork,
+  anEvent,
   collections,
 } from '../../tests/support/builders';
 import { Catalog } from './catalog';
@@ -43,6 +44,39 @@ describe('Catalog', () => {
 
       expect(ids(catalog.publishedWorks())).toEqual(['live']);
       expect(ids(catalog.upcomingWorks())).toEqual(['soon']);
+    });
+  });
+
+  describe('chronology of a work', () => {
+    it('tells the events of a work in their order, each with its published materials (RF-88)', () => {
+      const catalog = Catalog.published(
+        collections({
+          works: [sangreYSueno, aWork('other', { order: 2 })],
+          texts: [aText('alcalde', { work: 'sys', section: 'songs' })],
+          recordings: [aRecording('recital'), aRecording('hidden', { rights: 'pending' })],
+          artworks: [anArtwork('poster', { kind: 'poster' })],
+          videos: [aVideo('presentation')],
+          events: [
+            anEvent('later', { work: 'sys', order: 2, videos: ['presentation'] }),
+            anEvent('elsewhere', { work: 'other', order: 1 }),
+            anEvent('first', {
+              work: 'sys',
+              order: 1,
+              recordings: ['recital', 'hidden'],
+              artworks: ['poster'],
+              texts: ['alcalde'],
+            }),
+          ],
+        }),
+      );
+
+      const chronicle = catalog.chronicleOf(sangreYSueno);
+
+      expect(chronicle.map(({ event }) => event.id)).toEqual(['first', 'later']);
+      expect(ids(chronicle[0]?.recordings ?? [])).toEqual(['recital']);
+      expect(ids(chronicle[0]?.artworks ?? [])).toEqual(['poster']);
+      expect(ids(chronicle[0]?.texts ?? [])).toEqual(['alcalde']);
+      expect(ids(chronicle[1]?.videos ?? [])).toEqual(['presentation']);
     });
   });
 

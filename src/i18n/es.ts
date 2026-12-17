@@ -44,6 +44,20 @@ export const es = {
     intro:
       'Los libros, discos y cuadernos de Marcelo de Urioste. Las obras marcadas «próximamente» se irán sumando al archivo.',
   },
+  chronicle: {
+    title: 'Cronología',
+    intro: 'Lo que pasó con la obra, en orden, con lo que el archivo guarda de cada hecho.',
+    link: 'Cronología',
+    linkSummary: (count: number) =>
+      count === 1
+        ? 'Un hecho, con lo que el archivo guarda de él.'
+        : `${count} hechos, en orden, con lo que el archivo guarda de cada uno.`,
+    sources: 'Dónde lo dice el archivo:',
+    doubt: 'Por confirmar:',
+    recordingsLabel: (title: string) => `Grabaciones de «${title}»`,
+    textsLabel: 'Textos',
+    videosLabel: 'Videos',
+  },
   work: {
     contentsHeading: 'Contenido',
     textCount: (count: number) => (count === 1 ? '1 texto' : `${count} textos`),
@@ -283,6 +297,7 @@ export const es = {
       artworks: 'Imagen',
       videos: 'Video',
       people: 'Persona',
+      events: 'Hecho de la cronología',
     },
     /** The types of the filter, in plural: what each task is about. */
     types: {
@@ -292,6 +307,7 @@ export const es = {
       artworks: 'Imágenes',
       videos: 'Videos',
       people: 'Personas',
+      events: 'Cronología',
       'unused-files': 'Archivos sin usar',
     },
     filtersLabel: 'los pendientes',

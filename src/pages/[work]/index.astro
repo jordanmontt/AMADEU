@@ -10,7 +10,7 @@ import { es } from '../../i18n/es';
 import type { WorkEntry } from '../../lib/content/collections';
 import { formatArchiveDate, formatTotalDuration } from '../../lib/format';
 import { recordingTrack } from '../../lib/player/track';
-import { textPath } from '../../lib/routes';
+import { chroniclePath, textPath } from '../../lib/routes';
 
 export const getStaticPaths = (async () => {
   const archive = await catalog();
@@ -34,6 +34,7 @@ const sections = archive.sectionsOf(work).map((section) => ({
     href: text === undefined ? undefined : textPath(archive.workOf(text), text),
   })),
 }));
+const chronicle = archive.chronicleOf(work);
 const cover = archive.coverOf(work);
 const coverImage = cover === undefined ? undefined : await artworkImage(cover);
 const playlist = archive
@@ -66,6 +67,12 @@ const subtitle = [work.data.subtitle, work.data.year && formatArchiveDate(work.d
           <p>{es.player.playWorkSummary(playlist.length, formatTotalDuration(playlistSeconds))}</p>
         </div>
       )}
+      {chronicle.length > 0 && (
+        <p class="chronicle">
+          <a href={chroniclePath(work)}>{es.chronicle.link}</a>
+          <span>{es.chronicle.linkSummary(chronicle.length)}</span>
+        </p>
+      )}
       <WorkContents work={work} sections={sections} />
     </div>
     {cover !== undefined && (
@@ -97,6 +104,20 @@ const subtitle = [work.data.subtitle, work.data.year && formatArchiveDate(work.d
   }
   .play-work p {
     margin: 0;
+    color: var(--ink-soft);
+  }
+  .chronicle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.75rem;
+    margin: 0 0 2.5rem;
+  }
+  .chronicle a {
+    font-size: var(--step-1);
+    font-weight: 600;
+  }
+  .chronicle span {
     color: var(--ink-soft);
   }
   aside {

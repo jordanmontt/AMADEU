@@ -15,13 +15,14 @@ let cachedCatalog: Promise<Catalog> | undefined;
 let cachedImages: Promise<Map<string, ImageMetadata>> | undefined;
 
 async function loadCollections(): Promise<Collections> {
-  const [works, texts, recordings, artworks, videos, people] = await Promise.all([
+  const [works, texts, recordings, artworks, videos, people, events] = await Promise.all([
     getCollection('works'),
     getCollection('texts'),
     getCollection('recordings'),
     getCollection('artworks'),
     getCollection('videos'),
     getCollection('people'),
+    getCollection('events'),
   ]);
   return {
     works,
@@ -30,6 +31,7 @@ async function loadCollections(): Promise<Collections> {
     artworks,
     videos,
     people,
+    events,
   };
 }
 

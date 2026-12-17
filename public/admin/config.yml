@@ -515,6 +515,74 @@ collections:
       - *rightsHolder
       - *license
 
+  - name: events
+    label: Cronología
+    label_singular: Hecho de la cronología
+    description: Lo que pasó con cada obra (recitales, publicación, prensa), en orden, con lo que el archivo guarda de cada hecho.
+    folder: src/content/events
+    extension: yml
+    format: yaml
+    create: true
+    identifier_field: title
+    slug:
+      template: '{{title}}'
+      editable: [create]
+    sortable_fields: [order, title]
+    fields:
+      - name: work
+        label: Obra
+        widget: relation
+        collection: works
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - {
+          name: order,
+          label: Orden en la cronología,
+          widget: number,
+          value_type: int,
+          hint: 'Los hechos se cuentan de menor a mayor.',
+        }
+      - name: when
+        label: Cuándo
+        widget: string
+        hint: 'Tan preciso como lo dice el archivo, por ejemplo «Antes de marzo de 1981».'
+      - { name: title, label: Título, widget: string }
+      - { name: text, label: Qué pasó, widget: text }
+      - { name: sources, label: Dónde lo dice el archivo, widget: text, required: false }
+      - { name: doubt, label: Por confirmar, widget: text, required: false }
+      - name: recordings
+        label: Grabaciones
+        widget: relation
+        collection: recordings
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - name: artworks
+        label: Imágenes
+        widget: relation
+        collection: artworks
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - name: videos
+        label: Videos
+        widget: relation
+        collection: videos
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - name: texts
+        label: Textos
+        widget: relation
+        collection: texts
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+
   - name: people
     label: Personas
     label_singular: Persona

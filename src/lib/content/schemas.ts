@@ -241,6 +241,29 @@ export const pageSchema = z.object({
 });
 export type Page = z.infer<typeof pageSchema>;
 
+/**
+ * An event in the chronology of a work (RF-88): what happened, when the archive says it did,
+ * where it says so, and the recordings, pictures, videos and texts it keeps of it.
+ */
+export const workEventSchema = z.object({
+  work: entryIdSchema,
+  /** Its place in the chronology: events are told in this order. */
+  order: z.number().int(),
+  /** When it happened, as precisely as the archive says (e.g. "Antes de marzo de 1981"). */
+  when: z.string().min(1),
+  title: z.string().min(1),
+  text: z.string().min(1),
+  /** Where the archive speaks of it. */
+  sources: z.string().optional(),
+  /** What is not sure about it; shown as such. */
+  doubt: z.string().optional(),
+  recordings: z.array(entryIdSchema).default([]),
+  artworks: z.array(entryIdSchema).default([]),
+  videos: z.array(entryIdSchema).default([]),
+  texts: z.array(entryIdSchema).default([]),
+});
+export type WorkEvent = z.infer<typeof workEventSchema>;
+
 /** An event of the biography's timeline (RF-33). */
 export const timelineEventSchema = z.object({
   date: archiveDateSchema,

@@ -1,0 +1,8 @@
+work: sys
+order: 1
+when: Antes de marzo de 1981
+title: Velada en casa de Marcelo
+text: Canta para unos amigos antes de estrenar en público.
+doubt: No se sabe el día.
+texts: [t-cordillera]
+videos: [video-prueba]

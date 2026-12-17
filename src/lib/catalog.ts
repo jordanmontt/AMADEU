@@ -14,6 +14,7 @@ import type {
   TextEntry,
   VideoEntry,
   WorkEntry,
+  WorkEventEntry,
 } from './content/collections';
 import { publishedCollections } from './content/publication';
 import { RECORDING_GROUPS, type RecordingGroupName, type Section } from './content/schemas';
@@ -36,6 +37,23 @@ export interface RecordingGroup {
   /** The collection's name, or `undefined` for recordings that belong to none. */
   readonly collection: RecordingGroupName | undefined;
   readonly recordings: readonly RecordingEntry[];
+}
+
+/** An event of a work's chronology with the published materials it speaks of (RF-88). */
+export interface ChronicleEvent {
+  readonly event: WorkEventEntry;
+  readonly recordings: readonly RecordingEntry[];
+  readonly artworks: readonly ArtworkEntry[];
+  readonly videos: readonly VideoEntry[];
+  readonly texts: readonly TextEntry[];
+}
+
+/** Picks the entries named by `ids` that are in `byId`, in the order of `ids`. */
+function entriesNamed<T>(ids: readonly string[], byId: ReadonlyMap<string, T>): T[] {
+  return ids.flatMap((id) => {
+    const entry = byId.get(id);
+    return entry === undefined ? [] : [entry];
+  });
 }
 
 /** A permanent link: `/id/<id>/` leads to `target`, the entry's current URL. */
@@ -96,6 +114,8 @@ export class Catalog {
   private readonly artworksById: Map<string, ArtworkEntry>;
   private readonly textsById: Map<string, TextEntry>;
   private readonly peopleById: Map<string, PersonEntry>;
+  private readonly recordingsById: Map<string, RecordingEntry>;
+  private readonly videosById: Map<string, VideoEntry>;
 
   /** Builds a catalog from already-published content. Prefer `Catalog.published()`. */
   constructor(content: Collections) {
@@ -104,6 +124,8 @@ export class Catalog {
     this.artworksById = indexById(content.artworks);
     this.textsById = indexById(content.texts);
     this.peopleById = indexById(content.people);
+    this.recordingsById = indexById(content.recordings);
+    this.videosById = indexById(content.videos);
   }
 
   /** The catalog of everything that may be published from `all`. */
@@ -124,6 +146,20 @@ export class Catalog {
   /** Works announced as "próximamente". */
   upcomingWorks(): WorkEntry[] {
     return this.works().filter((work) => work.data.status === 'upcoming');
+  }
+
+  /** The events of a work's chronology, in order, with their published materials (RF-88). */
+  chronicleOf(work: WorkEntry): ChronicleEvent[] {
+    return this.content.events
+      .filter((event) => event.data.work === work.id)
+      .sort((a, b) => a.data.order - b.data.order)
+      .map((event) => ({
+        event,
+        recordings: entriesNamed(event.data.recordings, this.recordingsById),
+        artworks: entriesNamed(event.data.artworks, this.artworksById),
+        videos: entriesNamed(event.data.videos, this.videosById),
+        texts: entriesNamed(event.data.texts, this.textsById),
+      }));
   }
 
   sectionsOf(work: WorkEntry): Section[] {

@@ -80,3 +80,4 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0071](0071-drawings-carry-their-archive-signature.md) | Drawings with verses carry their archive signature and keep its order | Accepted |
 | [0072](0072-scores-are-their-own-kind.md) | Scores are their own kind of image, shown apart from the drawings | Accepted |
 | [0073](0073-songbook-and-manuscript-pages-are-their-own-kind.md) | Songbook and manuscript pages are their own kind of image, oldest first | Accepted |
+| [0074](0074-a-work-has-a-chronology.md) | A work has a chronology: its events, in order, with what the archive keeps of each | Accepted |

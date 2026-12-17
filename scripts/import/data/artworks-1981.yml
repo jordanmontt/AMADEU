@@ -1,0 +1,202 @@
+# Posters, press cutting, recital plan and cover sketches of the presentation of Sangre y Sueño
+# in 1981 (RF-88), from the copy of the digital archive:
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-1981.yml
+- source: SYS-00 General/SYS-00-DOC-49.tif
+  id: afiche-recital-goethe-1981
+  title: Afiche del recital en el Goethe-Institut (1981)
+  kind: poster
+  technique: Afiche impreso
+  date: 1981-03-11
+  inscription: Goethe Institut. Marcelo Urioste. Bautismo de 14 nuevas composiciones. Miércoles 11 - Horas 19
+  texts: []
+  alt:
+    'Afiche en blanco y negro: un caballo negro dentro de un marco, el nombre de Marcelo Urioste y
+    «Bautismo de 14 nuevas composiciones. Miércoles 11, horas 19».'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-49.tif.'
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-00 General/SYS-00-DOC-51.tif
+  id: afiche-recital-casa-de-la-cultura-1981
+  title: Afiche del recital en la Casa de la Cultura (12 de mayo)
+  kind: poster
+  technique: Afiche impreso
+  date: 1981-05-12
+  inscription: Marcelo Urioste. Recital de canto y música. Casa de la Cultura, martes 12 de mayo, hs. 19
+  texts: []
+  alt: 'Afiche en blanco y negro: un caballo blanco encabritado bajo una luna, el nombre de Marcelo
+    Urioste y «Recital de canto y música, Casa de la Cultura, martes 12 de mayo, hs. 19».'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-51.tif. El afiche no dice el año: el 12 de mayo
+    fue martes en 1981.'
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-00 General/SYS-00-DOC-50.tif
+  id: afiche-recital-alianza-francesa-1981
+  title: Afiche del recital en la Alianza Francesa (1981)
+  kind: poster
+  technique: Afiche impreso
+  date: 1981-07-31
+  inscription: Alianza Francesa. Recital de canto y poesía. Marcelo Urioste. Viernes 31 de julio, hs. 19:00
+  texts: []
+  alt: 'Afiche en blanco y negro: un caballo blanco encabritado bajo una luna, «Recital de canto y
+    poesía», la firma de Marcelo Urioste y «viernes 31 de julio, hs. 19:00».'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-50.tif.'
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-00 General/SYS-00-DOC-48.tif
+  id: afiche-otro-recital-casa-de-la-cultura
+  title: Afiche de otro recital en la Casa de la Cultura (jueves 13)
+  kind: poster
+  technique: Afiche impreso
+  inscription: Marcelo Urioste. Recital. Casa de la Cultura. Jueves 13, Hs. 19
+  texts: []
+  alt: 'Afiche en blanco y negro: el nombre de Marcelo Urioste, un caballo blanco encabritado,
+    «recital» y «Casa de la Cultura, jueves 13, hs. 19».'
+  rights: cleared
+  notes:
+    'Original en el Archivo Digital: SYS-00-DOC-48.tif. El afiche solo dice «Jueves 13»; el 13 de
+    agosto de 1981 fue jueves.'
+  review:
+    'Fecha dudosa: el afiche no dice el mes ni el año. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-02 Paloma de luz/SYS-02-MAN-01.tif
+  id: nota-ultima-hora-1981
+  title: '«Marcelo Urioste: moderno trovador boliviano», Semana de Última Hora (1981)'
+  kind: document
+  technique: Recorte de prensa
+  date: 1981-03-13
+  texts: []
+  alt:
+    'Página 13 del suplemento Semana de Última Hora, La Paz, viernes 13 de marzo de 1981: fotos de
+    Marcelo cantando con la guitarra y las letras de «Paloma de luz», «Persistiré en tu amor»,
+    «Cordillera Real», «Hija mía», «Quiero decir que faltas» y «Canción serena para esposos
+    hechizados».'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-02-MAN-01.tif. Recorte plastificado, en la carpeta
+    «Anuncios y artículo plastificados» del disco.'
+  review: Descripción propuesta a ojo en diciembre de 2026; confirmar.
+- source: SYS-00 General/SYS-00-DOC-06.tif
+  id: plan-del-recital-06
+  title: 'Plan de un recital: programa del recital'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt: 'Programa del recital escrito a mano: catorce canciones en dos partes, de «Alcalde de la
+    Canción» a «La suerte está echada».'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-06.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-09.tif
+  id: plan-del-recital-09
+  title: 'Plan de un recital: pasos para preparar el recital'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt: 'Hoja escrita a mano con seis pasos numerados para preparar el recital: fijar las letras, las
+    voces, la percusión, el bajo, los vientos y el piano.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-09.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-03.tif
+  id: plan-del-recital-03
+  title: 'Plan de un recital: parte I: instrumentos y carácter de cada canción'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt:
+    'Hoja escrita a mano, «Parte I»: el título de cada canción en un óvalo, con los instrumentos y
+    el carácter que debe tener.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-03.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-02.tif
+  id: plan-del-recital-02
+  title: 'Plan de un recital: parte II: instrumentos y carácter de cada canción'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt:
+    'Hoja escrita a mano, «Parte II»: el título de cada canción en un óvalo, con los instrumentos y
+    el carácter que debe tener.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-02.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-11.tif
+  id: plan-del-recital-11
+  title: 'Plan de un recital: quién toca qué, canciones 1 a 6'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt: 'Cuadro escrito a mano con lo que toca cada músico en las canciones 1 a 6: Marcelo Urioste,
+    Juan Carlos Orihuela, Pablo Muñoz, Jaime Soruco, Juan Carlos Guerra, «Gato» y Nico Suárez.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-11.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-10.tif
+  id: plan-del-recital-10
+  title: 'Plan de un recital: quién toca qué, canciones 7 a 14'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt: Cuadro escrito a mano con lo que toca cada músico en las canciones 7 a 14.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-10.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-04.tif
+  id: plan-del-recital-04
+  title: 'Plan de un recital: cuadro de voces y cuerdas'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt: Cuadro escrito a mano que marca con cruces qué voces e instrumentos de cuerda van en cada
+    canción.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-04.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DOC-05.tif
+  id: plan-del-recital-05
+  title: 'Plan de un recital: cuadro de percusión y vientos'
+  kind: document
+  technique: Manuscrito
+  texts: []
+  alt: Cuadro escrito a mano que marca con cruces qué percusión y vientos van en cada canción, y
+    cuáles son solos o dúos.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-DOC-05.tif. En el cartapacio amarillo del disco.'
+  review: 'Sin fecha: probablemente de principios de 1981. Título y descripción propuestos a ojo en
+    diciembre de 2026; confirmar.'
+- source: SYS-00 General/SYS-00-DIB-01.tif
+  id: boceto-tapa-sangre-y-sueno
+  title: Boceto de la tapa de «Sangre y Sueño»
+  kind: drawing
+  technique: Tinta
+  texts: []
+  alt:
+    'Boceto a tinta de dos libros: «Sangre y Sueño», con un caballo en la tapa, y «Los caminos del
+    hombre».'
+  rights: cleared
+  notes:
+    'Original en el Archivo Digital: SYS-00-DIB-01.tif. En la carpeta «Dibujos Folder Amarillo 1»
+    del disco.'
+  review: Sin fecha. Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+- source: SYS-00 General/SYS-00-DIB-02.tif
+  id: bocetos-de-tres-tapas
+  title: Bocetos de tres tapas, una de «Sangre y Sueño»
+  kind: drawing
+  technique: Tinta
+  texts: []
+  alt: 'Bocetos a tinta de tres tapas: «Los relatos poéticos de Diego Calahumana», «Sangre y Sueño»
+    con un caballo, y una tercera cuyo título parece decir «El concepto de rebelión social en Pablo
+    Neruda»; arriba dice «cuando las campanas tienen sed de sed».'
+  rights: cleared
+  notes:
+    'Original en el Archivo Digital: SYS-00-DIB-02.tif. En la carpeta «Dibujos Folder Amarillo 1»
+    del disco.'
+  review: Sin fecha; el título de la tercera tapa es una lectura dudosa. Título y descripción
+    propuestos a ojo en diciembre de 2026; confirmar.

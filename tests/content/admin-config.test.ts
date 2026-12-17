@@ -17,6 +17,7 @@ import {
   textSchema,
   timelineEventSchema,
   videoSchema,
+  workEventSchema,
   workSchema,
 } from '../../src/lib/content/schemas';
 import { adminEditPath } from '../../src/lib/routes';
@@ -181,6 +182,7 @@ describe('admin panel configuration (RF-66)', () => {
     ['artworks', artworkSchema, ['image']],
     ['videos', videoSchema, []],
     ['people', personSchema, []],
+    ['events', workEventSchema, []],
   ] as const)('edits %s with exactly the fields of its schema', (name, schema, extra) => {
     expect(differences(schema, collection(name).fields ?? [], name, extra)).toEqual([]);
   });
@@ -208,13 +210,22 @@ describe('admin panel configuration (RF-66)', () => {
       artworks: 'src/content/artworks.yml',
       videos: 'src/content/videos.yml',
       people: 'src/content/people.yml',
+      events: 'src/content/events.yml',
     });
     expect(file('pages', 'marcelo').file).toBe('src/content/pages/marcelo.md');
     expect(file('pages', 'timeline').file).toBe('src/content/timeline.yml');
   });
 
   it('opens every entry the pending tasks link to (RF-72)', () => {
-    for (const name of ['works', 'texts', 'recordings', 'artworks', 'videos', 'people'] as const) {
+    for (const name of [
+      'works',
+      'texts',
+      'recordings',
+      'artworks',
+      'videos',
+      'people',
+      'events',
+    ] as const) {
       expect(adminEditPath(name, 'x')).toBe(
         `/admin/#/collections/${collection(name).name}/entries/x`,
       );

@@ -5,6 +5,7 @@ import {
   artworkPath,
   audioPath,
   artworksOfTextPath,
+  chroniclePath,
   currentSection,
   permalinkPath,
   sectionPath,
@@ -40,6 +41,12 @@ describe('routes', () => {
   it('leads from a song to the gallery of its drawings (RF-29)', () => {
     expect(artworksOfTextPath(aText('alcalde-de-la-cancion'))).toBe(
       '/galeria/?cancion=alcalde-de-la-cancion',
+    );
+  });
+
+  it('places the chronology of a work under the work (RF-88)', () => {
+    expect(chroniclePath(aWork('sys', { slug: 'sangre-y-sueno' }))).toBe(
+      '/sangre-y-sueno/cronologia/',
     );
   });
 

@@ -1,0 +1,9 @@
+work: sangre-y-sueno
+order: 13
+when: Jueves 13, a las 19:00 (¿agosto de 1981?)
+title: Otro recital en la Casa de la Cultura
+text: Un recital más en la Casa de la Cultura.
+sources: El afiche.
+doubt: El afiche solo dice «Jueves 13»; el 13 de agosto de 1981 fue jueves, pero el mes y el año no están escritos.
+artworks:
+  - afiche-otro-recital-casa-de-la-cultura
