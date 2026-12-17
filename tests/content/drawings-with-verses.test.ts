@@ -31,7 +31,7 @@ function artwork(id: string) {
 
 function drawingsOf(textId: string): string[] {
   return content.artworks
-    .filter((entry) => entry.data.texts.includes(textId))
+    .filter((entry) => entry.data.kind === 'drawing' && entry.data.texts.includes(textId))
     .map((entry) => entry.id);
 }
 

@@ -66,6 +66,7 @@ export const es = {
     criticalNotesHeading: 'Notas críticas',
     illustrationsHeading: 'Dibujos',
     scoresHeading: 'Partituras',
+    manuscriptsHeading: 'Cancioneros y manuscritos',
     /** The column with the whole poem, beside the drawings (RF-77). */
     versesHeading: 'Letra',
     /** The links at the top of a text page to each kind of material it has (RF-78). */
@@ -189,6 +190,7 @@ export const es = {
     painting: 'Pintura',
     photo: 'Fotografía',
     document: 'Documento',
+    manuscript: 'Cancionero o manuscrito',
     score: 'Partitura',
     poster: 'Afiche',
   },

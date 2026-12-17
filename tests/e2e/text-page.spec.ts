@@ -126,8 +126,8 @@ test.describe('drawings of a song', () => {
 
     await expect(page).toHaveURL('/galeria/?cancion=t-cordillera');
     await expect(page.getByLabel('Canción')).toHaveValue('t-cordillera');
-    // Its drawing and, since RF-84, its score.
-    await expect(page.getByRole('status')).toHaveText('2 imágenes');
+    // Its drawing and, since RF-84 and RF-86, its score and its songbook page.
+    await expect(page.getByRole('status')).toHaveText('3 imágenes');
   });
 });
 
@@ -178,6 +178,7 @@ test.describe('text page layout', () => {
       /Grabaciones\s*2/,
       /Dibujos\s*1/,
       /Partituras\s*1/,
+      /Cancioneros y manuscritos\s*1/,
       /Página original\s*1/,
     ]);
     await calls.filter({ hasText: 'Dibujos' }).click();
@@ -191,6 +192,18 @@ test.describe('text page layout', () => {
     const scores = page.getByRole('region', { name: 'Partituras' });
 
     await expect(scores.getByRole('img')).toHaveCount(1);
+    await expect(page.getByRole('region', { name: 'Dibujos' }).getByRole('img')).toHaveCount(1);
+  });
+
+  test('shows the songbook and manuscript pages in their own section (RF-86) @phone', async ({
+    page,
+  }) => {
+    await page.goto('/sangre-y-sueno/cordillera-real/');
+    const pages = page.getByRole('region', { name: 'Cancioneros y manuscritos' });
+
+    await expect(pages.getByRole('img', { name: /Cancionero/ })).toHaveCount(1);
+    // An approximate date reads as an interval, not as it is stored (1976/1979).
+    await expect(pages).toContainText('1976–1979');
     await expect(page.getByRole('region', { name: 'Dibujos' }).getByRole('img')).toHaveCount(1);
   });
 

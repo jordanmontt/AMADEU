@@ -75,6 +75,9 @@ function byDateThenTitle(
   return byDate(a, b) || byTitle(a, b);
 }
 
+/** Kinds of artwork a text page shows in sections of their own, not among its drawings. */
+const APART_FROM_DRAWINGS: ReadonlySet<string> = new Set(['score', 'manuscript']);
+
 /** Sorts after every source file, so artworks not traced to the archive come last. */
 const NOT_IN_THE_ARCHIVE = '￿';
 
@@ -295,7 +298,7 @@ export class Catalog {
    */
   illustrationsOf(text: TextEntry): ArtworkEntry[] {
     return this.inArchiveOrder(
-      this.artworksOf(text).filter((artwork) => artwork.data.kind !== 'score'),
+      this.artworksOf(text).filter((artwork) => !APART_FROM_DRAWINGS.has(artwork.data.kind)),
     );
   }
 
@@ -303,6 +306,16 @@ export class Catalog {
   scoresOf(text: TextEntry): ArtworkEntry[] {
     return this.inArchiveOrder(
       this.artworksOf(text).filter((artwork) => artwork.data.kind === 'score'),
+    );
+  }
+
+  /**
+   * The pages of the songbooks and manuscripts where a text was typed or written, oldest
+   * first (RF-86).
+   */
+  manuscriptsOf(text: TextEntry): ArtworkEntry[] {
+    return this.inArchiveOrder(
+      this.artworksOf(text).filter((artwork) => artwork.data.kind === 'manuscript'),
     );
   }
 

@@ -177,6 +177,8 @@ export const artworkKindSchema = z.enum([
   'poster',
   /** A page of a score (RF-84). */
   'score',
+  /** A page of a songbook or a manuscript where a poem was typed or written (RF-86). */
+  'manuscript',
 ]);
 
 export const artworkSchema = z.object({

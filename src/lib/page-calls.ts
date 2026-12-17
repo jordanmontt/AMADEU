@@ -9,6 +9,7 @@ export interface MaterialCounts {
   readonly recordings: number;
   readonly drawings: number;
   readonly scores: number;
+  readonly manuscripts: number;
   readonly facsimile: number;
 }
 
@@ -24,6 +25,7 @@ export function pageCalls(counts: MaterialCounts): PageCall[] {
     { anchor: 'grabaciones', label: es.text.recordingsHeading, count: counts.recordings },
     { anchor: 'dibujos', label: es.text.illustrationsHeading, count: counts.drawings },
     { anchor: 'partituras', label: es.text.scoresHeading, count: counts.scores },
+    { anchor: 'cancioneros', label: es.text.manuscriptsHeading, count: counts.manuscripts },
     { anchor: 'pagina-original', label: es.text.facsimileHeading, count: counts.facsimile },
   ];
   return calls.filter((call) => call.count > 0);

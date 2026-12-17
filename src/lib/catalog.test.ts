@@ -280,6 +280,29 @@ describe('Catalog', () => {
       expect(ids(withScores.illustrationsOf(song))).toEqual(['drawing']);
     });
 
+    it('keeps the songbook and manuscript pages of a text apart, oldest first (RF-86)', () => {
+      const withPages = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [song],
+          artworks: [
+            anArtwork('loose-sheet', { kind: 'manuscript', texts: ['alcalde'] }),
+            anArtwork('songbook-1981', { kind: 'manuscript', texts: ['alcalde'], date: '1981' }),
+            anArtwork('drawing', { texts: ['alcalde'] }),
+            anArtwork('notebook', { kind: 'manuscript', texts: ['alcalde'], date: '1978/1980' }),
+            anArtwork('score', { kind: 'score', texts: ['alcalde'] }),
+          ],
+        }),
+      );
+
+      expect(ids(withPages.manuscriptsOf(song))).toEqual([
+        'notebook',
+        'songbook-1981',
+        'loose-sheet',
+      ]);
+      expect(ids(withPages.illustrationsOf(song))).toEqual(['drawing']);
+    });
+
     it('shows each sheet followed by its panels, in the order of the archive (RF-79)', () => {
       const storyboard = Catalog.published(
         collections({
