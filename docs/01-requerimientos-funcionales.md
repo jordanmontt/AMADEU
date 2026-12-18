@@ -206,6 +206,8 @@ Inicio
   - La lista **se calcula a partir del propio contenido** cada vez que se publica: es la única fuente de verdad. No hay una lista aparte que mantener; una tarea desaparece sola cuando se corrige la pieza ([ADR 0046](adr/0046-pending-tasks-derived-from-content.md)).
   - Cada ficha tiene un campo **«Qué falta revisar»** para anotar dudas. Mientras tenga texto, la pieza aparece en la lista; al borrarlo, desaparece. Es distinto de las **notas**, que son información permanente de archivo.
   - La página no aparece en el sitio público ni en los buscadores.
+- **RF-74.** La página de pendientes dice **si el último cambio se publicó**, si se está publicando o si no se pudo publicar. Lo pidió el desarrollador el 11 de diciembre de 2026.
+- **RF-75.** Si un cambio guardado en el panel no se publica, **llega un correo** a una lista de direcciones. La lista puede tener varias y se cambia sin tocar el código ([ADR 0068](adr/0068-tell-people-when-a-change-is-not-published.md)).
 
 ## 10. Aplicación Android (futuro)
 

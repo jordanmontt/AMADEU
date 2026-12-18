@@ -139,3 +139,17 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=${{ vars.CLOUDFLARE_PAGES_PROJECT }} --branch=main
+
+  # A save from the panel failed: its GitHub App started the run, so GitHub tells nobody
+  # (RF-75, ADR 0068). A developer's own push needs no email: GitHub already sends one.
+  notice:
+    name: Email that the change was not published
+    needs: [checks, e2e, deploy]
+    if: >-
+      failure() && github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+      endsWith(github.actor, '[bot]')
+    uses: ./.github/workflows/publication-notice.yml
+    secrets:
+      MAIL_USER: ${{ secrets.MAIL_USER }}
+      MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+      MAIL_RECIPIENTS: ${{ secrets.MAIL_RECIPIENTS }}

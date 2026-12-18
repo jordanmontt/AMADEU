@@ -1,0 +1,38 @@
+---
+/**
+ * Whether the last change reached the site (RF-74, ADR 0068). Its behaviour lives in
+ * `publication-status.ts`.
+ */
+import { es } from '../../i18n/es';
+---
+
+<publication-status>
+  <p role="status">{es.publication.checking}</p>
+</publication-status>
+
+<script>
+  import './publication-status';
+</script>
+
+<style>
+  publication-status {
+    display: block;
+    margin: 0 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--ink-soft);
+  }
+  publication-status[data-state='published'] {
+    border-left-color: var(--frame);
+  }
+  publication-status[data-state='publishing'] {
+    border-left-color: var(--ochre);
+  }
+  publication-status[data-state='failed'] {
+    border-left-color: var(--flag);
+    font-weight: 700;
+  }
+  publication-status p {
+    margin: 0;
+  }
+</style>

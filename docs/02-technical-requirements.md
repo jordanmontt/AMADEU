@@ -254,7 +254,7 @@ Rules:
   4. E2E tests in Chromium, Firefox and WebKit against the fixture build.
   5. Only on `main`, and only if every previous step passed: deploy to Cloudflare Pages.
 
-  If any step fails, nothing is published and the previous site stays online (RF-71). Branch protection on `main` requires the pipeline to pass. The steps that need the Foundation's accounts are in [docs/deployment.md](deployment.md).
+  If any step fails, nothing is published and the previous site stays online (RF-71). `/admin/pendientes/` shows it, and a failed save from the panel is also emailed (RF-74, RF-75, [ADR 0068](adr/0068-tell-people-when-a-change-is-not-published.md)). Branch protection on `main` requires the pipeline to pass. The steps that need the Foundation's accounts are in [docs/deployment.md](deployment.md).
 
 ### 9.4 Environments
 
