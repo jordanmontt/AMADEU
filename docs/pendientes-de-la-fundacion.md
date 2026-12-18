@@ -1,6 +1,6 @@
 # Lo que falta hacer: Fundación Marcelo de Urioste
 
-Esta lista reúne lo que solo la Fundación puede hacer o decidir para que el archivo esté completo. Lo técnico (Cloudflare, el panel, la publicación, el dominio) lo hace Sebastián. Última revisión: 30 de noviembre de 2026.
+Esta lista reúne lo que solo la Fundación puede hacer o decidir para que el archivo esté completo. Lo técnico (Cloudflare, el panel, la publicación, el dominio) lo hace Sebastián. Última revisión: 11 de diciembre de 2026.
 
 La página **Pendientes** (`/admin/pendientes/`) muestra siempre la lista al día de lo que falta en cada pieza del archivo, con un enlace para abrirla en el panel.
 
@@ -15,7 +15,6 @@ Resuelto el 30 de noviembre: «Luna Andina» y «Lunita lunita» eran el mismo c
 
 1. **Las intervenciones de los recitales.** Para escuchar cada canción o intervención por separado (por ejemplo Julio de la Vega, Yolanda Bedregal, Armando Soriano Badani), una lista «minuto — título» por grabación.
 2. **Las dos lecturas de *Talismán de viento*.** ¿Es «Talismán de viento (lectura)» la misma grabación que la «Presentación de Talismán de viento (1986)»? Duran casi lo mismo (31:16 y 31:24).
-3. **Probar el audio en un iPhone**: que suene y que la bolita del reproductor se pueda mover.
 
 ## Escaneos que faltan
 

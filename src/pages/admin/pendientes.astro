@@ -7,6 +7,7 @@ import PageBand from '../../components/PageBand.astro';
 import PendingTaskList from '../../components/PendingTaskList.astro';
 import FilterBar from '../../components/filters/FilterBar.astro';
 import AdminNav from '../../components/admin/AdminNav.astro';
+import PublicationStatus from '../../components/admin/PublicationStatus.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { allContent } from '../../data/catalog';
 import { es } from '../../i18n/es';
@@ -39,6 +40,7 @@ const total = groups.reduce((sum, group) => sum + group.tasks.length, 0) + unuse
   <PageBand title={es.pendingTasks.title} />
   <div class="pending">
     <AdminNav />
+    <PublicationStatus />
     <p class="intro">{es.pendingTasks.intro}</p>
     <FilterBar facets={facets} view="pending" what={es.pendingTasks.filtersLabel} total={total} />
     <PendingTaskList groups={groups} />

@@ -1,0 +1,40 @@
+# Emails the people in the secret MAIL_RECIPIENTS that a change saved in the panel was not
+# published (RF-75, ADR 0068). CI calls it when that happens. Started by hand (Actions ›
+# Publication notice › Run workflow), it sends a test email instead.
+name: Publication notice
+
+on:
+  workflow_call:
+    secrets:
+      MAIL_USER:
+        required: false
+      MAIL_PASSWORD:
+        required: false
+      MAIL_RECIPIENTS:
+        required: false
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  email:
+    name: Send the email
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # Called by CI, the event is the push CI ran for.
+      - run: npx tsx scripts/notices/send.ts "$KIND"
+        env:
+          KIND: ${{ github.event_name == 'workflow_dispatch' && 'test' || 'failure' }}
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_RECIPIENTS: ${{ secrets.MAIL_RECIPIENTS }}
+          CHANGE: ${{ github.event.head_commit.message }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SITE_URL: ${{ vars.SITE_URL }}

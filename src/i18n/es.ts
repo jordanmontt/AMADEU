@@ -315,6 +315,16 @@ export const es = {
     },
     filtersLabel: 'los pendientes',
   },
+  /** Whether the last change reached the site (RF-74). */
+  publication: {
+    checking: 'Comprobando si el último cambio se publicó…',
+    publishing: () => 'Publicando el último cambio… Tarda unos minutos.',
+    published: (date: string) => `Publicado. El último cambio llegó al sitio el ${date}.`,
+    failed: (date: string) =>
+      `No se publicó el último cambio (${date}). El sitio sigue en línea con la versión anterior. ` +
+      'Avísale a Sebastián.',
+    unknown: 'No se pudo comprobar si el último cambio se publicó. Vuelve a abrir esta página.',
+  },
   /** Read-only helper pages of the admin panel (ADR 0059). */
   adminOverview: {
     navLabel: 'Ayuda del panel',

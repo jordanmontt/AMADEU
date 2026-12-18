@@ -75,6 +75,7 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0065](0065-fixed-recording-groups.md) | Recordings are listed in a fixed list of groups | Accepted |
 | [0066](0066-every-version-at-the-same-level.md) | A song shows every version at the same level | Accepted |
 | [0067](0067-keep-re-encoded-audio-between-builds.md) | Re-encoded audio is kept between builds | Accepted |
+| [0068](0068-tell-people-when-a-change-is-not-published.md) | Editors are told when a change is not published | Accepted |
 | [0069](0069-encuentros-is-its-own-text.md) | "Encuentros" is its own text, and text boxes are not text | Accepted |
 | [0070](0070-poem-beside-its-drawings.md) | A text page shows the whole poem beside its drawings | Accepted |
 | [0071](0071-drawings-carry-their-archive-signature.md) | Drawings with verses carry their archive signature and keep its order | Accepted |

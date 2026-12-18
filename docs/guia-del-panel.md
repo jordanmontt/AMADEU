@@ -38,7 +38,9 @@ En cada una, **Editar** abre la pieza en el panel.
 
 Cuando guardas, el cambio aparece en el sitio **en unos minutos (entre 5 y 10)**. No hay que aprobarlo.
 
-Antes de publicar, el sistema revisa que todo esté bien: fechas bien escritas, enlaces que apunten a piezas que existen, campos obligatorios llenos. Si algo está mal, **no se publica nada** y el sitio sigue como estaba. El error queda registrado para quien administra el sitio, y mientras no se arregle tampoco se publican los cambios que vengan después. Si tu cambio no aparece después de 15 minutos, avísale a Sebastián.
+Antes de publicar, el sistema revisa que todo esté bien: fechas bien escritas, enlaces que apunten a piezas que existen, campos obligatorios llenos. Si algo está mal, **no se publica nada** y el sitio sigue como estaba. Mientras no se arregle, tampoco se publican los cambios que vengan después.
+
+Para saber si tu cambio se publicó, abre **Pendientes** (`/admin/pendientes/`): lo dice arriba. Si dice «No se publicó», avísale a Sebastián. Además llega un correo a las personas encargadas.
 
 ## Agregar un texto
 
