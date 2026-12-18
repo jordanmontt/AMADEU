@@ -20,7 +20,7 @@ function signatureOf(artworkId: string): string | undefined {
 }
 
 describe('the chronology of the presentation of 1981 (RF-88)', () => {
-  it('tells the 16 events the archive speaks of, from the first evening to the presentation of 1996', () => {
+  it('tells the 18 events the archive speaks of, from the first evening to the presentation of 1996', () => {
     expect(events.map((entry) => entry.id)).toEqual([
       'velada-en-casa-de-marcelo',
       'plan-de-un-recital',
@@ -37,6 +37,8 @@ describe('the chronology of the presentation of 1981 (RF-88)', () => {
       'otro-recital-casa-de-la-cultura',
       'recitales-oruro-siglo-xx-catavi',
       'disco-de-1984',
+      'balada-del-te-quiero-amor',
+      'partituras-de-1996',
       'presentacion-de-1996',
     ]);
   });
@@ -73,5 +75,19 @@ describe('the chronology of the presentation of 1981 (RF-88)', () => {
       'SYS-02-MAN-01.tif',
     ]);
     expect(event('plan-de-un-recital')?.data.artworks).toHaveLength(8);
+  });
+
+  it('keeps the loose papers of the folder: the ballad of 1985 and the scores of 1996 with their cover', () => {
+    expect(event('balada-del-te-quiero-amor')?.data.artworks.map(signatureOf)).toEqual([
+      'SYS-00-MAN-01.tif',
+    ]);
+    expect(event('partituras-de-1996')?.data.artworks.map(signatureOf)).toEqual([
+      'SYS-00-MAN-02.tif',
+      'SYS-00-PAR-05.tif',
+      'SYS-00-PAR-01.tif',
+      'SYS-00-PAR-04.tif',
+      'SYS-00-PAR-02.tif',
+      'SYS-00-PAR-03.tif',
+    ]);
   });
 });

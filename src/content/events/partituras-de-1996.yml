@@ -1,0 +1,17 @@
+work: sangre-y-sueno
+order: 17
+when: '1996'
+title: Las partituras en limpio
+text: >-
+  Marcelo pasa en limpio las partituras de sus canciones, con las páginas numeradas. La carpeta
+  lleva una portada escrita a mano, «Washington DC, USA 1996». Trae también canciones que no están
+  en el libro: «Sed de amanecer», «Aquel niño no sabía», «Paisaje de Vincent van Gogh» y «Examen de
+  ciencias sociales». Las demás partituras están en la página de cada poema.
+sources: La carpeta de partituras originales.
+artworks:
+  - partituras-1996-portada
+  - partitura-sed-de-amanecer
+  - partitura-aquel-nino-no-sabia
+  - partitura-paisaje-de-vincent-van-gogh
+  - partitura-examen-de-ciencias-sociales-1
+  - partitura-examen-de-ciencias-sociales-2

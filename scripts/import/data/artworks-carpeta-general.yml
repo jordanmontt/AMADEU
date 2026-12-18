@@ -1,0 +1,79 @@
+# Loose papers of the general folder of Sangre y Sueño (SYS-00) that belong to no poem: a ballad
+# written in 1985 and the cover and five pages of the clean scores of 1996, of songs that are not in
+# the book. They go in the chronology (RF-88). From the copy of the digital archive:
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-carpeta-general.yml
+- source: SYS-00 General/SYS-00-MAN-01.tif
+  id: manuscrito-balada-del-te-quiero-amor
+  title: Balada del «te quiero, amor» para violines y vientos
+  kind: manuscript
+  technique: Manuscrito
+  date: 1985-01
+  inscription: Balada del «te quiero, amor» para violines y vientos
+  texts: []
+  alt: 'Hoja manuscrita con la letra de la «Balada del "te quiero, amor"», sujeta con cinta
+    adhesiva vieja, fechada en enero de 1985 y firmada.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-MAN-01.tif. La canción no está en el libro.'
+- source: SYS-00 General/SYS-00-MAN-02.tif
+  id: partituras-1996-portada
+  title: Portada de las partituras de «Sangre y Sueño» (1996)
+  kind: manuscript
+  technique: Manuscrito
+  date: '1996'
+  inscription: Sangre y Sueño. Marcelo de Urioste, Ph. D. Washington DC, USA 1996
+  texts: []
+  alt: 'Portada escrita a mano sobre papel pautado: «Sangre y Sueño. Marcelo de Urioste, Ph. D.
+    Washington DC, USA 1996».'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-MAN-02.tif.'
+- source: SYS-00 General/SYS-00-PAR-05.tif
+  id: partitura-sed-de-amanecer
+  title: Partitura de «Sed de amanecer»
+  kind: score
+  date: '1996'
+  texts: []
+  alt:
+    'Partitura de «Sed de amanecer», página 070: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-PAR-05.tif. La canción no está en el libro.'
+- source: SYS-00 General/SYS-00-PAR-01.tif
+  id: partitura-aquel-nino-no-sabia
+  title: Partitura de «Aquel niño no sabía»
+  kind: score
+  date: '1996'
+  texts: []
+  alt: 'Partitura de «Aquel niño no sabía», página 071: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-PAR-01.tif. La canción no está en el libro.'
+- source: SYS-00 General/SYS-00-PAR-04.tif
+  id: partitura-paisaje-de-vincent-van-gogh
+  title: Partitura de «Paisaje de Vincent van Gogh»
+  kind: score
+  date: '1996'
+  texts: []
+  alt: 'Partitura de «Paisaje de Vincent van Gogh», página 072: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-PAR-04.tif. La canción no está en el libro.'
+- source: SYS-00 General/SYS-00-PAR-02.tif
+  id: partitura-examen-de-ciencias-sociales-1
+  title: Partitura de «Examen de ciencias sociales», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts: []
+  alt: 'Partitura de «Examen de ciencias sociales», página 075: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-PAR-02.tif. La canción no está en el libro.'
+- source: SYS-00 General/SYS-00-PAR-03.tif
+  id: partitura-examen-de-ciencias-sociales-2
+  title: Partitura de «Examen de ciencias sociales», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts: []
+  alt: 'Partitura de «Examen de ciencias sociales», segunda hoja: el final de la melodía, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-00-PAR-03.tif. La canción no está en el libro.'
