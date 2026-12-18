@@ -18,6 +18,15 @@ function words(text: string): string {
     .trim();
 }
 
+/** A technique without the paper it is on and with its materials in any order. */
+function techniqueKey(technique: string): string {
+  return technique
+    .replace(/ sobre papel$/, '')
+    .split(/,? y /)
+    .sort()
+    .join(' y ');
+}
+
 /** Every run of five words, or the whole quote if it is shorter. */
 function fiveWordRuns(quote: string): string[] {
   const list = quote.split(' ');
@@ -69,6 +78,21 @@ describe('the gallery outside Sangre y Sueño (RF-89)', () => {
 
     expect(notebook.length).toBeGreaterThan(70);
     expect(unfounded.map((artwork) => artwork.id)).toEqual([]);
+  });
+
+  it('names each technique once, so the filter does not split it in two', () => {
+    const names = new Map<string, Set<string>>();
+    for (const artwork of content.artworks) {
+      const technique = artwork.data.technique;
+      if (technique === undefined) {
+        continue;
+      }
+      const key = techniqueKey(technique);
+      names.set(key, (names.get(key) ?? new Set()).add(technique));
+    }
+    const split = [...names.values()].filter((set) => set.size > 1).map((set) => [...set].sort());
+
+    expect(split).toEqual([]);
   });
 
   it('leaves out the folder with drawings by Camila', () => {

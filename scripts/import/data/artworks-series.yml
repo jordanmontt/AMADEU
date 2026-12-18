@@ -749,7 +749,7 @@
   id: caballos-carpeta-verde-1
   title: Caballos de la carpeta verde 1
   kind: drawing
-  technique: Tinta y lápiz
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -762,7 +762,7 @@
   id: caballos-carpeta-verde-2
   title: Caballos de la carpeta verde 2
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -775,7 +775,7 @@
   id: caballos-carpeta-verde-3
   title: Caballos de la carpeta verde 3
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -788,7 +788,7 @@
   id: caballos-carpeta-verde-4
   title: Caballos de la carpeta verde 4
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -801,7 +801,7 @@
   id: caballos-carpeta-verde-5
   title: Caballos de la carpeta verde 5
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -815,7 +815,7 @@
   id: caballos-carpeta-verde-6
   title: Caballos de la carpeta verde 6
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -828,7 +828,7 @@
   id: caballos-carpeta-verde-7
   title: Caballos de la carpeta verde 7
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -842,7 +842,7 @@
   id: caballos-carpeta-verde-8
   title: Caballos de la carpeta verde 8
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -856,7 +856,7 @@
   id: caballos-carpeta-verde-9
   title: Caballos de la carpeta verde 9
   kind: drawing
-  technique: Lápiz y tinta
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -869,7 +869,7 @@
   id: caballos-carpeta-verde-10
   title: Caballos de la carpeta verde 10
   kind: drawing
-  technique: Lápiz y tinta
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -882,7 +882,7 @@
   id: caballos-carpeta-verde-11
   title: Caballos de la carpeta verde 11
   kind: drawing
-  technique: Lápiz y tinta
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -895,7 +895,7 @@
   id: caballos-carpeta-verde-12
   title: Caballos de la carpeta verde 12
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -909,7 +909,7 @@
   id: caballos-carpeta-verde-13
   title: Caballos de la carpeta verde 13
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -923,7 +923,7 @@
   id: caballos-carpeta-verde-14
   title: Caballos de la carpeta verde 14
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -936,7 +936,7 @@
   id: caballos-carpeta-verde-15
   title: Caballos de la carpeta verde 15
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -949,7 +949,7 @@
   id: caballos-carpeta-verde-16
   title: Caballos de la carpeta verde 16
   kind: drawing
-  technique: Tinta y lápiz
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -963,7 +963,7 @@
   id: caballos-carpeta-verde-17
   title: Caballos de la carpeta verde 17
   kind: drawing
-  technique: Tinta y lápiz
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   date: '1993'
@@ -1074,7 +1074,7 @@
   id: caballos-enmarcados-ii-7
   title: Caballos enmarcados II, 7
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -1086,7 +1086,7 @@
   id: caballos-enmarcados-ii-8
   title: Caballos enmarcados II, 8
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -1619,7 +1619,7 @@
   id: caballos-de-la-libertad-1
   title: Los caballos de la libertad 1
   kind: drawing
-  technique: Lápiz y tinta
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -1634,7 +1634,7 @@
   id: caballos-de-la-libertad-2
   title: Los caballos de la libertad 2
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1674,7 +1674,7 @@
   id: caballos-de-la-libertad-5
   title: Los caballos de la libertad 5
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1700,7 +1700,7 @@
   id: caballos-de-la-libertad-7
   title: Los caballos de la libertad 7
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1713,7 +1713,7 @@
   id: caballos-de-la-libertad-8
   title: Los caballos de la libertad 8
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1726,7 +1726,7 @@
   id: caballos-de-la-libertad-9
   title: Los caballos de la libertad 9
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1739,7 +1739,7 @@
   id: caballos-de-la-libertad-10
   title: Los caballos de la libertad 10
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1752,7 +1752,7 @@
   id: caballos-de-la-libertad-11
   title: Los caballos de la libertad 11
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1779,7 +1779,7 @@
   id: caballos-de-la-libertad-13
   title: Los caballos de la libertad 13
   kind: drawing
-  technique: Lápiz y tinta
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1846,7 +1846,7 @@
   id: caballos-de-la-libertad-18
   title: Los caballos de la libertad 18
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1872,7 +1872,7 @@
   id: caballos-de-la-libertad-20
   title: Los caballos de la libertad 20
   kind: drawing
-  technique: Tinta y lápiz
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1885,7 +1885,7 @@
   id: caballos-de-la-libertad-21
   title: Los caballos de la libertad 21
   kind: drawing
-  technique: Lápiz y tinta
+  technique: Tinta y lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1898,7 +1898,7 @@
   id: caballos-de-la-libertad-22
   title: Los caballos de la libertad 22
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -1976,7 +1976,7 @@
   id: caballos-de-la-libertad-28
   title: Los caballos de la libertad 28
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2223,7 +2223,7 @@
   id: caballos-de-la-libertad-46
   title: Los caballos de la libertad 46
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2236,7 +2236,7 @@
   id: caballos-de-la-libertad-47
   title: Los caballos de la libertad 47
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2249,7 +2249,7 @@
   id: caballos-de-la-libertad-48
   title: Los caballos de la libertad 48
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2262,7 +2262,7 @@
   id: caballos-de-la-libertad-49
   title: Los caballos de la libertad 49
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2327,7 +2327,7 @@
   id: caballos-de-la-libertad-54
   title: Los caballos de la libertad 54
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2340,7 +2340,7 @@
   id: caballos-de-la-libertad-55
   title: Los caballos de la libertad 55
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2485,7 +2485,7 @@
   id: caballos-de-la-libertad-66
   title: Los caballos de la libertad 66
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2511,7 +2511,7 @@
   id: caballos-de-la-libertad-68
   title: Los caballos de la libertad 68
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2524,7 +2524,7 @@
   id: caballos-de-la-libertad-69
   title: Los caballos de la libertad 69
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2537,7 +2537,7 @@
   id: caballos-de-la-libertad-70
   title: Los caballos de la libertad 70
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2550,7 +2550,7 @@
   id: caballos-de-la-libertad-71
   title: Los caballos de la libertad 71
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2652,7 +2652,7 @@
   id: borradores-de-caballos-3
   title: Borradores de caballos 3
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2664,7 +2664,7 @@
   id: borradores-de-caballos-4
   title: Borradores de caballos 4
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   date: '1996'
@@ -2678,7 +2678,7 @@
   id: borradores-de-caballos-5
   title: Borradores de caballos 5
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2690,7 +2690,7 @@
   id: borradores-de-caballos-6
   title: Borradores de caballos 6
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2702,7 +2702,7 @@
   id: borradores-de-caballos-7
   title: Borradores de caballos 7
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2713,7 +2713,7 @@
   id: caballos-originales-1
   title: Caballos originales 1
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -2724,7 +2724,7 @@
   id: caballos-originales-2
   title: Caballos originales 2
   kind: drawing
-  technique: Tinta
+  technique: Tinta sobre papel
   series: Caballos
   keepPath: true
   texts: []
@@ -4097,7 +4097,7 @@
   id: cuaderno-de-arte-13
   title: Soy el cacique de esta vasta soledad
   kind: drawing
-  technique: Lápiz y tinta sobre papel
+  technique: Tinta y lápiz sobre papel
   series: Dibujos para Sylvia
   keepPath: true
   inscription: Soy el cacique de esta vasta soledad
@@ -4236,7 +4236,7 @@
   id: cuaderno-de-arte-22
   title: Sylvia y los caballos
   kind: drawing
-  technique: Lápiz y tinta sobre papel
+  technique: Tinta y lápiz sobre papel
   series: Dibujos para Sylvia
   keepPath: true
   inscription: Sylvia y los caballos
@@ -4671,7 +4671,7 @@
   id: cuaderno-de-arte-50
   title: Dos barcos blancos se alejan del puerto de tu tristeza
   kind: drawing
-  technique: Lápiz y tinta sobre papel
+  technique: Tinta y lápiz sobre papel
   series: Dibujos para Sylvia
   keepPath: true
   inscription: Dos barcos blancos se alejan del puerto de tu tristeza...
@@ -5045,7 +5045,7 @@
   id: cuaderno-de-arte-73
   title: Todo puede la vida, y sin embargo no puede hacer que los que no aman vivan
   kind: drawing
-  technique: Lápiz y tinta sobre papel
+  technique: Tinta y lápiz sobre papel
   series: Dibujos para Sylvia
   keepPath: true
   inscription:
@@ -6036,7 +6036,7 @@
   id: animales-2
   title: Animales 2
   kind: drawing
-  technique: Acuarela sobre papel
+  technique: Acuarela
   series: Animales y otros dibujos
   keepPath: true
   texts: []
@@ -6047,7 +6047,7 @@
   id: animales-3
   title: Animales 3
   kind: drawing
-  technique: Técnica mixta sobre papel
+  technique: Técnica mixta
   series: Animales y otros dibujos
   keepPath: true
   texts: []
@@ -6105,7 +6105,7 @@
   id: animales-8
   title: Animales 8
   kind: drawing
-  technique: Lápiz y tinta sobre papel
+  technique: Tinta y lápiz sobre papel
   series: Animales y otros dibujos
   keepPath: true
   texts: []
@@ -6141,7 +6141,7 @@
   id: dibujos-a-color-2
   title: Dibujos a color 2
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Dibujos a color
   keepPath: true
   date: '1996'
@@ -6165,7 +6165,7 @@
   id: dibujos-a-color-4
   title: Dibujos a color 4
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6176,7 +6176,7 @@
   id: dibujos-a-color-5
   title: Dibujos a color 5
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6187,7 +6187,7 @@
   id: dibujos-a-color-6
   title: Dibujos a color 6
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6198,7 +6198,7 @@
   id: dibujos-a-color-7
   title: Dibujos a color 7
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6209,7 +6209,7 @@
   id: dibujos-a-color-8
   title: Dibujos a color 8
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6220,7 +6220,7 @@
   id: dibujos-a-color-9
   title: Dibujos a color 9
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6231,7 +6231,7 @@
   id: dibujos-a-color-10
   title: Dibujos a color 10
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6242,7 +6242,7 @@
   id: dibujos-a-color-11
   title: Dibujos a color 11
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6253,7 +6253,7 @@
   id: dibujos-a-color-12
   title: Dibujos a color 12
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6264,7 +6264,7 @@
   id: dibujos-a-color-13
   title: Dibujos a color 13
   kind: drawing
-  technique: Lápiz
+  technique: Lápiz sobre papel
   series: Dibujos a color
   keepPath: true
   texts: []
@@ -6415,7 +6415,7 @@
   id: talisman-de-viento-1
   title: Talismán de viento 1
   kind: drawing
-  technique: Lápiz y tinta sobre papel
+  technique: Tinta y lápiz sobre papel
   series: Talismán de viento
   keepPath: true
   texts: []
@@ -6439,7 +6439,7 @@
   id: prueba-de-color-1
   title: Prueba de color 1
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Pruebas de color
   keepPath: true
   texts: []
@@ -6450,7 +6450,7 @@
   id: prueba-de-color-2
   title: Prueba de color 2
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Pruebas de color
   keepPath: true
   texts: []
@@ -6461,7 +6461,7 @@
   id: prueba-de-color-3
   title: Prueba de color 3
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Pruebas de color
   keepPath: true
   texts: []
@@ -6472,7 +6472,7 @@
   id: prueba-de-color-4
   title: Prueba de color 4
   kind: drawing
-  technique: Lápices de color
+  technique: Lápices de color sobre papel
   series: Pruebas de color
   keepPath: true
   texts: []
