@@ -23,3 +23,11 @@ To update, change the version of `@sveltia/cms-additions` in `package.json` afte
 3. In **Administration › Domains**, keep only the site's exact host names, never a wildcard on `*.pages.dev`.
 4. Add each editor in **Administration › Users › Add User**: username, name, role **editor**, no GitHub username. The panel shows a temporary password once; give it to the person, who chooses their own at first sign-in.
 5. Protect `main` on GitHub with a ruleset that blocks force pushes and deletions, with the app not on the bypass list.
+
+## Change the admin secret
+
+Have the current secret at hand before starting: it also locks the Worker's encryption key. After the secret changes, nobody can sign in until the key is unlocked with the previous one (`rewrapDataKey` in `@sveltia/cms-additions`). Without the previous secret the key must be replaced, which deletes everything encrypted with it, including the GitHub App's private key.
+
+1. Set the new one: `npx wrangler secret put ADMIN_SECRET`, at least 32 characters, saved in the password manager beside the old one.
+2. Open the panel, choose **Usar la clave secreta de administración** with the new secret, and give the previous one when it asks for it.
+3. Sign in with a username and password to check that it works, and only then forget the old secret.
