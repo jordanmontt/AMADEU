@@ -17,6 +17,8 @@ notes: |-
   [^4]: En las futuras ediciones cambia a “Mi júbilo salvaje se llenó de chihuancos, / de viento, de ciruelos, de pino y manantial”
 
   [^5]: En las futuras ediciones acaba con punto final.
+facsimile:
+  - libro-1981-paginas-8-y-9
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

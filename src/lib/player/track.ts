@@ -42,6 +42,20 @@ export class InvalidTracksError extends Error {
 }
 
 /** Reads the tracks a page wrote with `JSON.stringify`; throws `InvalidTracksError` otherwise. */
+/**
+ * What a player button hands over (see PlayerButton.astro): the tracks it reads, all of them
+ * from `start`, or with `only` just the one at `start`.
+ */
+export function handedTracks(
+  listed: readonly Track[],
+  start: number,
+  only: boolean,
+): { tracks: Track[]; start: number } {
+  return only
+    ? { tracks: listed.slice(start, start + 1), start: 0 }
+    : { tracks: [...listed], start };
+}
+
 export function parseTracks(json: string): Track[] {
   let value: unknown;
   try {

@@ -11,6 +11,8 @@ notes: |-
   [^1]: En las futuras ediciones “En nombre del amor”
 
   [^2]: “Buscamos inventar entre balazos / mujer, trabajo y amigos.”
+facsimile:
+  - libro-1981-paginas-42-y-43
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"
@@ -56,5 +58,4 @@ La vida crece
 en el coraje de mirarla frente a frente
 y en nombre del amor ya está echada nuestra suerte.
 
-y en nombre del amor ya está echada nuestra suerte.265
-265
+y en nombre del amor ya está echada nuestra suerte.

@@ -18,6 +18,9 @@ this folder via `CONTENT_DIR`). It covers:
   while it sounds, and of 2 s (`alcalde.mp3`) to see it move on to the next track;
 - a video without YouTube id and one with an (invented) YouTube id;
 - a biography page and a two-event timeline listed out of order;
+- a gallery series (`caballos`) with one drawing (`caballo-prueba`);
+- a chronology of the work with two events listed out of order, one doubtful, with a
+  recording, a picture, a text and a video;
 - permanent links.
 
 Change it only together with the tests that rely on it.

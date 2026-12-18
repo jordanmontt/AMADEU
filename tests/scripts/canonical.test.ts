@@ -99,6 +99,55 @@ describe('splitDocx', () => {
   });
 });
 
+describe('Word layout that is not part of the text (RF-76)', () => {
+  /** A page number in a floating text box, written twice as Word does (shape and VML fallback). */
+  const pageNumberBox = (page: string): string => {
+    const box = `<w:txbxContent><w:p><w:r><w:t>${page}</w:t></w:r></w:p></w:txbxContent>`;
+    return (
+      '<w:r><mc:AlternateContent><mc:Choice Requires="wps"><w:drawing><wps:txbx>' +
+      box +
+      '</wps:txbx></w:drawing></mc:Choice><mc:Fallback><w:pict><v:textbox>' +
+      box +
+      '</v:textbox></w:pict></mc:Fallback></mc:AlternateContent></w:r>'
+    );
+  };
+  const boxed = (verse: string, page: string): string =>
+    `<w:p>${pageNumberBox(page)}<w:r><w:t>${verse}</w:t></w:r></w:p>`;
+  const bold = (title: string, note: number): string =>
+    `<w:p><w:r><w:rPr><w:b/></w:rPr><w:t>${title}</w:t></w:r><w:r><w:footnoteReference w:id="${String(note)}"/></w:r></w:p>`;
+  const document = `<w:document><w:body>${[
+    paragraph(['Sangre y sueño 1981'], { style: 'Ttulo1' }),
+    paragraph(['Nuestra Señora de La Paz'], { style: 'Ttulo2' }),
+    boxed('Hoy vi dos aparapitas', '280'),
+    paragraph(['trepando tus cuestas']),
+    paragraph([]),
+    bold('Encuentros', 10),
+    paragraph(['Por la ciudad ardiente']),
+  ].join('')}</w:body></w:document>`;
+  const footnotes =
+    '<w:footnotes><w:footnote w:id="10"><w:p><w:r><w:t>Manos del alba.</w:t></w:r></w:p></w:footnote></w:footnotes>';
+  const part = (titles: ReadonlySet<string>): readonly CanonicalText[] =>
+    splitDocx(docxParagraphs(document, styleNames(STYLES)), docxFootnotes(footnotes), titles).get(
+      'Sangre y sueño 1981',
+    ) ?? [];
+
+  it('leaves out text boxes, such as the page numbers of the printed book', () => {
+    const verses = part(new Set()).flatMap((text) => text.stanzas.flat());
+
+    expect(verses).toContain('Hoy vi dos aparapitas');
+    expect(verses.filter((verse) => /^\d+$/.test(verse.trim()))).toEqual([]);
+  });
+
+  it('starts a text at a title the document sets in bold instead of as a heading', () => {
+    const texts = part(new Set(['Encuentros']));
+
+    expect(texts.map((text) => text.title)).toEqual(['Nuestra Señora de La Paz', 'Encuentros']);
+    expect(texts[1]?.headerCalls).toEqual([10]);
+    expect(texts[1]?.stanzas).toEqual([['Por la ciudad ardiente']]);
+    expect(texts[0]?.stanzas).toEqual([['Hoy vi dos aparapitas', 'trepando tus cuestas']]);
+  });
+});
+
 describe('isInVerses', () => {
   const text = (verses: string[]): CanonicalText => ({
     title: 'T',

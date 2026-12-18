@@ -9,7 +9,8 @@
  *   stanzas;
  * - paragraphs right after the title that are aligned right or centred, or in parentheses,
  *   are a dedication or an epigraph;
- * - notes are Word footnotes, numbered in order; a call is written here as `[^n]`.
+ * - notes are Word footnotes, numbered in order; a call is written here as `[^n]`;
+ * - text boxes (the printed book's page numbers) are page layout, not text.
  *
  * Word's XML is read with regular expressions: the import only needs paragraphs, their style
  * and alignment, text, line breaks and footnote references, and fails loudly (the manifest
@@ -94,12 +95,18 @@ export function styleNames(stylesXml: string): Map<string, string> {
   );
 }
 
-/** The paragraphs of `word/document.xml`, in order. */
+/**
+ * A floating text box, such as a page number. Its paragraphs sit inside the paragraph that
+ * anchors it, so they are removed before the paragraphs are split.
+ */
+const TEXT_BOX = /<w:txbxContent>[\s\S]*?<\/w:txbxContent>/g;
+
+/** The paragraphs of `word/document.xml`, in order, without text boxes. */
 export function docxParagraphs(
   documentXml: string,
   styles: ReadonlyMap<string, string>,
 ): DocxParagraph[] {
-  const body = documentXml.slice(documentXml.indexOf('<w:body>'));
+  const body = documentXml.slice(documentXml.indexOf('<w:body>')).replace(TEXT_BOX, '');
   return [...body.matchAll(/<w:p\b[^>]*?(?:\/>|>([\s\S]*?)<\/w:p>)/g)].map(([, xml = '']) => {
     const properties = /<w:pPr>([\s\S]*?)<\/w:pPr>/.exec(xml)?.[1] ?? '';
     const styleId = /<w:pStyle w:val="([^"]+)"/.exec(properties)?.[1] ?? '';
@@ -141,11 +148,14 @@ interface Draft {
 
 /**
  * Splits the paragraphs into the book's parts ("heading 1") and texts ("heading 2"). Other
- * headings, such as the table of contents, end the current text.
+ * headings, such as the table of contents, end the current text. `plainTitles` are titles the
+ * document sets as ordinary paragraphs (in bold) instead of as "heading 2"; they start a text
+ * too.
  */
 export function splitDocx(
   paragraphs: readonly DocxParagraph[],
   notes: ReadonlyMap<number, string>,
+  plainTitles: ReadonlySet<string> = new Set(),
 ): CanonicalBook {
   const parts = new Map<string, Draft[]>();
   let part: Draft[] | undefined;
@@ -158,7 +168,7 @@ export function splitDocx(
       draft = undefined;
       continue;
     }
-    if (paragraph.style === 'heading 2') {
+    if (paragraph.style === 'heading 2' || plainTitles.has(withoutCalls(text))) {
       draft = {
         title: withoutCalls(text),
         headerCalls: callsIn(text),

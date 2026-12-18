@@ -5,6 +5,8 @@ section: cancionero-1981
 order: 180
 kind: song
 notes: "[^1]: Este poema no se encuentra en las futuras ediciones ni tampoco tiene música, únicamente partituras."
+facsimile:
+  - libro-1981-paginas-20-y-21
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

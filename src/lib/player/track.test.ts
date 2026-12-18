@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { aRecording } from '../../../tests/support/builders';
-import { InvalidTracksError, parseTracks, recordingTrack, type Track } from './track';
+import { InvalidTracksError, handedTracks, parseTracks, recordingTrack, type Track } from './track';
 
 describe('recordingTrack', () => {
   it('describes a recording for the player, with the page of its lyrics', () => {
@@ -26,6 +26,20 @@ describe('recordingTrack', () => {
 
     expect(track).not.toHaveProperty('collection');
     expect(track).not.toHaveProperty('href');
+  });
+});
+
+describe('handedTracks', () => {
+  const listed = ['a', 'b', 'c'].map((id) => recordingTrack(aRecording(id)));
+
+  it('hands a whole list on from the chosen track, or just that track (RF-48, RF-54)', () => {
+    const ids = ({ tracks, start }: { tracks: Track[]; start: number }) => ({
+      ids: tracks.map((track) => track.id),
+      start,
+    });
+
+    expect(ids(handedTracks(listed, 1, false))).toEqual({ ids: ['a', 'b', 'c'], start: 1 });
+    expect(ids(handedTracks(listed, 1, true))).toEqual({ ids: ['b'], start: 0 });
   });
 });
 

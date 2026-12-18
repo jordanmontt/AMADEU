@@ -13,9 +13,11 @@ import {
   pageSchema,
   personSchema,
   recordingSchema,
+  seriesSchema,
   textSchema,
   timelineEventSchema,
   videoSchema,
+  workEventSchema,
   workSchema,
 } from './lib/content/schemas';
 import { contentDir } from './content-dir';
@@ -45,6 +47,8 @@ export const collections = {
   }),
   videos: defineCollection({ loader: yamlFolder('videos'), schema: videoSchema }),
   people: defineCollection({ loader: yamlFolder('people'), schema: personSchema }),
+  events: defineCollection({ loader: yamlFolder('events'), schema: workEventSchema }),
+  series: defineCollection({ loader: yamlFolder('series'), schema: seriesSchema }),
   pages: defineCollection({
     loader: glob({ pattern: '*.md', base: `${contentDir}/pages`, generateId: fileNameId }),
     schema: pageSchema,

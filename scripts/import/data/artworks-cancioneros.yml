@@ -1,0 +1,1560 @@
+# Pages of the songbooks and manuscripts where the poems of Sangre y Sueño were typed or written
+# (RF-86), from the copy of the digital archive:
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-cancioneros.yml
+- source: SYS-01 Poética/SYS-01-CAN-01.tif
+  id: cancionero-sys-01-can-01
+  kind: manuscript
+  title: «Poética» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Poética».
+  texts:
+    - poetica
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-01-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/9Poetica.tif.'
+- source: SYS-01 Poética/SYS-01-MAN-01.tif
+  id: manuscrito-sys-01-man-01
+  kind: manuscript
+  title: «Poética» en «Fuego desvelado», con el título «Arte poética»
+  technique: Mecanografiado
+  date: '1995'
+  alt:
+    Página mecanografiada del libro «Fuego desvelado» (Washington, 1995) con «Poética», que allí se
+    titula «Arte poética».
+  texts:
+    - poetica
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-01-MAN-01.tif. En el disco: Poesia/El Regocijo de
+    Vivir/37.tif.'
+- source: SYS-02 Paloma de luz/SYS-02-CAN-01.tif
+  id: cancionero-sys-02-can-01
+  kind: manuscript
+  title: «Paloma de luz» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «Paloma de luz».
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-02-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/11La cuna del canto.tif.'
+- source: SYS-02 Paloma de luz/SYS-02-CAN-02.tif
+  id: cancionero-sys-02-can-02
+  kind: manuscript
+  title: «Paloma de luz» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Paloma de luz».
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-02-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/4La cuna del
+    canto.tif.'
+- source: SYS-03 Hija mía/SYS-03-CAN-01.tif
+  id: cancionero-sys-03-can-01
+  kind: manuscript
+  title: «Hija mía» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Hija mía».
+  texts:
+    - sangre-de-mi-propia-sangre
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-03-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/7Hija mia.tif.'
+- source: SYS-03 Hija mía/SYS-03-CAN-02.tif
+  id: cancionero-sys-03-can-02
+  kind: manuscript
+  title: «Hija mía» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Hija mía».
+  texts:
+    - sangre-de-mi-propia-sangre
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-03-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/9Hija
+    mia.tif.'
+- source: SYS-03 Hija mía/SYS-03-MAN-01.tif
+  id: manuscrito-sys-03-man-01
+  kind: manuscript
+  title: «Hija mía» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Hija mía».
+  texts:
+    - sangre-de-mi-propia-sangre
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-03-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/4 Hija mia.tif.'
+- source: SYS-04 Alcalde de la Canción/SYS-04-CAN-01.tif
+  id: cancionero-sys-04-can-01
+  kind: manuscript
+  title: «Alcalde de la Canción» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Alcalde de la Canción».
+  texts:
+    - alcalde-de-la-cancion
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-04-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/4Alcalde de la cancion.tif.'
+- source: SYS-04 Alcalde de la Canción/SYS-04-CAN-02.tif
+  id: cancionero-sys-04-can-02
+  kind: manuscript
+  title: «Alcalde de la Canción» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Alcalde de la
+    Canción».
+  texts:
+    - alcalde-de-la-cancion
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-04-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/12Alcalde de
+    la cancion.tif.'
+- source: SYS-04 Alcalde de la Canción/SYS-04-MAN-01.tif
+  id: manuscrito-sys-04-man-01
+  kind: manuscript
+  title: «Alcalde de la Canción» en el cuaderno azul de borradores
+  technique: Manuscrito
+  date: 1978/1980
+  alt: Hoja escrita a mano en tinta roja con la letra de «Alcalde de la Canción» y, arriba, un
+    pentagrama con el comienzo de la melodía.
+  texts:
+    - alcalde-de-la-cancion
+  review: 'Fecha aproximada: hacia 1978–1980. Título y descripción propuestos a ojo en diciembre de
+    2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-04-MAN-01.tif. En el disco: Cuadernos/Cuaderno espiral
+    Azul 1978 - Poesia Notas/7.tif.'
+- source: SYS-04 Alcalde de la Canción/SYS-04-MAN-02.tif
+  id: manuscrito-sys-04-man-02
+  kind: manuscript
+  title: «Alcalde de la Canción» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Alcalde de la Canción».
+  texts:
+    - alcalde-de-la-cancion
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-04-MAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/3 Alcalde de la cancion.tif.'
+- source: SYS-05 Luna Andina/SYS-05-CAN-01.tif
+  id: cancionero-sys-05-can-01
+  kind: manuscript
+  title: «Luna Andina» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt: Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de «Luna
+    Andina».
+  texts:
+    - la-enamorada-del-sol
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-05-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/4Luna Andina.tif.'
+- source: SYS-05 Luna Andina/SYS-05-CAN-02.tif
+  id: cancionero-sys-05-can-02
+  kind: manuscript
+  title: «Luna Andina» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Luna Andina».
+  texts:
+    - la-enamorada-del-sol
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-05-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/17Luna
+    Andina.tif.'
+- source: SYS-05 Luna Andina/SYS-05-MAN-01.tif
+  id: manuscrito-sys-05-man-01
+  kind: manuscript
+  title: «Luna Andina» en el cuaderno azul de borradores
+  technique: Manuscrito
+  date: 1978/1980
+  alt: Borrador a mano de «Luna Andina», con tachaduras y versos agregados.
+  texts:
+    - la-enamorada-del-sol
+  review: 'Fecha aproximada: hacia 1978–1980. Título y descripción propuestos a ojo en diciembre de
+    2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-05-MAN-01.tif. En el disco: Cuadernos/Cuaderno espiral
+    Azul 1978 - Poesia Notas/4.tif.'
+- source: SYS-05 Luna Andina/SYS-05-MAN-02.tif
+  id: manuscrito-sys-05-man-02
+  kind: manuscript
+  title: «Luna Andina» en el cuaderno azul de borradores
+  technique: Manuscrito
+  date: 1978/1980
+  alt: Borrador a mano de «Luna Andina», con tachaduras y, a la izquierda, un árbol dibujado.
+  texts:
+    - la-enamorada-del-sol
+  review: 'Fecha aproximada: hacia 1978–1980. Título y descripción propuestos a ojo en diciembre de
+    2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-05-MAN-02.tif. En el disco: Cuadernos/Cuaderno espiral
+    Azul 1978 - Poesia Notas/5.tif.'
+- source: SYS-06 Ayer nomás/SYS-06-CAN-01.tif
+  id: cancionero-sys-06-can-01
+  kind: manuscript
+  title: «Ayer nomás» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Ayer nomás».
+  texts:
+    - ayer-nomas
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-06-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/15Ayer nomas.tif.'
+- source: SYS-06 Ayer nomás/SYS-06-CAN-02.tif
+  id: cancionero-sys-06-can-02
+  kind: manuscript
+  title: «Ayer nomás» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Ayer nomás».
+  texts:
+    - ayer-nomas
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-06-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/14Ayer
+    nomas.tif.'
+- source: SYS-07 Niñez/SYS-07-CAN-01.tif
+  id: cancionero-sys-07-can-01
+  kind: manuscript
+  title: «Niñez» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Niñez».
+  texts:
+    - aquel-antiguo-deseo-de-llorar
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-07-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/10Niñez.tif.'
+- source: SYS-07 Niñez/SYS-07-CAN-02.tif
+  id: cancionero-sys-07-can-02
+  kind: manuscript
+  title: «Niñez» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Niñez».
+  texts:
+    - aquel-antiguo-deseo-de-llorar
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-07-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/11Niñez.tif.'
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-CAN-01.tif
+  id: cancionero-sys-08-can-01
+  kind: manuscript
+  title: «Nuestra Señora de La Paz» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt: Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de
+    «Nuestra Señora de La Paz».
+  texts:
+    - nuestra-senora-de-la-paz
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-08-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/12Nuestra señora de La Paz.tif.'
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-CAN-02.tif
+  id: cancionero-sys-08-can-02
+  kind: manuscript
+  title: «Nuestra Señora de La Paz» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt:
+    Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Nuestra Señora de
+    La Paz».
+  texts:
+    - nuestra-senora-de-la-paz
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-08-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/16Nuestra
+    señora de La Paz.tif.'
+- source: SYS-09 Encuentro/SYS-09-MAN-01.tif
+  id: manuscrito-sys-09-man-01
+  kind: manuscript
+  title: «Encuentros» en «Fuego desvelado», con el título «Manos del alba»
+  technique: Mecanografiado
+  date: '1995'
+  alt:
+    Página mecanografiada del libro «Fuego desvelado» (Washington, 1995) con «Encuentros», que allí
+    se titula «Manos del alba».
+  texts:
+    - encuentros
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-09-MAN-01.tif. En el disco: Poesia/El Regocijo de
+    Vivir/53.tif.'
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-CAN-01.tif
+  id: cancionero-sys-10-can-01
+  kind: manuscript
+  title: «Navigari neccesse est, vivire non neccesse» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «Navigari neccesse est, vivire non neccesse».
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-10-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/9Navegando.tif.'
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-CAN-02.tif
+  id: cancionero-sys-10-can-02
+  kind: manuscript
+  title: «Navigari neccesse est, vivire non neccesse» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt:
+    Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Navigari neccesse
+    est, vivire non neccesse».
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-10-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/10Navegando.tif.'
+- source: SYS-11 Mis hermanos/SYS-11-CAN-01.tif
+  id: cancionero-sys-11-can-01
+  kind: manuscript
+  title: «Mis hermanos» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt: Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de «Mis
+    hermanos».
+  texts:
+    - mis-hermanos
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-11-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/5Mis hermanos.tif.'
+- source: SYS-11 Mis hermanos/SYS-11-CAN-02.tif
+  id: cancionero-sys-11-can-02
+  kind: manuscript
+  title: «Mis hermanos» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Mis hermanos».
+  texts:
+    - mis-hermanos
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-11-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/41Mis
+    hermanos.tif.'
+- source: SYS-12 Una canción perdida/SYS-12-MAN-01.tif
+  id: manuscrito-sys-12-man-01
+  kind: manuscript
+  title: «Una canción perdida» en «Fuego desvelado», con el título «Tristeza a orillas del crepúsculo»
+  technique: Mecanografiado
+  date: '1995'
+  alt:
+    Página mecanografiada del libro «Fuego desvelado» (Washington, 1995) con «Una canción perdida»,
+    que allí se titula «Tristeza a orillas del crepúsculo».
+  texts:
+    - una-cancion-perdida
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-12-MAN-01.tif. En el disco: Poesia/El Regocijo de
+    Vivir/46.tif.'
+- source: SYS-13 La clara melodía del amor/SYS-13-CAN-01.tif
+  id: cancionero-sys-13-can-01
+  kind: manuscript
+  title: «La clara melodía del amor» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «La clara melodía del amor».
+  texts:
+    - la-clara-melodia-del-amor
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-13-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/6La clara melodia del amor.tif.'
+- source: SYS-13 La clara melodía del amor/SYS-13-CAN-02.tif
+  id: cancionero-sys-13-can-02
+  kind: manuscript
+  title: «La clara melodía del amor» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «La clara melodía
+    del amor».
+  texts:
+    - la-clara-melodia-del-amor
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-13-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/8La clara
+    melodia del amor.tif.'
+- source: SYS-14 Cordillera Real/SYS-14-CAN-01.tif
+  id: cancionero-sys-14-can-01
+  kind: manuscript
+  title: «Cordillera Real» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt: Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de
+    «Cordillera Real».
+  texts:
+    - cordillera-de-los-andes
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-14-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/9Cordillera Real.tif.'
+- source: SYS-14 Cordillera Real/SYS-14-CAN-02.tif
+  id: cancionero-sys-14-can-02
+  kind: manuscript
+  title: «Cordillera Real» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Cordillera Real».
+  texts:
+    - cordillera-de-los-andes
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-14-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/7Cordillera
+    Real.tif.'
+- source: SYS-14 Cordillera Real/SYS-14-MAN-01.tif
+  id: manuscrito-sys-14-man-01
+  kind: manuscript
+  title: «Cordillera Real» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Cordillera Real».
+  texts:
+    - cordillera-de-los-andes
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-14-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/2 Cordillera Real.tif.'
+- source: SYS-15 Los decretos del amor/SYS-15-CAN-01.tif
+  id: cancionero-sys-15-can-01
+  kind: manuscript
+  title: «Los decretos del amor» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «Los decretos del amor».
+  texts:
+    - los-decretos-del-amor
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-15-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/13Los decretos del amor.tif.'
+- source: SYS-15 Los decretos del amor/SYS-15-CAN-02.tif
+  id: cancionero-sys-15-can-02
+  kind: manuscript
+  title: «Los decretos del amor» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Los decretos del
+    amor».
+  texts:
+    - los-decretos-del-amor
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-15-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/13Los
+    decretos del amor.tif.'
+- source: SYS-16 Árbol de fuego/SYS-16-CAN-01.tif
+  id: cancionero-sys-16-can-01
+  kind: manuscript
+  title: «Árbol de fuego» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «Árbol de fuego».
+  texts:
+    - arbol-que-nace-de-ti
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-16-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/6Arbol de fuego.tif.'
+- source: SYS-16 Árbol de fuego/SYS-16-CAN-02.tif
+  id: cancionero-sys-16-can-02
+  kind: manuscript
+  title: «Árbol de fuego» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Árbol de fuego».
+  texts:
+    - arbol-que-nace-de-ti
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-16-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/35Arbol de
+    fuego.tif.'
+- source: SYS-17 Persistiré/SYS-17-CAN-01.tif
+  id: cancionero-sys-17-can-01
+  kind: manuscript
+  title: «Persistiré» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Persistiré».
+  texts:
+    - persistire
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-17-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/13Persistire.tif.'
+- source: SYS-17 Persistiré/SYS-17-CAN-02.tif
+  id: cancionero-sys-17-can-02
+  kind: manuscript
+  title: «Persistiré» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Persistiré».
+  texts:
+    - persistire
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-17-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/31Persistire.tif.'
+- source: SYS-18 Quiero decir que faltas/SYS-18-CAN-01.tif
+  id: cancionero-sys-18-can-01
+  kind: manuscript
+  title: «Quiero decir que faltas» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «Quiero decir que faltas».
+  texts:
+    - quiero-decir-que-faltas
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-18-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/4Quiero decir que faltas.tif.'
+- source: SYS-18 Quiero decir que faltas/SYS-18-CAN-02.tif
+  id: cancionero-sys-18-can-02
+  kind: manuscript
+  title: «Quiero decir que faltas» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Quiero decir que
+    faltas».
+  texts:
+    - quiero-decir-que-faltas
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-18-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/5Quiero
+    decir que faltas.tif.'
+- source: SYS-19 Vacilando entre intuición y claridad/SYS-19-CAN-01.tif
+  id: cancionero-sys-19-can-01
+  kind: manuscript
+  title: «Vacilando entre intuición y claridad» en una hoja del cartapacio amarillo
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Vacilando entre intuición y claridad», tachada.
+  texts:
+    - vacilando-entre-intuicion-y-claridad
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-19-CAN-01.tif. En el disco: Cartapacio Amarillo -
+    Cancionero/17.tif.'
+- source: SYS-19 Vacilando entre intuición y claridad/SYS-19-CAN-02.tif
+  id: cancionero-sys-19-can-02
+  kind: manuscript
+  title: «Vacilando entre intuición y claridad» en el Cancionero 1, «Compañera»
+  technique: Mecanografiado
+  date: 1968/1973
+  alt: Página del Cancionero 1, «Compañera» (cuaderno rojo), mecanografiada, con la letra de
+    «Vacilando entre intuición y claridad».
+  texts:
+    - vacilando-entre-intuicion-y-claridad
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-19-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 1 cuaderno rojo Compañera - 16 - 1968 a
+    1973/15Vacilando entre intuicion y claridad.tif.'
+- source: SYS-20 No pudo ser/SYS-20-CAN-01.tif
+  id: cancionero-sys-20-can-01
+  kind: manuscript
+  title: «No pudo ser» en una hoja del cartapacio amarillo
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «No pudo ser», con más estrofas que el libro.
+  date: '1974'
+  texts:
+    - no-pudo-ser
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-20-CAN-01.tif. En el disco: Cartapacio Amarillo -
+    Cancionero/13.tif.'
+- source: SYS-21 Sangre y sueño/SYS-21-CAN-01.tif
+  id: cancionero-sys-21-can-01
+  kind: manuscript
+  title: «Sangre y sueño» en el Cancionero 1, «Compañera»
+  technique: Mecanografiado
+  date: 1968/1973
+  alt:
+    Página del Cancionero 1, «Compañera» (cuaderno rojo), mecanografiada, con la letra de «Sangre y
+    sueño».
+  texts:
+    - sangre-y-sueno-cancion
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-21-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 1 cuaderno rojo Compañera - 16 - 1968 a
+    1973/8Simplemente ser.tif.'
+- source: SYS-21 Sangre y sueño/SYS-21-CAN-02.tif
+  id: cancionero-sys-21-can-02
+  kind: manuscript
+  title: «Sangre y sueño» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Sangre y sueño».
+  texts:
+    - sangre-y-sueno-cancion
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-21-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/42Simplemente ser.tif.'
+- source: SYS-22 Distancias/SYS-22-CAN-01.tif
+  id: cancionero-sys-22-can-01
+  kind: manuscript
+  title: «Distancias» en una hoja del cartapacio amarillo
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Distancias».
+  texts:
+    - distancias
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-22-CAN-01.tif. En el disco: Cartapacio Amarillo -
+    Cancionero/11.tif.'
+- source: SYS-22 Distancias/SYS-22-CAN-02.tif
+  id: cancionero-sys-22-can-02
+  kind: manuscript
+  title: «Distancias» en el Cancionero 1, «Compañera»
+  technique: Mecanografiado
+  date: 1968/1973
+  alt: Página del Cancionero 1, «Compañera» (cuaderno rojo), mecanografiada, con la letra de
+    «Distancias».
+  texts:
+    - distancias
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-22-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 1 cuaderno rojo Compañera - 16 - 1968 a
+    1973/10Distancias.tif.'
+- source: SYS-23 Titicaca/SYS-23-CAN-01.tif
+  id: cancionero-sys-23-can-01
+  kind: manuscript
+  title: «Titicaca» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt: Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de
+    «Titicaca».
+  texts:
+    - titicaca
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-23-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/10Titicaca.tif.'
+- source: SYS-23 Titicaca/SYS-23-CAN-02.tif
+  id: cancionero-sys-23-can-02
+  kind: manuscript
+  title: «Titicaca» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Titicaca».
+  texts:
+    - titicaca
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-23-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/24Titicaca.tif.'
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-CAN-01.tif
+  id: cancionero-sys-24-can-01
+  kind: manuscript
+  title: «Canción serena para esposos hechizados» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «Canción serena para esposos hechizados».
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-24-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/4Cancion serena para esposos hechizados.tif.'
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-CAN-02.tif
+  id: cancionero-sys-24-can-02
+  kind: manuscript
+  title: «Canción serena para esposos hechizados» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Canción serena
+    para esposos hechizados».
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-24-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/6Cancion
+    serena para esposos hechizados.tif.'
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-MAN-01.tif
+  id: manuscrito-sys-24-man-01
+  kind: manuscript
+  title: «Canción serena para esposos hechizados» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Canción serena para esposos hechizados».
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-24-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/1 Cancion serena para esposos
+    hechizados.tif.'
+- source: SYS-25 Nunca/SYS-25-CAN-01.tif
+  id: cancionero-sys-25-can-01
+  kind: manuscript
+  title: «Nunca» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Nunca».
+  texts:
+    - son-tigres-de-papel
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-25-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/12Nunca.tif.'
+- source: SYS-25 Nunca/SYS-25-CAN-02.tif
+  id: cancionero-sys-25-can-02
+  kind: manuscript
+  title: «Nunca» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Nunca».
+  texts:
+    - son-tigres-de-papel
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-25-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/29Nunca.tif.'
+- source: SYS-25 Nunca/SYS-25-MAN-01.tif
+  id: manuscrito-sys-25-man-01
+  kind: manuscript
+  title: «Nunca» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Nunca».
+  texts:
+    - son-tigres-de-papel
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-25-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/5 Nunca.tif.'
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-CAN-01.tif
+  id: cancionero-sys-26-can-01
+  kind: manuscript
+  title: «Naturaleza muerta con juglar» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «Naturaleza muerta con juglar».
+  texts:
+    - naturaleza-muerta-con-juglar
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-26-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/5Naturaleza muerta con juglar.tif.'
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-CAN-02.tif
+  id: cancionero-sys-26-can-02
+  kind: manuscript
+  title: «Naturaleza muerta con juglar» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt:
+    Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Naturaleza muerta
+    con juglar».
+  texts:
+    - naturaleza-muerta-con-juglar
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-26-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/36Naturaleza
+    muerta con juglar.tif.'
+- source: SYS-27 Tengo miedo/SYS-27-CAN-01.tif
+  id: cancionero-sys-27-can-01
+  kind: manuscript
+  title: «Tengo miedo» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Tengo miedo».
+  texts:
+    - tengo-miedo-del-encuentro-con-mi-propio-corazon
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-27-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/11Tengo miedo.tif.'
+- source: SYS-27 Tengo miedo/SYS-27-CAN-02.tif
+  id: cancionero-sys-27-can-02
+  kind: manuscript
+  title: «Tengo miedo» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Tengo miedo».
+  texts:
+    - tengo-miedo-del-encuentro-con-mi-propio-corazon
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-27-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/27Tengo
+    miedo.tif.'
+- source: SYS-28 El camino de tu boca/SYS-28-CAN-01.tif
+  id: cancionero-sys-28-can-01
+  kind: manuscript
+  title: «El camino de tu boca» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «El camino de tu boca».
+  texts:
+    - juglar-amador
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-28-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/8El camino de tu boca.tif.'
+- source: SYS-28 El camino de tu boca/SYS-28-CAN-02.tif
+  id: cancionero-sys-28-can-02
+  kind: manuscript
+  title: «El camino de tu boca» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «El camino de tu
+    boca».
+  texts:
+    - juglar-amador
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-28-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/28El camino
+    de tu boca.tif.'
+- source: SYS-29 No hay más que decir/SYS-29-CAN-01.tif
+  id: cancionero-sys-29-can-01
+  kind: manuscript
+  title: «No hay más que decir» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «No hay más que decir».
+  texts:
+    - por-el-duro-camino-de-la-libertad
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-29-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/15Nubarron pasajero.tif.'
+- source: SYS-29 No hay más que decir/SYS-29-CAN-02.tif
+  id: cancionero-sys-29-can-02
+  kind: manuscript
+  title: «No hay más que decir» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «No hay más que
+    decir».
+  texts:
+    - por-el-duro-camino-de-la-libertad
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-29-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/25Nubarron
+    pasajero.tif.'
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-CAN-01.tif
+  id: cancionero-sys-30-can-01
+  kind: manuscript
+  title: «Canción para encontrar a Sylvia» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «Canción para encontrar a Sylvia».
+  texts:
+    - el-recinto-sagrado-de-tu-soledad
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-30-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/6Cancion para encontrar a Sylvia.tif.'
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-CAN-02.tif
+  id: cancionero-sys-30-can-02
+  kind: manuscript
+  title: «Canción para encontrar a Sylvia» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Canción para
+    encontrar a Sylvia».
+  texts:
+    - el-recinto-sagrado-de-tu-soledad
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-30-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/30Cancion
+    para encontrar a Sylvia.tif.'
+- source: SYS-31 El albañil/SYS-31-CAN-01.tif
+  id: cancionero-sys-31-can-01
+  kind: manuscript
+  title: «El albañil» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «El albañil».
+  texts:
+    - el-albanil
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-31-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/8El albañil.tif.'
+- source: SYS-31 El albañil/SYS-31-CAN-02.tif
+  id: cancionero-sys-31-can-02
+  kind: manuscript
+  title: «El albañil» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «El albañil».
+  texts:
+    - el-albanil
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-31-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/20El
+    albañil.tif.'
+- source: SYS-32 Compañera/SYS-32-CAN-01.tif
+  id: cancionero-sys-32-can-01
+  kind: manuscript
+  title: «Compañera» en el Cancionero 1, «Compañera»
+  technique: Mecanografiado
+  date: 1968/1973
+  alt: Página del Cancionero 1, «Compañera» (cuaderno rojo), mecanografiada, con la letra de
+    «Compañera».
+  texts:
+    - mujer
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-32-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 1 cuaderno rojo Compañera - 16 - 1968 a
+    1973/11Compañera.tif.'
+- source: SYS-32 Compañera/SYS-32-CAN-02.tif
+  id: cancionero-sys-32-can-02
+  kind: manuscript
+  title: «Compañera» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Compañera».
+  texts:
+    - mujer
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-32-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/26Compañera.tif.'
+- source: SYS-33 Naturaleza gitana/SYS-33-CAN-01.tif
+  id: cancionero-sys-33-can-01
+  kind: manuscript
+  title: «Naturaleza gitana» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «Naturaleza gitana».
+  texts:
+    - la-casa-de-la-libertad
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-33-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/12Naturaleza gitana.tif.'
+- source: SYS-33 Naturaleza gitana/SYS-33-CAN-02.tif
+  id: cancionero-sys-33-can-02
+  kind: manuscript
+  title: «Naturaleza gitana» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Naturaleza gitana».
+  texts:
+    - la-casa-de-la-libertad
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-33-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/33Naturaleza
+    gitana.tif.'
+- source: SYS-34 Balada del amor imposible/SYS-34-CAN-01.tif
+  id: cancionero-sys-34-can-01
+  kind: manuscript
+  title: «Balada del amor imposible» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Balada del amor
+    imposible».
+  texts:
+    - balada-del-amor-imposible
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-34-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/34Balada del
+    amor imposible.tif.'
+- source: SYS-35 Patria/SYS-35-MAN-01.tif
+  id: manuscrito-sys-35-man-01
+  kind: manuscript
+  title: «Patria» en «Fuego desvelado»
+  technique: Mecanografiado
+  date: '1995'
+  alt: Página mecanografiada del libro «Fuego desvelado» (Washington, 1995) con «Patria».
+  texts:
+    - patria
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-35-MAN-01.tif. En el disco: Poesia/El Regocijo de
+    Vivir/55.tif.'
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-CAN-01.tif
+  id: cancionero-sys-36-can-01
+  kind: manuscript
+  title: «Ciudad del más tierno esplendor» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «Ciudad del más tierno esplendor».
+  texts:
+    - el-mas-tierno-esplendor
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-36-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/10Ciudad de suave esplendor.tif.'
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-CAN-02.tif
+  id: cancionero-sys-36-can-02
+  kind: manuscript
+  title: «Ciudad del más tierno esplendor» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Ciudad del más
+    tierno esplendor».
+  texts:
+    - el-mas-tierno-esplendor
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-36-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/22Ciudad de
+    suave esplendor.tif.'
+- source: SYS-37 El cacique de la soledad/SYS-37-CAN-01.tif
+  id: cancionero-sys-37-can-01
+  kind: manuscript
+  title: «El cacique de la soledad» en el Cancionero 4, «Alcalde de la Canción»
+  technique: Mecanografiado
+  date: '1980'
+  alt:
+    Página del Cancionero 4, «Alcalde de la Canción» (cuaderno hueso), mecanografiada, con la letra
+    de «El cacique de la soledad».
+  texts:
+    - el-cacique-de-la-soledad
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-37-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 4 cuaderno hueso Alcalde de la Cancion - 16 -
+    1980/14La raiz de mi raiz.tif.'
+- source: SYS-37 El cacique de la soledad/SYS-37-CAN-02.tif
+  id: cancionero-sys-37-can-02
+  kind: manuscript
+  title: «El cacique de la soledad» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «El cacique de la
+    soledad».
+  texts:
+    - el-cacique-de-la-soledad
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-37-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/19La raiz de
+    mi raiz.tif.'
+- source: SYS-38 La espada de la paz/SYS-38-CAN-01.tif
+  id: cancionero-sys-38-can-01
+  kind: manuscript
+  title: «La espada de la paz» en el Cancionero 5, «Los Decretos del Amor»
+  technique: Mecanografiado
+  date: '1980'
+  alt: Página del Cancionero 5, «Los Decretos del Amor» (cuaderno blanco), mecanografiada, con la
+    letra de «La espada de la paz».
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-38-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 5 cuaderno blanco Los Decretos del Amor - 16 -
+    1980/11La espada de la paz.tif.'
+- source: SYS-38 La espada de la paz/SYS-38-CAN-02.tif
+  id: cancionero-sys-38-can-02
+  kind: manuscript
+  title: «La espada de la paz» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «La espada de la
+    paz».
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-38-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/18La espada
+    de la paz.tif.'
+- source: SYS-39 Salva tu forma de ser/SYS-39-CAN-01.tif
+  id: cancionero-sys-39-can-01
+  kind: manuscript
+  title: «Salva tu forma de ser» en una hoja del cartapacio amarillo
+  technique: Mecanografiado
+  alt:
+    Hoja mecanografiada con la letra de «Salva tu forma de ser», op. 61, con una estrofa final que
+    no está en el libro.
+  date: 1980/1981
+  texts:
+    - salva-tu-forma-de-ser
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-39-CAN-01.tif. En el disco: Cartapacio Amarillo -
+    Cancionero/7.tif.'
+- source: SYS-40 Prisionero del amor/SYS-40-CAN-01.tif
+  id: cancionero-sys-40-can-01
+  kind: manuscript
+  title: «Prisionero del amor» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «Prisionero del amor».
+  texts:
+    - prisionero-del-amor
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-40-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/5Prisionero del amor.tif.'
+- source: SYS-40 Prisionero del amor/SYS-40-CAN-02.tif
+  id: cancionero-sys-40-can-02
+  kind: manuscript
+  title: «Prisionero del amor» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Prisionero del
+    amor».
+  texts:
+    - prisionero-del-amor
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-40-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/32El
+    prisionero del amor.tif.'
+- source: SYS-41 La suerte está echada/SYS-41-CAN-01.tif
+  id: cancionero-sys-41-can-01
+  kind: manuscript
+  title: «La suerte está echada» en el Cancionero 1, «Compañera»
+  technique: Mecanografiado
+  date: 1968/1973
+  alt: Página del Cancionero 1, «Compañera» (cuaderno rojo), mecanografiada, con la letra de «La
+    suerte está echada».
+  texts:
+    - en-nombre-del-amor
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-41-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 1 cuaderno rojo Compañera - 16 - 1968 a
+    1973/12La suerte esta echada.tif.'
+- source: SYS-41 La suerte está echada/SYS-41-CAN-02.tif
+  id: cancionero-sys-41-can-02
+  kind: manuscript
+  title: «La suerte está echada» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «La suerte está
+    echada».
+  texts:
+    - en-nombre-del-amor
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-41-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/37La suerte
+    esta echada.tif.'
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-CAN-01.tif
+  id: cancionero-sys-43-can-01
+  kind: manuscript
+  title: «Amasar el viejo pan con nueva harina» en el Cancionero 1, «Compañera»
+  technique: Mecanografiado
+  date: 1968/1973
+  alt: Página del Cancionero 1, «Compañera» (cuaderno rojo), mecanografiada, con la letra de «Amasar
+    el viejo pan con nueva harina».
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-43-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 1 cuaderno rojo Compañera - 16 - 1968 a
+    1973/13Amasar el viejo pan con nueva harina.tif.'
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-CAN-02.tif
+  id: cancionero-sys-43-can-02
+  kind: manuscript
+  title: «Amasar el viejo pan con nueva harina» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Amasar el viejo
+    pan con nueva harina».
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-43-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/23Amasar el
+    viejo pan con nueva harina.tif.'
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-MAN-01.tif
+  id: manuscrito-sys-43-man-01
+  kind: manuscript
+  title: «Amasar el viejo pan con nueva harina» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con versos parecidos a los de «Amasar el viejo pan con nueva harina», con
+    el título tachado.
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  review:
+    'Relación con la canción probable, no segura: versos parecidos a los de la canción. Título y
+    descripción propuestos a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-43-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 1 - Canciones a Maru - Metodologia de Creacion de Canciones - Amasar
+    el Viejo Pan Con Nueva Harina - 4/4 Cancion porque.tif.'
+- source: SYS-45 Amiga mía/SYS-45-MAN-01.tif
+  id: manuscrito-sys-45-man-01
+  kind: manuscript
+  title: «Amiga mía» en una hoja suelta
+  technique: Manuscrito
+  alt: Hoja escrita a mano con la letra de «Amiga mía», con el título «Canción con dragones, diosas
+    jóvenes y océanos que se arrodillan»; tiene cintas adhesivas encima.
+  texts:
+    - amiga-mia
+  review: 'Relación con la canción probable, no segura: letra leída en la hoja. Título y descripción
+    propuestos a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-45-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/7 Cancion con dragones.tif.'
+- source: SYS-46 Árbol de fuego y de sangre/SYS-46-CAN-01.tif
+  id: cancionero-sys-46-can-01
+  kind: manuscript
+  title: «Árbol de fuego y de sangre» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «Árbol de fuego y de sangre».
+  texts:
+    - arbol-de-fuego-y-de-sangre
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-46-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/15El molle.tif.'
+- source: SYS-47 Balada de la doncella, el ruiseñor y la fuente/SYS-47-MAN-01.tif
+  id: manuscrito-sys-47-man-01
+  kind: manuscript
+  title: «Balada de la doncella, el ruiseñor y la fuente» en una hoja suelta
+  technique: Manuscrito
+  alt: Hoja escrita a mano con la letra de «Balada de la doncella, el ruiseñor y la fuente», con el
+    título «Leyenda de la doncella y el ruiseñor» y estrofas numeradas; tiene cintas adhesivas
+    encima.
+  texts:
+    - balada-de-la-doncella-el-ruisenor-y-la-fuente
+  review: 'Relación con la canción probable, no segura: letra leída en la hoja. Título y descripción
+    propuestos a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-47-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/8 Leyenda de la doncella y el ruiseñor.tif.'
+- source: SYS-55 El reino verdadero/SYS-55-CAN-01.tif
+  id: cancionero-sys-55-can-01
+  kind: manuscript
+  title: «El reino verdadero» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «El reino verdadero».
+  texts:
+    - el-reino-verdadero
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-55-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/13Cristianismo.tif.'
+- source: SYS-55 El reino verdadero/SYS-55-CAN-02.tif
+  id: cancionero-sys-55-can-02
+  kind: manuscript
+  title: «El reino verdadero» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt: Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «El reino verdadero».
+  texts:
+    - el-reino-verdadero
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-55-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero -
+    43/21Cristianismo.tif.'
+- source: SYS-57 En blancos nichos de cal/SYS-57-CAN-01.tif
+  id: cancionero-sys-57-can-01
+  kind: manuscript
+  title: «En blancos nichos de cal» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt: Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de «En
+    blancos nichos de cal».
+  texts:
+    - en-blancos-nichos-de-cal
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-57-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/6Tupaj Catari.tif.'
+- source: SYS-65 Madre/SYS-65-MAN-01.tif
+  id: manuscrito-sys-65-man-01
+  kind: manuscript
+  title: «Madre» en una hoja suelta
+  technique: Mecanografiado
+  alt: Hoja mecanografiada con la letra de «Madre».
+  texts:
+    - madre
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-65-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Folder transparente 3 - Sangre y Sueno - 9/6 Madre.tif.'
+- source: SYS-68 Sombra de Hitler/SYS-68-CAN-01.tif
+  id: cancionero-sys-68-can-01
+  kind: manuscript
+  title: «Sombra de Hitler» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt:
+    Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de «Sombra
+    de Hitler».
+  texts:
+    - sombra-de-hitler
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-68-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/13El poeta canta las inocentes intenciones.tif.'
+- source: SYS-70 Teoría de tu nombre/SYS-70-CAN-01.tif
+  id: cancionero-sys-70-can-01
+  kind: manuscript
+  title: «Teoría de tu nombre» en el Cancionero 3, «Luna Andina»
+  technique: Mecanografiado
+  date: 1976/1979
+  alt:
+    Página del Cancionero 3, «Luna Andina» (cuaderno azul), mecanografiada, con la letra de «Teoría
+    de tu nombre».
+  texts:
+    - teoria-de-tu-nombre
+  review: 'Relación con la canción probable, no segura: comparte versos con «teoría de tu nombre».
+    Título y descripción propuestos a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-70-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 3 cuaderno azul Luna Andina - 16 - 1976 a
+    1979/8El sonido de tu nombre.tif.'
+- source: SYS-74 Ya que la vida es así/SYS-74-CAN-01.tif
+  id: cancionero-sys-74-can-01
+  kind: manuscript
+  title: «Ya que la vida es así» en el Cancionero 2, «El Prisionero del Amor»
+  technique: Mecanografiado
+  date: 1973/1975
+  alt: Página del Cancionero 2, «El Prisionero del Amor» (cuaderno verde), mecanografiada, con la
+    letra de «Ya que la vida es así».
+  texts:
+    - ya-que-la-vida-es-asi
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-74-CAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 2 cuaderno verde El Prisionero del Amor - 16 -
+    1973 a 1975/8Ya que la vida es asi.tif.'
+- source: SYS-74 Ya que la vida es así/SYS-74-CAN-02.tif
+  id: cancionero-sys-74-can-02
+  kind: manuscript
+  title: «Ya que la vida es así» en el Cancionero 6
+  technique: Mecanografiado
+  date: '1981'
+  alt:
+    Página del Cancionero 6 (cuaderno naranja), mecanografiada, con la letra de «Ya que la vida es
+    así».
+  texts:
+    - ya-que-la-vida-es-asi
+  review:
+    'Fecha aproximada: hacia 1981, por las canciones que reúne. Título y descripción propuestos
+    a ojo en diciembre de 2026; confirmar.'
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-74-CAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cancioneros - 1968 a 1980 - 6/Cancionero 6 cuaderno naranja Cancionero - 43/40Ya que la
+    vida es asi.tif.'
+- source: SYS-74 Ya que la vida es así/SYS-74-MAN-01.tif
+  id: manuscrito-sys-74-man-01
+  kind: manuscript
+  title: «Ya que la vida es así» en el cuaderno de cuecas
+  technique: Manuscrito
+  date: '1996'
+  alt: Hoja escrita a mano con la letra de «Ya que la vida es así», con el título «Cueca de la vida,
+    cueca n.º 2».
+  texts:
+    - ya-que-la-vida-es-asi
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-74-MAN-01.tif. En el disco: Musica - Archivo
+    Grafico/Cuaderno grande tapa azul Cuecas - 71/2 Cueca de la vida.tif.'
+- source: SYS-74 Ya que la vida es así/SYS-74-MAN-02.tif
+  id: manuscrito-sys-74-man-02
+  kind: manuscript
+  title: «Ya que la vida es así» en el cuaderno de cuecas
+  technique: Manuscrito
+  date: '1996'
+  alt: Hoja escrita a mano con la letra de «Ya que la vida es así», con el título «Cueca del
+    manantial» y los acordes al lado.
+  texts:
+    - ya-que-la-vida-es-asi
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-74-MAN-02.tif. En el disco: Musica - Archivo
+    Grafico/Cuaderno grande tapa azul Cuecas - 71/60 Cueca del manantial 2.tif.'
+- source: SYS-74 Ya que la vida es así/SYS-74-MAN-03.tif
+  id: manuscrito-sys-74-man-03
+  kind: manuscript
+  title: «Ya que la vida es así» en el cuaderno de cuecas
+  technique: Mecanografiado
+  date: '1996'
+  alt: Página mecanografiada con la letra de «Ya que la vida es así», con el título «Cueca del
+    arbolito».
+  texts:
+    - ya-que-la-vida-es-asi
+  review: Título y descripción propuestos a ojo en diciembre de 2026; confirmar.
+  rights: cleared
+  notes: 'Original en el Archivo Digital: SYS-74-MAN-03.tif. En el disco: Musica - Archivo
+    Grafico/Documentos sueltos tapa gris Cuecas del Alma - 1996 - 32/17 Cueca del arbolito.tif.'

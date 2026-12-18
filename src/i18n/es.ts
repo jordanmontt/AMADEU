@@ -44,6 +44,20 @@ export const es = {
     intro:
       'Los libros, discos y cuadernos de Marcelo de Urioste. Las obras marcadas «próximamente» se irán sumando al archivo.',
   },
+  chronicle: {
+    title: 'Cronología',
+    intro: 'Lo que pasó con la obra, en orden, con lo que el archivo guarda de cada hecho.',
+    link: 'Cronología',
+    linkSummary: (count: number) =>
+      count === 1
+        ? 'Un hecho, con lo que el archivo guarda de él.'
+        : `${count} hechos, en orden, con lo que el archivo guarda de cada uno.`,
+    sources: 'Dónde lo dice el archivo:',
+    doubt: 'Por confirmar:',
+    recordingsLabel: (title: string) => `Grabaciones de «${title}»`,
+    textsLabel: 'Textos',
+    videosLabel: 'Videos',
+  },
   work: {
     contentsHeading: 'Contenido',
     textCount: (count: number) => (count === 1 ? '1 texto' : `${count} textos`),
@@ -65,6 +79,12 @@ export const es = {
     noteBack: (number: number) => `Volver al verso de la nota ${String(number)}`,
     criticalNotesHeading: 'Notas críticas',
     illustrationsHeading: 'Dibujos',
+    scoresHeading: 'Partituras',
+    manuscriptsHeading: 'Cancioneros y manuscritos',
+    /** The column with the whole poem, beside the drawings (RF-77). */
+    versesHeading: 'Letra',
+    /** The links at the top of a text page to each kind of material it has (RF-78). */
+    callsLabel: 'En esta página',
     facsimileHeading: 'Página original',
     recordHeading: 'Ficha',
     page: (pages: string) => `p. ${pages}`,
@@ -118,6 +138,7 @@ export const es = {
   gallery: {
     title: 'Galería',
     intro: 'Dibujos, acuarelas, pinturas y documentos de Marcelo de Urioste.',
+    otherPictures: 'Otras imágenes',
     sheetHeading: 'Hoja completa',
     panelsHeading: 'Viñetas de esta hoja',
     illustratesHeading: 'Ilustra',
@@ -184,6 +205,8 @@ export const es = {
     painting: 'Pintura',
     photo: 'Fotografía',
     document: 'Documento',
+    manuscript: 'Cancionero o manuscrito',
+    score: 'Partitura',
     poster: 'Afiche',
   },
   record: {
@@ -275,6 +298,8 @@ export const es = {
       artworks: 'Imagen',
       videos: 'Video',
       people: 'Persona',
+      events: 'Hecho de la cronología',
+      series: 'Serie',
     },
     /** The types of the filter, in plural: what each task is about. */
     types: {
@@ -284,6 +309,8 @@ export const es = {
       artworks: 'Imágenes',
       videos: 'Videos',
       people: 'Personas',
+      events: 'Cronología',
+      series: 'Series',
       'unused-files': 'Archivos sin usar',
     },
     filtersLabel: 'los pendientes',

@@ -2,9 +2,17 @@
  * Serializes content entries the way the content collections read them: YAML files for
  * data entries, Markdown with YAML frontmatter for texts.
  */
-import { stringify } from 'yaml';
+import { type SchemaOptions, type ToStringOptions, stringify } from 'yaml';
 
-const OPTIONS = { lineWidth: 0 } as const;
+/**
+ * Astro reads YAML with timestamps (`parseYaml` in `@astrojs/internal-helpers`): writing with
+ * them too makes `stringify` quote a text such as `1981-07-31`, which Astro would read as a date.
+ */
+const OPTIONS: SchemaOptions & ToStringOptions = {
+  lineWidth: 0,
+  customTags: ['timestamp'],
+  schema: 'core',
+};
 
 export function yamlEntry(data: Record<string, unknown>): string {
   return stringify(data, OPTIONS);

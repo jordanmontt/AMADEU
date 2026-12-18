@@ -158,6 +158,8 @@ describe('pending task filter', () => {
     artworks: 'Imágenes',
     videos: 'Videos',
     people: 'Personas',
+    events: 'Cronología',
+    series: 'Series',
     'unused-files': 'Archivos sin usar',
   };
 

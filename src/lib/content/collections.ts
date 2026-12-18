@@ -4,7 +4,7 @@
  * This mirrors what Astro's `getCollection()` returns (an `id` plus the parsed `data`), so
  * the domain logic in `src/lib/` can be used and tested without Astro.
  */
-import type { Artwork, Person, Recording, Text, Video, Work } from './schemas';
+import type { Artwork, Person, Recording, Series, Text, Video, Work, WorkEvent } from './schemas';
 
 export interface Entry<T> {
   readonly id: string;
@@ -21,6 +21,8 @@ export type RecordingEntry = Entry<Recording>;
 export type ArtworkEntry = Entry<Artwork>;
 export type VideoEntry = Entry<Video>;
 export type PersonEntry = Entry<Person>;
+export type WorkEventEntry = Entry<WorkEvent>;
+export type SeriesEntry = Entry<Series>;
 
 export type CollectionName = keyof Collections;
 
@@ -31,4 +33,6 @@ export interface Collections {
   readonly artworks: readonly ArtworkEntry[];
   readonly videos: readonly VideoEntry[];
   readonly people: readonly PersonEntry[];
+  readonly events: readonly WorkEventEntry[];
+  readonly series: readonly SeriesEntry[];
 }

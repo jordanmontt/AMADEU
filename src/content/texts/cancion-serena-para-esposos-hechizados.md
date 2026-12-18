@@ -10,6 +10,8 @@ notes: |-
   [^2]: “Aunque me asesinen seré / un bello camino”
 
   [^3]: Antes de este verso, en las futuras ediciones se añade “Amada, amiga esposa ferviente: / Mi amor transparente arderá después de la muerte.”
+facsimile:
+  - libro-1981-paginas-26-y-27
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

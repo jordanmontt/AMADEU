@@ -14,6 +14,8 @@ notes: |-
   [^4]: “para amarme”
 
   [^5]: “Mi patria me está faltando / como el aire.”
+facsimile:
+  - libro-1981-paginas-36-y-37
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

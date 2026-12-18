@@ -12,6 +12,8 @@ notes: |-
   [^3]: En la canción cambia la palabra “misteriosa” por “dolorosa”.
 
   [^4]: En la versión en audio cambia “te alzó” por “te amó”.
+facsimile:
+  - libro-1981-paginas-6-y-7
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

@@ -14,7 +14,7 @@ import { es } from '../../i18n/es';
 import { formatDuration } from '../../lib/format';
 import { PLAYER_CHANGE_EVENT, type PlayerChange } from '../../lib/player/events';
 import { PlayQueue, previousRestarts } from '../../lib/player/queue';
-import { parseTracks, type Track } from '../../lib/player/track';
+import { handedTracks, parseTracks, type Track } from '../../lib/player/track';
 
 /** How long a confirmation such as "added to the queue" stays visible. */
 const STATUS_SECONDS = 4;
@@ -377,16 +377,22 @@ document.addEventListener('click', (event) => {
   if (button === null || target === null) {
     return;
   }
-  const { playerAction, playerTracks = '[]', playerStart = '0', playerTrack } = button.dataset;
+  const { playerAction, playerStart = '0', playerTrack } = button.dataset;
   if (playerTrack !== undefined && target.isPlaying(playerTrack)) {
     target.toggle();
     return;
   }
-  const tracks = parseTracks(playerTracks);
+  // The button's own tracks, or those of the list it is in (see PlayerButton.astro).
+  const holder = button.closest<HTMLElement>('[data-player-tracks]');
+  const { tracks, start } = handedTracks(
+    parseTracks(holder?.dataset.playerTracks ?? '[]'),
+    Number(playerStart),
+    button.hasAttribute('data-player-only'),
+  );
   if (playerAction === 'enqueue') {
     target.enqueue(tracks);
   } else {
-    target.play(tracks, Number(playerStart));
+    target.play(tracks, start);
   }
 });
 

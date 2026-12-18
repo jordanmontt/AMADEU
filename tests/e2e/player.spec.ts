@@ -108,6 +108,17 @@ test.describe('persistent player', () => {
     await expect(player(page).getByRole('button', { name: 'Anterior' })).toBeEnabled();
   });
 
+  test('a collection hands its tracks to the player once, not once per recording (RF-54)', async ({
+    page,
+  }) => {
+    await page.goto('/escuchar/');
+    const home = page.getByRole('list', { name: 'Grabación casera 1' });
+
+    // Written once, on the list itself, however many buttons the list has.
+    await expect(home).toHaveAttribute('data-player-tracks', /Cordillera Real/);
+    await expect(home.locator('[data-player-tracks]')).toHaveCount(0);
+  });
+
   test('"listen to the whole work" queues the first version of each song (RF-14)', async ({
     page,
   }) => {

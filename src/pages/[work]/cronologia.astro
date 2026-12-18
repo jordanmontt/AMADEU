@@ -1,0 +1,151 @@
+---
+/**
+ * The chronology of a work (RF-88): what happened with it, in order, each event with when
+ * the archive says it happened, where it says so, what is not sure, and the recordings,
+ * pictures, texts and videos the archive keeps of it.
+ */
+import type { GetStaticPaths } from 'astro';
+import FramedArtwork from '../../components/FramedArtwork.astro';
+import PageBand from '../../components/PageBand.astro';
+import RecordingList from '../../components/RecordingList.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { catalog } from '../../data/catalog';
+import { es } from '../../i18n/es';
+import type { WorkEntry } from '../../lib/content/collections';
+import { textPath, videoPath, workPath } from '../../lib/routes';
+
+export const getStaticPaths = (async () => {
+  const archive = await catalog();
+  return archive
+    .publishedWorks()
+    .filter((work) => archive.chronicleOf(work).length > 0)
+    .map((work) => ({ params: { work: work.data.slug }, props: { work } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  work: WorkEntry;
+}
+
+const { work } = Astro.props;
+const archive = await catalog();
+const chronicle = archive.chronicleOf(work);
+---
+
+<BaseLayout title={`${es.chronicle.title} · ${work.data.title}`}>
+  <PageBand title={es.chronicle.title} subtitle={es.chronicle.intro}>
+    <a slot="crumb" href={workPath(work)}>
+      {work.data.title}
+    </a>
+  </PageBand>
+  <ol class="chronicle">
+    {chronicle.map(({ event, recordings, artworks, videos, texts }) => (
+      <li>
+        <article aria-labelledby={`event-${event.id}`}>
+          <p class="when">{event.data.when}</p>
+          <div class="what">
+            <h2 id={`event-${event.id}`}>{event.data.title}</h2>
+            <p>{event.data.text}</p>
+            {event.data.doubt !== undefined && (
+              <p class="doubt">
+                <strong>{es.chronicle.doubt}</strong> {event.data.doubt}
+              </p>
+            )}
+            {artworks.length > 0 && (
+              <div class="pictures">
+                {artworks.map((artwork) => (
+                  <FramedArtwork artwork={artwork} sizes="(min-width: 760px) 20vw, 50vw" />
+                ))}
+              </div>
+            )}
+            {recordings.length > 0 && (
+              <RecordingList
+                recordings={recordings}
+                label={es.chronicle.recordingsLabel(event.data.title)}
+              />
+            )}
+            {texts.length > 0 && (
+              <p class="links">
+                <span>{es.chronicle.textsLabel}:</span>{' '}
+                {texts.map((text, index) => (
+                  <>
+                    {index > 0 && ', '}
+                    <a href={textPath(archive.workOf(text), text)}>{text.data.title}</a>
+                  </>
+                ))}
+              </p>
+            )}
+            {videos.length > 0 && (
+              <p class="links">
+                <span>{es.chronicle.videosLabel}:</span>{' '}
+                {videos.map((video, index) => (
+                  <>
+                    {index > 0 && ', '}
+                    <a href={videoPath(video)}>{video.data.title}</a>
+                  </>
+                ))}
+              </p>
+            )}
+            {event.data.sources !== undefined && (
+              <p class="sources">
+                {es.chronicle.sources} {event.data.sources}
+              </p>
+            )}
+          </div>
+        </article>
+      </li>
+    ))}
+  </ol>
+</BaseLayout>
+
+<style>
+  .chronicle {
+    list-style: none;
+    margin: 0;
+    padding: 2.5rem var(--gutter) 1rem;
+    max-width: 72rem;
+  }
+  .chronicle > li + li {
+    border-top: 2px solid var(--rule);
+  }
+  article {
+    display: grid;
+    grid-template-columns: minmax(9rem, 0.28fr) minmax(0, 1fr);
+    gap: 0.5rem clamp(1.5rem, 4vw, 3.5rem);
+    padding: 1.75rem 0;
+  }
+  .when {
+    margin: 0.35rem 0 0;
+    font-weight: 600;
+    color: var(--ink-soft);
+  }
+  h2 {
+    font-size: 1.4rem;
+    margin: 0 0 0.5rem;
+  }
+  .what > p {
+    max-width: var(--measure-prose);
+  }
+  .doubt {
+    border: 2px dashed var(--frame-soft);
+    padding: 0.6rem 0.8rem;
+  }
+  .pictures {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
+    gap: 1.25rem;
+    align-items: start;
+    margin: 1.25rem 0;
+  }
+  .links span,
+  .sources {
+    color: var(--ink-soft);
+  }
+  .sources {
+    font-size: var(--step--1);
+  }
+  @media (max-width: 760px) {
+    article {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -18,6 +18,8 @@ notes: |-
   [^6]: “Y la bandera del amor para entregarlo entero, intacto.”
 
   [^7]: “atrás ardiendo las ciudades y los ríos. / Luna de plata, estrella azul, brutal vacío / donde aún habitas tú, sombra querida.”
+facsimile:
+  - libro-1981-paginas-22-y-23
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

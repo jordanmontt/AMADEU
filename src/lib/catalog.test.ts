@@ -6,6 +6,8 @@ import {
   aVideo,
   aWork,
   anArtwork,
+  anEvent,
+  aSeries,
   collections,
 } from '../../tests/support/builders';
 import { Catalog } from './catalog';
@@ -43,6 +45,80 @@ describe('Catalog', () => {
 
       expect(ids(catalog.publishedWorks())).toEqual(['live']);
       expect(ids(catalog.upcomingWorks())).toEqual(['soon']);
+    });
+  });
+
+  describe('gallery', () => {
+    it('shows the pictures of each work first, then each series in its order, then the rest (RF-89)', () => {
+      const catalog = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [aText('alcalde', { work: 'sys', section: 'songs', facsimile: ['page'] })],
+          artworks: [
+            anArtwork('photo'),
+            anArtwork('horse-2', { series: 'Caballos', sourceFile: 'Caballos/2.tif' }),
+            anArtwork('lorca', { series: 'García Lorca' }),
+            anArtwork('drawing', { texts: ['alcalde'] }),
+            anArtwork('horse-10', { series: 'Caballos', sourceFile: 'Caballos/10.tif' }),
+            anArtwork('page', { kind: 'document' }),
+            anArtwork('poster', { kind: 'poster' }),
+          ],
+          series: [
+            aSeries('lorca', { title: 'García Lorca', order: 2 }),
+            aSeries('horses', { title: 'Caballos', order: 1, description: 'Caballos libres.' }),
+          ],
+          events: [anEvent('recital', { work: 'sys', artworks: ['poster'] })],
+        }),
+      );
+
+      const groups = catalog.galleryGroups();
+
+      expect(groups.map((group) => group.title)).toEqual([
+        'Work sys',
+        'Caballos',
+        'García Lorca',
+        undefined,
+      ]);
+      expect(groups.map((group) => ids(group.artworks))).toEqual([
+        ['drawing', 'page', 'poster'],
+        ['horse-2', 'horse-10'],
+        ['lorca'],
+        ['photo'],
+      ]);
+      expect(groups[1]?.description).toBe('Caballos libres.');
+    });
+  });
+
+  describe('chronology of a work', () => {
+    it('tells the events of a work in their order, each with its published materials (RF-88)', () => {
+      const catalog = Catalog.published(
+        collections({
+          works: [sangreYSueno, aWork('other', { order: 2 })],
+          texts: [aText('alcalde', { work: 'sys', section: 'songs' })],
+          recordings: [aRecording('recital'), aRecording('hidden', { rights: 'pending' })],
+          artworks: [anArtwork('poster', { kind: 'poster' })],
+          videos: [aVideo('presentation')],
+          events: [
+            anEvent('later', { work: 'sys', order: 2, videos: ['presentation'] }),
+            anEvent('elsewhere', { work: 'other', order: 1 }),
+            anEvent('first', {
+              work: 'sys',
+              order: 1,
+              recordings: ['recital', 'hidden'],
+              artworks: ['poster'],
+              texts: ['alcalde'],
+            }),
+          ],
+        }),
+      );
+
+      const chronicle = catalog.chronicleOf(sangreYSueno);
+
+      expect(chronicle.map(({ event }) => event.id)).toEqual(['first', 'later']);
+      expect(ids(chronicle[0]?.recordings ?? [])).toEqual(['recital']);
+      expect(ids(chronicle[0]?.artworks ?? [])).toEqual(['poster']);
+      expect(ids(chronicle[0]?.texts ?? [])).toEqual(['alcalde']);
+      expect(ids(chronicle[1]?.videos ?? [])).toEqual(['presentation']);
     });
   });
 
@@ -252,6 +328,89 @@ describe('Catalog', () => {
 
     it('finds the illustrations of a text, oldest first', () => {
       expect(ids(catalog.illustrationsOf(song))).toEqual(['sketch', 'final']);
+    });
+
+    it('keeps the scores of a text apart from its drawings, in the order of the archive (RF-84)', () => {
+      const withScores = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [song],
+          artworks: [
+            anArtwork('page-2', {
+              kind: 'score',
+              texts: ['alcalde'],
+              sourceFile: 'SYS-04-PAR-02.tif',
+            }),
+            anArtwork('drawing', { texts: ['alcalde'] }),
+            anArtwork('page-1', {
+              kind: 'score',
+              texts: ['alcalde'],
+              sourceFile: 'SYS-04-PAR-01.tif',
+            }),
+            anArtwork('other-song', { kind: 'score', texts: ['other'] }),
+          ],
+        }),
+      );
+
+      expect(ids(withScores.scoresOf(song))).toEqual(['page-1', 'page-2']);
+      expect(ids(withScores.illustrationsOf(song))).toEqual(['drawing']);
+    });
+
+    it('keeps the songbook and manuscript pages of a text apart, oldest first (RF-86)', () => {
+      const withPages = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [song],
+          artworks: [
+            anArtwork('loose-sheet', { kind: 'manuscript', texts: ['alcalde'] }),
+            anArtwork('songbook-1981', { kind: 'manuscript', texts: ['alcalde'], date: '1981' }),
+            anArtwork('drawing', { texts: ['alcalde'] }),
+            anArtwork('notebook', { kind: 'manuscript', texts: ['alcalde'], date: '1978/1980' }),
+            anArtwork('score', { kind: 'score', texts: ['alcalde'] }),
+          ],
+        }),
+      );
+
+      expect(ids(withPages.manuscriptsOf(song))).toEqual([
+        'notebook',
+        'songbook-1981',
+        'loose-sheet',
+      ]);
+      expect(ids(withPages.illustrationsOf(song))).toEqual(['drawing']);
+    });
+
+    it('shows each sheet followed by its panels, in the order of the archive (RF-79)', () => {
+      const storyboard = Catalog.published(
+        collections({
+          works: [sangreYSueno],
+          texts: [song],
+          artworks: [
+            anArtwork('panel-b', {
+              texts: ['alcalde'],
+              sheet: 'sheet',
+              title: 'A panel',
+              sourceFile: 'SYS-04-DIB-07.tif',
+            }),
+            anArtwork('other', { texts: ['alcalde'], title: 'B', sourceFile: 'SYS-04-DIB-01.tif' }),
+            anArtwork('untraced', { texts: ['alcalde'], title: 'A' }),
+            anArtwork('sheet', { texts: ['alcalde'], title: 'Z', sourceFile: 'SYS-04-DIB-05.tif' }),
+            anArtwork('panel-a', {
+              texts: ['alcalde'],
+              sheet: 'sheet',
+              title: 'Z panel',
+              sourceFile: 'SYS-04-DIB-06.tif',
+            }),
+          ],
+        }),
+      );
+
+      expect(ids(storyboard.illustrationsOf(song))).toEqual([
+        'other',
+        'sheet',
+        'panel-a',
+        'panel-b',
+        'untraced',
+      ]);
     });
 
     it('keeps the facsimile pages in the order listed on the text, skipping unpublished ones', () => {

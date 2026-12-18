@@ -11,13 +11,17 @@ import type {
   TextEntry,
   VideoEntry,
   WorkEntry,
+  SeriesEntry,
+  WorkEventEntry,
 } from '../../src/lib/content/collections';
 import {
   artworkSchema,
   personSchema,
   recordingSchema,
+  seriesSchema,
   textSchema,
   videoSchema,
+  workEventSchema,
   workSchema,
 } from '../../src/lib/content/schemas';
 
@@ -91,6 +95,26 @@ export function aPerson(id: string, fields: Input = {}): PersonEntry {
   return { id, data: personSchema.parse({ name: `Person ${id}`, ...fields }) };
 }
 
+/** An event of a work's chronology, of the work `work` unless said otherwise (RF-88). */
+export function anEvent(id: string, fields: Input = {}): WorkEventEntry {
+  return {
+    id,
+    data: workEventSchema.parse({
+      work: 'work',
+      order: 1,
+      when: '1981',
+      title: `Event ${id}`,
+      text: `What happened in ${id}`,
+      ...fields,
+    }),
+  };
+}
+
+/** A series of the gallery (RF-89). */
+export function aSeries(id: string, fields: Input = {}): SeriesEntry {
+  return { id, data: seriesSchema.parse({ title: `Series ${id}`, order: 1, ...fields }) };
+}
+
 export function collections(parts: Partial<Collections> = {}): Collections {
   return {
     works: [],
@@ -99,6 +123,8 @@ export function collections(parts: Partial<Collections> = {}): Collections {
     artworks: [],
     videos: [],
     people: [],
+    events: [],
+    series: [],
     ...parts,
   };
 }

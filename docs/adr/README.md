@@ -67,7 +67,7 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0057](0057-canonical-edition-import.md) | Canonical edition: its order, titles and notes; verses only where the PDF has them | Accepted; refined by 0060 |
 | [0058](0058-e2e-build-own-root.md) | The E2E site is built from its own Astro root | Accepted |
 | [0059](0059-admin-login-with-additions.md) | Admin login with Sveltia CMS Additions; Sveltia 5, in Spanish | Accepted |
-| [0060](0060-canonical-edition-from-word.md) | The canonical edition is imported from the editor's Word document | Accepted |
+| [0060](0060-canonical-edition-from-word.md) | The canonical edition is imported from the editor's Word document | Accepted; refined by 0069 |
 | [0061](0061-no-automatic-dependency-updates.md) | No automatic dependency updates | Accepted |
 | [0062](0062-unused-media-files-are-pending-tasks.md) | Media files that no entry uses are pending tasks, not errors | Accepted |
 | [0063](0063-image-paths-through-an-alias.md) | Artwork images are named through the `@media` alias | Accepted |
@@ -76,3 +76,10 @@ Each design decision is recorded in a short file with context, decision, consequ
 | [0066](0066-every-version-at-the-same-level.md) | A song shows every version at the same level | Accepted |
 | [0067](0067-keep-re-encoded-audio-between-builds.md) | Re-encoded audio is kept between builds | Accepted |
 | [0068](0068-tell-people-when-a-change-is-not-published.md) | Editors are told when a change is not published | Accepted |
+| [0069](0069-encuentros-is-its-own-text.md) | "Encuentros" is its own text, and text boxes are not text | Accepted |
+| [0070](0070-poem-beside-its-drawings.md) | A text page shows the whole poem beside its drawings | Accepted |
+| [0071](0071-drawings-carry-their-archive-signature.md) | Drawings with verses carry their archive signature and keep its order | Accepted |
+| [0072](0072-scores-are-their-own-kind.md) | Scores are their own kind of image, shown apart from the drawings | Accepted |
+| [0073](0073-songbook-and-manuscript-pages-are-their-own-kind.md) | Songbook and manuscript pages are their own kind of image, oldest first | Accepted |
+| [0074](0074-a-work-has-a-chronology.md) | A work has a chronology: its events, in order, with what the archive keeps of each | Accepted |
+| [0075](0075-the-gallery-is-ordered-by-work-and-series.md) | The gallery is ordered by work, then by series | Accepted |

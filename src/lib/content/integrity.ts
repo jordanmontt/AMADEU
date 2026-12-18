@@ -6,7 +6,7 @@
  * lists every problem at once.
  */
 import { undefinedCalls } from '../footnotes';
-import { RESERVED_ROUTES, textSlug } from '../routes';
+import { RESERVED_ROUTES, WORK_PAGES, textSlug } from '../routes';
 import type { CollectionName, Collections } from './collections';
 
 export type { CollectionName } from './collections';
@@ -40,6 +40,8 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     artworks: new Set(content.artworks.map((entry) => entry.id)),
     videos: new Set(content.videos.map((entry) => entry.id)),
     people: new Set(content.people.map((entry) => entry.id)),
+    events: new Set(content.events.map((entry) => entry.id)),
+    series: new Set(content.series.map((entry) => entry.id)),
   };
   const expectExisting = (
     collection: CollectionName,
@@ -102,6 +104,13 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     if (textSlug(text) === '') {
       report('texts', text.id, 'title gives an empty URL slug');
     }
+    if (WORK_PAGES.includes(textSlug(text))) {
+      report(
+        'texts',
+        text.id,
+        `URL "${text.data.work}/${textSlug(text)}" is taken by a page of the work`,
+      );
+    }
     for (const page of text.data.facsimile) {
       expectExisting('texts', text.id, 'facsimile', 'artworks', page);
     }
@@ -128,12 +137,16 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     }
   }
 
+  const seriesTitles = new Set(content.series.map((entry) => entry.data.title));
   for (const artwork of content.artworks) {
     for (const text of artwork.data.texts) {
       expectExisting('artworks', artwork.id, 'texts', 'texts', text);
     }
     if (artwork.data.sheet !== undefined) {
       expectExisting('artworks', artwork.id, 'sheet', 'artworks', artwork.data.sheet);
+    }
+    if (artwork.data.series !== undefined && !seriesTitles.has(artwork.data.series)) {
+      report('artworks', artwork.id, `series "${artwork.data.series}" is not a series`);
     }
   }
 
@@ -143,6 +156,15 @@ export function findIntegrityProblems(content: Collections): IntegrityProblem[] 
     }
     for (const credit of video.data.credits) {
       expectExisting('videos', video.id, 'credits', 'people', credit.person);
+    }
+  }
+
+  for (const event of content.events) {
+    expectExisting('events', event.id, 'work', 'works', event.data.work);
+    for (const target of ['recordings', 'artworks', 'videos', 'texts'] as const) {
+      for (const targetId of event.data[target]) {
+        expectExisting('events', event.id, target, target, targetId);
+      }
     }
   }
 

@@ -1,0 +1,14 @@
+work: sangre-y-sueno
+order: 8
+when: Hacia fines de junio de 1981
+title: Sale el libro «Sangre y Sueño»
+text: La Editorial José Martí publica el libro, con 41 textos y un caballo blanco en la tapa.
+sources: El libro completo escaneado, dos bocetos de la tapa y el «Resumen de 1981», en la agenda de 1982 de Marcelo.
+doubt: >-
+  La fecha sale del recital del 31 de julio, donde se dice que el libro apareció «hace un mes».
+artworks:
+  - libro-1981-tapa
+  - libro-1981-portada
+  - libro-1981-contratapa
+  - boceto-tapa-sangre-y-sueno
+  - bocetos-de-tres-tapas

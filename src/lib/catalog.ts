@@ -14,6 +14,7 @@ import type {
   TextEntry,
   VideoEntry,
   WorkEntry,
+  WorkEventEntry,
 } from './content/collections';
 import { publishedCollections } from './content/publication';
 import { RECORDING_GROUPS, type RecordingGroupName, type Section } from './content/schemas';
@@ -38,6 +39,33 @@ export interface RecordingGroup {
   readonly recordings: readonly RecordingEntry[];
 }
 
+/** An event of a work's chronology with the published materials it speaks of (RF-88). */
+export interface ChronicleEvent {
+  readonly event: WorkEventEntry;
+  readonly recordings: readonly RecordingEntry[];
+  readonly artworks: readonly ArtworkEntry[];
+  readonly videos: readonly VideoEntry[];
+  readonly texts: readonly TextEntry[];
+}
+
+/**
+ * A section of the gallery (RF-89): the pictures of a work, of a series, or the rest, which
+ * has no title.
+ */
+export interface GalleryGroup {
+  readonly title: string | undefined;
+  readonly description?: string | undefined;
+  readonly artworks: readonly ArtworkEntry[];
+}
+
+/** Picks the entries named by `ids` that are in `byId`, in the order of `ids`. */
+function entriesNamed<T>(ids: readonly string[], byId: ReadonlyMap<string, T>): T[] {
+  return ids.flatMap((id) => {
+    const entry = byId.get(id);
+    return entry === undefined ? [] : [entry];
+  });
+}
+
 /** A permanent link: `/id/<id>/` leads to `target`, the entry's current URL. */
 export interface Permalink {
   readonly id: string;
@@ -59,14 +87,27 @@ function byOrderThenTitle(
 }
 
 /** Dated entries first, oldest first; undated entries last, by title. */
+function byDate(
+  a: Entry<{ date?: string | undefined }>,
+  b: Entry<{ date?: string | undefined }>,
+): number {
+  const dateA = a.data.date ?? '￿';
+  const dateB = b.data.date ?? '￿';
+  return dateA.localeCompare(dateB);
+}
+
 function byDateThenTitle(
   a: Entry<{ date?: string | undefined; title: string }>,
   b: Entry<{ date?: string | undefined; title: string }>,
 ): number {
-  const dateA = a.data.date ?? '￿';
-  const dateB = b.data.date ?? '￿';
-  return dateA.localeCompare(dateB) || byTitle(a, b);
+  return byDate(a, b) || byTitle(a, b);
 }
+
+/** Kinds of artwork a text page shows in sections of their own, not among its drawings. */
+const APART_FROM_DRAWINGS: ReadonlySet<string> = new Set(['score', 'manuscript']);
+
+/** Sorts after every source file, so artworks not traced to the archive come last. */
+const NOT_IN_THE_ARCHIVE = '￿';
 
 /** Where a group goes in Escuchar: the archive's order, recordings without a group last. */
 function groupPosition(group: RecordingGroupName | undefined): number {
@@ -83,6 +124,8 @@ export class Catalog {
   private readonly artworksById: Map<string, ArtworkEntry>;
   private readonly textsById: Map<string, TextEntry>;
   private readonly peopleById: Map<string, PersonEntry>;
+  private readonly recordingsById: Map<string, RecordingEntry>;
+  private readonly videosById: Map<string, VideoEntry>;
 
   /** Builds a catalog from already-published content. Prefer `Catalog.published()`. */
   constructor(content: Collections) {
@@ -91,6 +134,8 @@ export class Catalog {
     this.artworksById = indexById(content.artworks);
     this.textsById = indexById(content.texts);
     this.peopleById = indexById(content.people);
+    this.recordingsById = indexById(content.recordings);
+    this.videosById = indexById(content.videos);
   }
 
   /** The catalog of everything that may be published from `all`. */
@@ -111,6 +156,20 @@ export class Catalog {
   /** Works announced as "próximamente". */
   upcomingWorks(): WorkEntry[] {
     return this.works().filter((work) => work.data.status === 'upcoming');
+  }
+
+  /** The events of a work's chronology, in order, with their published materials (RF-88). */
+  chronicleOf(work: WorkEntry): ChronicleEvent[] {
+    return this.content.events
+      .filter((event) => event.data.work === work.id)
+      .sort((a, b) => a.data.order - b.data.order)
+      .map((event) => ({
+        event,
+        recordings: entriesNamed(event.data.recordings, this.recordingsById),
+        artworks: entriesNamed(event.data.artworks, this.artworksById),
+        videos: entriesNamed(event.data.videos, this.videosById),
+        texts: entriesNamed(event.data.texts, this.textsById),
+      }));
   }
 
   sectionsOf(work: WorkEntry): Section[] {
@@ -278,11 +337,55 @@ export class Catalog {
     );
   }
 
-  /** Artworks that illustrate a text (their `texts` field points to it). */
+  /**
+   * Artworks that illustrate a text (their `texts` field points to it), scores aside, oldest
+   * first. Among artworks of the same date, each sheet comes right before its panels, in the
+   * order of the archive (RF-79); the ones not traced to the archive come last, by title.
+   */
   illustrationsOf(text: TextEntry): ArtworkEntry[] {
-    return this.content.artworks
-      .filter((artwork) => artwork.data.texts.includes(text.id))
-      .sort(byDateThenTitle);
+    return this.inArchiveOrder(
+      this.artworksOf(text).filter((artwork) => !APART_FROM_DRAWINGS.has(artwork.data.kind)),
+    );
+  }
+
+  /** The score pages of a text, in the order of the archive (RF-84). */
+  scoresOf(text: TextEntry): ArtworkEntry[] {
+    return this.inArchiveOrder(
+      this.artworksOf(text).filter((artwork) => artwork.data.kind === 'score'),
+    );
+  }
+
+  /**
+   * The pages of the songbooks and manuscripts where a text was typed or written, oldest
+   * first (RF-86).
+   */
+  manuscriptsOf(text: TextEntry): ArtworkEntry[] {
+    return this.inArchiveOrder(
+      this.artworksOf(text).filter((artwork) => artwork.data.kind === 'manuscript'),
+    );
+  }
+
+  private artworksOf(text: TextEntry): ArtworkEntry[] {
+    return this.content.artworks.filter((artwork) => artwork.data.texts.includes(text.id));
+  }
+
+  private inArchiveOrder(artworks: ArtworkEntry[]): ArtworkEntry[] {
+    return artworks.sort(
+      (a, b) =>
+        byDate(a, b) ||
+        collator.compare(this.placeInArchive(a), this.placeInArchive(b)) ||
+        byTitle(a, b),
+    );
+  }
+
+  /** Where an artwork sits in the archive, by source file: a panel sits right after its sheet. */
+  private placeInArchive(artwork: ArtworkEntry): string {
+    const ownPlace = artwork.data.sourceFile ?? NOT_IN_THE_ARCHIVE;
+    const sheet = this.artworksById.get(artwork.data.sheet ?? '');
+    if (sheet === undefined) {
+      return ownPlace;
+    }
+    return `${sheet.data.sourceFile ?? NOT_IN_THE_ARCHIVE}/${ownPlace}`;
   }
 
   /** The scanned pages of a text, in the order listed on the text. */
@@ -300,6 +403,51 @@ export class Catalog {
 
   artworks(): ArtworkEntry[] {
     return [...this.content.artworks].sort(byDateThenTitle);
+  }
+
+  /**
+   * The gallery in sections (RF-89): the pictures of each published work (of its texts, its
+   * printed pages, its cover and its chronology), then each series in its order, then the
+   * rest. Each picture is in one section only, the first that claims it.
+   */
+  galleryGroups(): GalleryGroup[] {
+    const placed = new Set<string>();
+    const take = (artworks: readonly ArtworkEntry[]): ArtworkEntry[] => {
+      const fresh = artworks.filter((artwork) => !placed.has(artwork.id));
+      for (const artwork of fresh) {
+        placed.add(artwork.id);
+      }
+      return this.inArchiveOrder(fresh);
+    };
+    const works = this.publishedWorks().map((work) => ({
+      title: work.data.title,
+      artworks: take(this.artworksOfWork(work)),
+    }));
+    const series = [...this.content.series]
+      .sort((a, b) => a.data.order - b.data.order)
+      .map((entry) => ({
+        title: entry.data.title,
+        description: entry.data.description,
+        artworks: take(
+          this.content.artworks.filter((artwork) => artwork.data.series === entry.data.title),
+        ),
+      }));
+    const rest = { title: undefined, artworks: take(this.content.artworks) };
+    return [...works, ...series, rest].filter((group) => group.artworks.length > 0);
+  }
+
+  /** Every picture a work shows: of its texts, its printed pages, its cover and its events. */
+  private artworksOfWork(work: WorkEntry): ArtworkEntry[] {
+    const texts = this.content.texts.filter((text) => text.data.work === work.id);
+    const ids = new Set([
+      ...texts.flatMap((text) => text.data.facsimile),
+      ...(work.data.cover === undefined ? [] : [work.data.cover]),
+      ...this.chronicleOf(work).flatMap(({ artworks }) => artworks.map((artwork) => artwork.id)),
+    ]);
+    const textIds = new Set(texts.map((text) => text.id));
+    return this.content.artworks.filter(
+      (artwork) => ids.has(artwork.id) || artwork.data.texts.some((id) => textIds.has(id)),
+    );
   }
 
   videos(): VideoEntry[] {

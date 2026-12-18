@@ -175,6 +175,10 @@ export const artworkKindSchema = z.enum([
   'photo',
   'document',
   'poster',
+  /** A page of a score (RF-84). */
+  'score',
+  /** A page of a songbook or a manuscript where a poem was typed or written (RF-86). */
+  'manuscript',
 ]);
 
 export const artworkSchema = z.object({
@@ -236,6 +240,40 @@ export const pageSchema = z.object({
   description: z.string().optional(),
 });
 export type Page = z.infer<typeof pageSchema>;
+
+/**
+ * A series of drawings or paintings in the gallery (RF-89), such as «Caballos»: the gallery
+ * shows each series in its own section, in this order. Pictures name their series by title.
+ */
+export const seriesSchema = z.object({
+  title: z.string().min(1),
+  order: z.number().int(),
+  description: z.string().optional(),
+});
+export type Series = z.infer<typeof seriesSchema>;
+
+/**
+ * An event in the chronology of a work (RF-88): what happened, when the archive says it did,
+ * where it says so, and the recordings, pictures, videos and texts it keeps of it.
+ */
+export const workEventSchema = z.object({
+  work: entryIdSchema,
+  /** Its place in the chronology: events are told in this order. */
+  order: z.number().int(),
+  /** When it happened, as precisely as the archive says (e.g. "Antes de marzo de 1981"). */
+  when: z.string().min(1),
+  title: z.string().min(1),
+  text: z.string().min(1),
+  /** Where the archive speaks of it. */
+  sources: z.string().optional(),
+  /** What is not sure about it; shown as such. */
+  doubt: z.string().optional(),
+  recordings: z.array(entryIdSchema).default([]),
+  artworks: z.array(entryIdSchema).default([]),
+  videos: z.array(entryIdSchema).default([]),
+  texts: z.array(entryIdSchema).default([]),
+});
+export type WorkEvent = z.infer<typeof workEventSchema>;
 
 /** An event of the biography's timeline (RF-33). */
 export const timelineEventSchema = z.object({

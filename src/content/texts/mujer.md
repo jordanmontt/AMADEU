@@ -23,6 +23,8 @@ notes: |-
   [^7]: “Mujer: nuestro abismo infranqueable se cruza / en oleaje de instintos milenarios, / porque el sexo es el origen de lo humano. / Ya aprendimos a vivir en el milagro. / Murió el pecado, amor.”
 
   [^8]: “Ya aprendimos a vivir en el milagro. Murió el pecado, amor. Somos más libres en la medida en que sabemos asumir la libertad como un acto de igualdad.”
+facsimile:
+  - libro-1981-paginas-34-y-35
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

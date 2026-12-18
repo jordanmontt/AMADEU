@@ -66,6 +66,14 @@ export function artworkPath(artwork: ArtworkEntry): string {
 }
 
 /** The gallery showing only the artworks that illustrate a text (RF-29). */
+/** Pages of a work beside its texts; no text of the work may take their URL (RF-88). */
+export const WORK_PAGES: readonly string[] = ['cronologia'];
+
+/** The chronology of a work (RF-88). */
+export function chroniclePath(work: WorkEntry): string {
+  return `${workPath(work)}cronologia/`;
+}
+
 export function artworksOfTextPath(text: TextEntry): string {
   return `/galeria/?cancion=${text.id}`;
 }

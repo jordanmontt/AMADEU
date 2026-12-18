@@ -17,6 +17,8 @@ export interface ManifestText {
   readonly altTitles?: readonly AltTitle[];
   readonly review?: string;
   readonly skip?: string;
+  /** The document sets this title in bold, not as "heading 2" (see `splitDocx`). */
+  readonly plainTitle?: boolean;
 }
 
 export interface ManifestSection {
@@ -32,6 +34,15 @@ export interface Manifest {
   /** Sections the canonical ones replace: each of their texts must be placed. */
   readonly replaces: readonly string[];
   readonly sections: readonly ManifestSection[];
+}
+
+/** The titles the document sets as ordinary paragraphs, which also start a text. */
+export function plainTitles(manifest: Manifest): Set<string> {
+  return new Set(
+    manifest.sections.flatMap((section) =>
+      section.texts.filter((text) => text.plainTitle === true).map((text) => text.printed),
+    ),
+  );
 }
 
 export interface ExistingText {

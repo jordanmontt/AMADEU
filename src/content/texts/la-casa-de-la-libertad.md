@@ -16,6 +16,8 @@ notes: |-
   [^3]: “de la soledad”
 
   [^4]: “Baila, hermosa jaca, ponte a dibujar/ molles en la casa de la libertad.”
+facsimile:
+  - libro-1981-paginas-34-y-35
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

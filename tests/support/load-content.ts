@@ -5,14 +5,16 @@
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { basename, extname, join } from 'node:path';
-import { parse } from 'yaml';
+import { type DocumentOptions, type ParseOptions, type SchemaOptions, parse } from 'yaml';
 import type { Collections, Entry, TextEntry } from '../../src/lib/content/collections';
 import {
   artworkSchema,
   personSchema,
   recordingSchema,
+  seriesSchema,
   textSchema,
   videoSchema,
+  workEventSchema,
   workSchema,
 } from '../../src/lib/content/schemas';
 
@@ -32,6 +34,17 @@ function idOf(file: string): string {
 }
 
 /** Parses a file with the schema, naming the file in the error so editors can find it. */
+/**
+ * How Astro's content loaders read YAML (`parseYaml` in `@astrojs/internal-helpers`): the core
+ * schema plus timestamps, so an unquoted `1981-07-31` is a date, not text. The tests read the
+ * content the same way, so they reject what the build would reject.
+ */
+export const ASTRO_YAML: ParseOptions & DocumentOptions & SchemaOptions = {
+  customTags: ['timestamp'],
+  merge: true,
+  schema: 'core',
+};
+
 function parseFile<T>(file: string, schema: Schema<T>, input: unknown): T {
   try {
     return schema.parse(input);
@@ -43,7 +56,7 @@ function parseFile<T>(file: string, schema: Schema<T>, input: unknown): T {
 function yamlEntries<T>(folder: string, schema: Schema<T>): Entry<T>[] {
   return filesOf(folder, ['.yml', '.yaml']).map((file) => ({
     id: idOf(file),
-    data: parseFile(file, schema, parse(readFileSync(file, 'utf8'))),
+    data: parseFile(file, schema, parse(readFileSync(file, 'utf8'), ASTRO_YAML)),
   }));
 }
 
@@ -56,7 +69,11 @@ function markdownEntries(folder: string): TextEntry[] {
       throw new Error(`${file} has no YAML frontmatter`);
     }
     const [, frontmatter = '', body = ''] = match;
-    return { id: idOf(file), body, data: parseFile(file, textSchema, parse(frontmatter)) };
+    return {
+      id: idOf(file),
+      body,
+      data: parseFile(file, textSchema, parse(frontmatter, ASTRO_YAML)),
+    };
   });
 }
 
@@ -68,5 +85,7 @@ export function loadContent(contentDir: string): Collections {
     artworks: yamlEntries(join(contentDir, 'artworks'), artworkSchema),
     videos: yamlEntries(join(contentDir, 'videos'), videoSchema),
     people: yamlEntries(join(contentDir, 'people'), personSchema),
+    events: yamlEntries(join(contentDir, 'events'), workEventSchema),
+    series: yamlEntries(join(contentDir, 'series'), seriesSchema),
   };
 }

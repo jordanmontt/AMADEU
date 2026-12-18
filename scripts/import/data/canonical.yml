@@ -17,8 +17,8 @@ edition:
 # Texts of these sections not placed below make the import fail.
 replaces: [cancionero]
 # Texts an import of the earlier PDF draft created, and the corrected edition dropped.
-removed:
-  encuentros: no está en el texto corregido (2026-11-28)
+# (Encuentros was listed here until 2026-12-17, but the document has it, see ADR 0069.)
+removed: {}
 sections:
   - id: cancionero-1981
     heading: Sangre y sueño 1981
@@ -47,6 +47,11 @@ sections:
         altTitles: [{ title: Aquel antiguo deseo de llorar, source: Ediciones de 1995 y 2013 }]
       - printed: Nuestra Señora de La Paz
         id: nuestra-senora-de-la-paz
+      # Set in bold instead of as a heading in the document (ADR 0069).
+      - printed: Encuentros
+        id: encuentros
+        plainTitle: true
+        altTitles: [{ title: Manos del alba, source: Fuego desvelado }]
       - printed: Navigari neccesse est, vivire non neccesse
         id: navigari-neccesse-est-vivire-non-neccesse
       - printed: Mis hermanos

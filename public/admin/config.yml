@@ -376,7 +376,7 @@ collections:
   - name: artworks
     label: Imágenes
     label_singular: Imagen
-    description: Dibujos, acuarelas, pinturas, fotografías, documentos y afiches.
+    description: Dibujos, acuarelas, pinturas, fotografías, documentos, afiches, partituras y páginas de cancioneros.
     folder: src/content/artworks
     extension: yml
     format: yaml
@@ -419,13 +419,22 @@ collections:
           - { label: Fotografía, value: photo }
           - { label: Documento, value: document }
           - { label: Afiche, value: poster }
+          - { label: Partitura, value: score }
+          - { label: Cancionero o manuscrito, value: manuscript }
       - { name: inventoryCode, label: Código de inventario, widget: string, required: false }
       - { name: inscription, label: Inscripción, widget: string, required: false }
       - { name: technique, label: Técnica, widget: string, required: false }
       - { name: dimensions, label: Medidas, widget: string, required: false }
       - { name: date, label: Fecha, widget: string, required: false, pattern: *date }
       - { name: place, label: Lugar, widget: string, required: false }
-      - { name: series, label: Serie, widget: string, required: false }
+      - name: series
+        label: Serie
+        widget: relation
+        collection: series
+        value_field: title
+        search_fields: [title]
+        display_fields: ['{{title}}']
+        required: false
       - name: sheet
         label: Hoja de la que es una viñeta
         widget: relation
@@ -512,6 +521,98 @@ collections:
       - *rights
       - *rightsHolder
       - *license
+
+  - name: events
+    label: Cronología
+    label_singular: Hecho de la cronología
+    description: Lo que pasó con cada obra (recitales, publicación, prensa), en orden, con lo que el archivo guarda de cada hecho.
+    folder: src/content/events
+    extension: yml
+    format: yaml
+    create: true
+    identifier_field: title
+    slug:
+      template: '{{title}}'
+      editable: [create]
+    sortable_fields: [order, title]
+    fields:
+      - name: work
+        label: Obra
+        widget: relation
+        collection: works
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - {
+          name: order,
+          label: Orden en la cronología,
+          widget: number,
+          value_type: int,
+          hint: 'Los hechos se cuentan de menor a mayor.',
+        }
+      - name: when
+        label: Cuándo
+        widget: string
+        hint: 'Tan preciso como lo dice el archivo, por ejemplo «Antes de marzo de 1981».'
+      - { name: title, label: Título, widget: string }
+      - { name: text, label: Qué pasó, widget: text }
+      - { name: sources, label: Dónde lo dice el archivo, widget: text, required: false }
+      - { name: doubt, label: Por confirmar, widget: text, required: false }
+      - name: recordings
+        label: Grabaciones
+        widget: relation
+        collection: recordings
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - name: artworks
+        label: Imágenes
+        widget: relation
+        collection: artworks
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - name: videos
+        label: Videos
+        widget: relation
+        collection: videos
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+      - name: texts
+        label: Textos
+        widget: relation
+        collection: texts
+        multiple: true
+        required: false
+        search_fields: [title]
+        display_fields: ['{{title}}']
+
+  - name: series
+    label: Series de la galería
+    label_singular: Serie
+    description: Las series de dibujos y pinturas; la galería muestra cada una en su sección, en este orden.
+    folder: src/content/series
+    extension: yml
+    format: yaml
+    create: true
+    identifier_field: title
+    slug:
+      template: '{{title}}'
+      editable: [create]
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: Título, widget: string }
+      - {
+          name: order,
+          label: Orden en la galería,
+          widget: number,
+          value_type: int,
+          hint: 'Las series se muestran de menor a mayor, después de las obras.',
+        }
+      - { name: description, label: Descripción, widget: text, required: false }
 
   - name: people
     label: Personas

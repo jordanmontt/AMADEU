@@ -1,0 +1,15 @@
+# The interview of March 1981 on Radio Cristal, before the first recital (RF-88), from the copy
+# of the digital archive:
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/recordings.ts scripts/import/data/recordings-1981.yml
+- source: SYS-00 General/SYS-00-AUD-01.mp3
+  id: entrevista-radio-cristal-1981
+  title: Entrevista de Mario Castro, Radio Cristal (1981)
+  kind: interview
+  texts: []
+  collection: Entrevistas
+  date: 1981-03
+  rights: cleared
+  notes: 'Antes del primer recital, en el Goethe-Institut: Mario Castro presenta el «bautismo de 14
+    nuevas canciones» y Marcelo explica por qué se llama juglar. Original en el Archivo Digital:
+    SYS-00-AUD-01.mp3; en el disco, «Archivo Audiovisual/Entrevistas/Primer Recital de Canciones
+    Goethe Institut.mp3». No es la entrevista de Radio Cristal de 1984, que ya estaba en el sitio.'

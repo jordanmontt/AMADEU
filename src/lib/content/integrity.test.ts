@@ -6,6 +6,8 @@ import {
   aVideo,
   aWork,
   anArtwork,
+  anEvent,
+  aSeries,
   collections,
 } from '../../../tests/support/builders';
 import { findIntegrityProblems } from './integrity';
@@ -58,6 +60,52 @@ describe('findIntegrityProblems', () => {
       'artworks/panel: sheet points to missing artworks entry "no-sheet"',
       'videos/clip: texts points to missing texts entry "no-text"',
       'videos/clip: credits points to missing people entry "nobody"',
+    ]);
+  });
+
+  it('reports an event whose work or materials do not exist (RF-88)', () => {
+    const content = collections({
+      works: [aWork('work')],
+      events: [
+        anEvent('recital', {
+          work: 'no-work',
+          recordings: ['no-recording'],
+          artworks: ['no-poster'],
+          videos: ['no-video'],
+          texts: ['no-text'],
+        }),
+      ],
+    });
+
+    expect(messages(content)).toEqual([
+      'events/recital: work points to missing works entry "no-work"',
+      'events/recital: recordings points to missing recordings entry "no-recording"',
+      'events/recital: artworks points to missing artworks entry "no-poster"',
+      'events/recital: videos points to missing videos entry "no-video"',
+      'events/recital: texts points to missing texts entry "no-text"',
+    ]);
+  });
+
+  it('reports a picture of a series that does not exist (RF-89)', () => {
+    const content = collections({
+      artworks: [
+        anArtwork('horse', { series: 'Caballos' }),
+        anArtwork('lorca', { series: 'Lorca' }),
+      ],
+      series: [aSeries('horses', { title: 'Caballos' })],
+    });
+
+    expect(messages(content)).toEqual(['artworks/lorca: series "Lorca" is not a series']);
+  });
+
+  it('reports a text whose URL is taken by a page of its work (RF-88)', () => {
+    const content = collections({
+      works: [aWork('work')],
+      texts: [aText('chronicle', { title: 'Cronología' })],
+    });
+
+    expect(messages(content)).toEqual([
+      'texts/chronicle: URL "work/cronologia" is taken by a page of the work',
     ]);
   });
 

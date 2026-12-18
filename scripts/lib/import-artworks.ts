@@ -13,6 +13,10 @@ export interface ArtworkManifestItem {
   readonly date?: string;
   readonly place?: string;
   readonly sheet?: string;
+  /** The gallery series it belongs to (RF-89), by title. */
+  readonly series?: string;
+  /** Keep the whole path as `sourceFile`, where folders reuse file names such as `3.tif`. */
+  readonly keepPath?: boolean;
   readonly texts: readonly string[];
   readonly alt: string;
   readonly rights: 'cleared' | 'pending' | 'restricted';
@@ -28,8 +32,9 @@ export function imageFileName(item: ArtworkManifestItem): string {
 }
 
 export function artworkData(item: ArtworkManifestItem): Record<string, unknown> {
-  const optional = (key: 'inscription' | 'date' | 'place' | 'sheet' | 'notes' | 'review') =>
-    item[key] === undefined ? {} : { [key]: item[key] };
+  const optional = (
+    key: 'inscription' | 'date' | 'place' | 'sheet' | 'series' | 'notes' | 'review',
+  ) => (item[key] === undefined ? {} : { [key]: item[key] });
   return {
     title: item.title,
     kind: item.kind,
@@ -38,9 +43,10 @@ export function artworkData(item: ArtworkManifestItem): Record<string, unknown> 
     ...optional('date'),
     ...optional('place'),
     ...optional('sheet'),
+    ...optional('series'),
     texts: [...item.texts],
     image: `@media/images/${imageFileName(item)}`,
-    sourceFile: basename(item.source),
+    sourceFile: item.keepPath === true ? item.source : basename(item.source),
     alt: item.alt,
     ...optional('notes'),
     ...optional('review'),

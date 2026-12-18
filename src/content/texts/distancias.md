@@ -5,6 +5,8 @@ section: cancionero-1981
 order: 210
 kind: song
 notes: "[^1]: Este poema sólo aparece en esta edición."
+facsimile:
+  - libro-1981-paginas-24-y-25
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

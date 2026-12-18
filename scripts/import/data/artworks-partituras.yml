@@ -1,0 +1,1516 @@
+# Score pages of the poems of Sangre y Sueño, from the copy of the digital archive (RF-84):
+# the clean scores of 1996, the drafts and the arrangement of Cordillera Real for orchestra.
+#   ARCHIVE_DIR="../Archivo Digital Sangre y Sueño" npx tsx scripts/import/artworks.ts scripts/import/data/artworks-partituras.yml
+- source: SYS-01 Poética/SYS-01-PAR-01.tif
+  id: partitura-sys-01-par-01
+  title: Partitura de «Poética», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - poetica
+  alt: 'Partitura de «Poética», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-01 Poética/SYS-01-PAR-02.tif
+  id: partitura-sys-01-par-02
+  title: Partitura de «Poética», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - poetica
+  alt: 'Partitura de «Poética», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-PAR-01.tif
+  id: partitura-sys-02-par-01
+  title: Partitura de «Paloma de luz», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  alt:
+    'Partitura de «Paloma de luz», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-02 Paloma de luz/SYS-02-PAR-02.tif
+  id: partitura-sys-02-par-02
+  title: Partitura de «Paloma de luz», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-canto-que-va-brotando-desde-el-arbol-del-amor
+  alt:
+    'Partitura de «Paloma de luz», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-03 Hija mía/SYS-03-PAR-01.tif
+  id: partitura-sys-03-par-01
+  title: Partitura de «Hija mía»
+  kind: score
+  date: '1996'
+  texts:
+    - sangre-de-mi-propia-sangre
+  alt: 'Partitura de «Hija mía»: la melodía en pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-04 Alcalde de la Canción/SYS-04-PAR-01.tif
+  id: partitura-sys-04-par-01
+  title: Partitura de «Alcalde de la Canción»
+  kind: score
+  date: '1996'
+  texts:
+    - alcalde-de-la-cancion
+  alt: 'Partitura de «Alcalde de la Canción»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-05 Luna Andina/SYS-05-PAR-01.tif
+  id: partitura-sys-05-par-01
+  title: Partitura de «Luna Andina», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-enamorada-del-sol
+  alt: 'Partitura de «Luna Andina», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-05 Luna Andina/SYS-05-PAR-02.tif
+  id: partitura-sys-05-par-02
+  title: Partitura de «Luna Andina», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-enamorada-del-sol
+  alt: 'Partitura de «Luna Andina», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-06 Ayer nomás/SYS-06-PAR-01.tif
+  id: partitura-sys-06-par-01
+  title: Partitura de «Ayer nomás», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - ayer-nomas
+  alt:
+    'Partitura de «Ayer nomás», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-06 Ayer nomás/SYS-06-PAR-02.tif
+  id: partitura-sys-06-par-02
+  title: Partitura de «Ayer nomás», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - ayer-nomas
+  alt:
+    'Partitura de «Ayer nomás», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-07 Niñez/SYS-07-PAR-01.tif
+  id: partitura-sys-07-par-01
+  title: Partitura de «Niñez»
+  kind: score
+  date: '1996'
+  texts:
+    - aquel-antiguo-deseo-de-llorar
+  alt: 'Partitura de «Niñez»: la melodía en pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-PAR-01.tif
+  id: partitura-sys-08-par-01
+  title: Partitura de «Nuestra Señora de La Paz», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - nuestra-senora-de-la-paz
+  alt: 'Partitura de «Nuestra Señora de La Paz», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-08 Nuestra Señora de La Paz/SYS-08-PAR-02.tif
+  id: partitura-sys-08-par-02
+  title: Partitura de «Nuestra Señora de La Paz», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - nuestra-senora-de-la-paz
+  alt: 'Partitura de «Nuestra Señora de La Paz», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-PAR-01.tif
+  id: partitura-sys-10-par-01
+  title: Partitura de «Navigari neccesse est, vivire non neccesse», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  alt: 'Partitura de «Navigari neccesse est, vivire non neccesse», hoja 1 de 2: la melodía en
+    pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-10 Navigari neccesse est, vivire non neccesse/SYS-10-PAR-02.tif
+  id: partitura-sys-10-par-02
+  title: Partitura de «Navigari neccesse est, vivire non neccesse», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - navigari-neccesse-est-vivire-non-neccesse
+  alt: 'Partitura de «Navigari neccesse est, vivire non neccesse», hoja 2 de 2: la melodía en
+    pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-11 Mis hermanos/SYS-11-PAR-01.tif
+  id: partitura-sys-11-par-01
+  title: Partitura de «Mis hermanos», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - mis-hermanos
+  alt:
+    'Partitura de «Mis hermanos», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-11 Mis hermanos/SYS-11-PAR-02.tif
+  id: partitura-sys-11-par-02
+  title: Partitura de «Mis hermanos», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - mis-hermanos
+  alt:
+    'Partitura de «Mis hermanos», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-PAR-01.tif
+  id: partitura-sys-13-par-01
+  title: Partitura de «La clara melodía del amor», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Partitura de «La clara melodía del amor», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-13 La clara melodía del amor/SYS-13-PAR-02.tif
+  id: partitura-sys-13-par-02
+  title: Partitura de «La clara melodía del amor», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-clara-melodia-del-amor
+  alt: 'Partitura de «La clara melodía del amor», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-01.tif
+  id: partitura-sys-14-par-01
+  title: Partitura para orquesta de «Cordillera Real», hoja 1 de 6
+  kind: score
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Partitura para orquesta de «Cordillera Real», hoja 1 de 6: pentagramas para varios
+    instrumentos, escritos a mano.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-02.tif
+  id: partitura-sys-14-par-02
+  title: Partitura para orquesta de «Cordillera Real», hoja 2 de 6
+  kind: score
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Partitura para orquesta de «Cordillera Real», hoja 2 de 6: pentagramas para varios
+    instrumentos, escritos a mano.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-03.tif
+  id: partitura-sys-14-par-03
+  title: Partitura para orquesta de «Cordillera Real», hoja 3 de 6
+  kind: score
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Partitura para orquesta de «Cordillera Real», hoja 3 de 6: pentagramas para varios
+    instrumentos, escritos a mano.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-04.tif
+  id: partitura-sys-14-par-04
+  title: Partitura para orquesta de «Cordillera Real», hoja 4 de 6
+  kind: score
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Partitura para orquesta de «Cordillera Real», hoja 4 de 6: pentagramas para varios
+    instrumentos, escritos a mano.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-05.tif
+  id: partitura-sys-14-par-05
+  title: Partitura para orquesta de «Cordillera Real», hoja 5 de 6
+  kind: score
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Partitura para orquesta de «Cordillera Real», hoja 5 de 6: pentagramas para varios
+    instrumentos, escritos a mano.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-06.tif
+  id: partitura-sys-14-par-06
+  title: Partitura para orquesta de «Cordillera Real», hoja 6 de 6
+  kind: score
+  texts:
+    - cordillera-de-los-andes
+  alt: 'Partitura para orquesta de «Cordillera Real», hoja 6 de 6: pentagramas para varios
+    instrumentos, escritos a mano.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-07.tif
+  id: partitura-sys-14-par-07
+  title: Partitura de «Cordillera Real», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - cordillera-de-los-andes
+  alt:
+    'Partitura de «Cordillera Real», hoja 1 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-14 Cordillera Real/SYS-14-PAR-08.tif
+  id: partitura-sys-14-par-08
+  title: Partitura de «Cordillera Real», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - cordillera-de-los-andes
+  alt:
+    'Partitura de «Cordillera Real», hoja 2 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-15 Los decretos del amor/SYS-15-PAR-01.tif
+  id: partitura-sys-15-par-01
+  title: Partitura de «Los decretos del amor»
+  kind: score
+  date: '1996'
+  texts:
+    - los-decretos-del-amor
+  alt: 'Partitura de «Los decretos del amor»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-PAR-01.tif
+  id: partitura-sys-16-par-01
+  title: Partitura de «Árbol de fuego», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - arbol-que-nace-de-ti
+  alt:
+    'Partitura de «Árbol de fuego», hoja 1 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-16 Árbol de fuego/SYS-16-PAR-02.tif
+  id: partitura-sys-16-par-02
+  title: Partitura de «Árbol de fuego», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - arbol-que-nace-de-ti
+  alt:
+    'Partitura de «Árbol de fuego», hoja 2 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-17 Persistiré/SYS-17-PAR-01.tif
+  id: partitura-sys-17-par-01
+  title: Partitura de «Persistiré»
+  kind: score
+  date: '1996'
+  texts:
+    - persistire
+  alt: 'Partitura de «Persistiré»: la melodía en pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-18 Quiero decir que faltas/SYS-18-PAR-01.tif
+  id: partitura-sys-18-par-01
+  title: Partitura de «Quiero decir que faltas»
+  kind: score
+  date: '1996'
+  texts:
+    - quiero-decir-que-faltas
+  alt:
+    'Partitura de «Quiero decir que faltas»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-19 Vacilando entre intuición y claridad/SYS-19-PAR-01.tif
+  id: partitura-sys-19-par-01
+  title: Partitura de «Vacilando entre intuición y claridad», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - vacilando-entre-intuicion-y-claridad
+  alt: 'Partitura de «Vacilando entre intuición y claridad», hoja 1 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-19 Vacilando entre intuición y claridad/SYS-19-PAR-02.tif
+  id: partitura-sys-19-par-02
+  title: Partitura de «Vacilando entre intuición y claridad», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - vacilando-entre-intuicion-y-claridad
+  alt: 'Partitura de «Vacilando entre intuición y claridad», hoja 2 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-20 No pudo ser/SYS-20-PAR-01.tif
+  id: partitura-sys-20-par-01
+  title: Partitura de «No pudo ser», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - no-pudo-ser
+  alt: 'Partitura de «No pudo ser», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-20 No pudo ser/SYS-20-PAR-02.tif
+  id: partitura-sys-20-par-02
+  title: Partitura de «No pudo ser», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - no-pudo-ser
+  alt: 'Partitura de «No pudo ser», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-21 Sangre y sueño/SYS-21-PAR-01.tif
+  id: partitura-sys-21-par-01
+  title: Partitura de «Sangre y sueño», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - sangre-y-sueno-cancion
+  alt:
+    'Partitura de «Sangre y sueño», hoja 1 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-21 Sangre y sueño/SYS-21-PAR-02.tif
+  id: partitura-sys-21-par-02
+  title: Partitura de «Sangre y sueño», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - sangre-y-sueno-cancion
+  alt:
+    'Partitura de «Sangre y sueño», hoja 2 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-PAR-01.tif
+  id: partitura-sys-23-par-01
+  title: Partitura de «Titicaca», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - titicaca
+  alt: 'Partitura de «Titicaca», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-23 Titicaca/SYS-23-PAR-02.tif
+  id: partitura-sys-23-par-02
+  title: Partitura de «Titicaca», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - titicaca
+  alt: 'Partitura de «Titicaca», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-PAR-01.tif
+  id: partitura-sys-24-par-01
+  title: Borrador de la partitura de «Canción serena para esposos hechizados», hoja 1 de 3
+  kind: score
+  date: 1995/1996
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt:
+    'Borrador de la partitura de «Canción serena para esposos hechizados», hoja 1 de 3: la melodía
+    en pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-PAR-02.tif
+  id: partitura-sys-24-par-02
+  title: Borrador de la partitura de «Canción serena para esposos hechizados», hoja 2 de 3
+  kind: score
+  date: 1995/1996
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt:
+    'Borrador de la partitura de «Canción serena para esposos hechizados», hoja 2 de 3: la melodía
+    en pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-PAR-03.tif
+  id: partitura-sys-24-par-03
+  title: Partitura de «Canción serena para esposos hechizados», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt:
+    'Partitura de «Canción serena para esposos hechizados», hoja 1 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-PAR-04.tif
+  id: partitura-sys-24-par-04
+  title: Partitura de «Canción serena para esposos hechizados», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt:
+    'Partitura de «Canción serena para esposos hechizados», hoja 2 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-24 Canción serena para esposos hechizados/SYS-24-PAR-05.tif
+  id: partitura-sys-24-par-05
+  title: Borrador de la partitura de «Canción serena para esposos hechizados», hoja 3 de 3
+  kind: score
+  date: 1995/1996
+  texts:
+    - cancion-serena-para-esposos-hechizados
+  alt:
+    'Borrador de la partitura de «Canción serena para esposos hechizados», hoja 3 de 3: la melodía
+    en pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-25 Nunca/SYS-25-PAR-01.tif
+  id: partitura-sys-25-par-01
+  title: Partitura de «Nunca», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - son-tigres-de-papel
+  alt: 'Partitura de «Nunca», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-25 Nunca/SYS-25-PAR-02.tif
+  id: partitura-sys-25-par-02
+  title: Partitura de «Nunca», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - son-tigres-de-papel
+  alt: 'Partitura de «Nunca», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-26 Naturaleza muerta con juglar/SYS-26-PAR-01.tif
+  id: partitura-sys-26-par-01
+  title: Partitura de «Naturaleza muerta con juglar»
+  kind: score
+  date: '1996'
+  texts:
+    - naturaleza-muerta-con-juglar
+  alt:
+    'Partitura de «Naturaleza muerta con juglar»: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-27 Tengo miedo/SYS-27-PAR-01.tif
+  id: partitura-sys-27-par-01
+  title: Partitura de «Tengo miedo»
+  kind: score
+  date: '1996'
+  texts:
+    - tengo-miedo-del-encuentro-con-mi-propio-corazon
+  alt: 'Partitura de «Tengo miedo»: la melodía en pentagramas, con los acordes encima y la letra
+    debajo.'
+  rights: cleared
+- source: SYS-28 El camino de tu boca/SYS-28-PAR-01.tif
+  id: partitura-sys-28-par-01
+  title: Partitura de «El camino de tu boca»
+  kind: score
+  date: '1996'
+  texts:
+    - juglar-amador
+  alt: 'Partitura de «El camino de tu boca»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-29 No hay más que decir/SYS-29-PAR-01.tif
+  id: partitura-sys-29-par-01
+  title: Partitura de «No hay más que decir»
+  kind: score
+  date: '1996'
+  texts:
+    - por-el-duro-camino-de-la-libertad
+  alt: 'Partitura de «No hay más que decir»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-PAR-01.tif
+  id: partitura-sys-30-par-01
+  title: Partitura de «Canción para encontrar a Sylvia», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-recinto-sagrado-de-tu-soledad
+  alt: 'Partitura de «Canción para encontrar a Sylvia», hoja 1 de 2: la melodía en pentagramas, con
+    los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-30 Canción para encontrar a Sylvia/SYS-30-PAR-02.tif
+  id: partitura-sys-30-par-02
+  title: Partitura de «Canción para encontrar a Sylvia», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-recinto-sagrado-de-tu-soledad
+  alt: 'Partitura de «Canción para encontrar a Sylvia», hoja 2 de 2: la melodía en pentagramas, con
+    los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-31 El albañil/SYS-31-PAR-01.tif
+  id: partitura-sys-31-par-01
+  title: Partitura de «El albañil»
+  kind: score
+  date: '1996'
+  texts:
+    - el-albanil
+  alt: 'Partitura de «El albañil»: la melodía en pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-PAR-01.tif
+  id: partitura-sys-32-par-01
+  title: Partitura de «Compañera», hoja 1 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - mujer
+  alt:
+    'Partitura de «Compañera», hoja 1 de 3: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-PAR-02.tif
+  id: partitura-sys-32-par-02
+  title: Partitura de «Compañera», hoja 2 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - mujer
+  alt:
+    'Partitura de «Compañera», hoja 2 de 3: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-32 Compañera/SYS-32-PAR-03.tif
+  id: partitura-sys-32-par-03
+  title: Partitura de «Compañera», hoja 3 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - mujer
+  alt:
+    'Partitura de «Compañera», hoja 3 de 3: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-33 Naturaleza gitana/SYS-33-PAR-01.tif
+  id: partitura-sys-33-par-01
+  title: Partitura de «Naturaleza gitana», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-casa-de-la-libertad
+  alt: 'Partitura de «Naturaleza gitana», hoja 1 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-33 Naturaleza gitana/SYS-33-PAR-02.tif
+  id: partitura-sys-33-par-02
+  title: Partitura de «Naturaleza gitana», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-casa-de-la-libertad
+  alt: 'Partitura de «Naturaleza gitana», hoja 2 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-34 Balada del amor imposible/SYS-34-PAR-01.tif
+  id: partitura-sys-34-par-01
+  title: Partitura de «Balada del amor imposible», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - balada-del-amor-imposible
+  alt: 'Partitura de «Balada del amor imposible», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-34 Balada del amor imposible/SYS-34-PAR-02.tif
+  id: partitura-sys-34-par-02
+  title: Partitura de «Balada del amor imposible», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - balada-del-amor-imposible
+  alt: 'Partitura de «Balada del amor imposible», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-36 Ciudad del más tierno esplendor/SYS-36-PAR-01.tif
+  id: partitura-sys-36-par-01
+  title: Partitura de «Ciudad del más tierno esplendor»
+  kind: score
+  date: '1996'
+  texts:
+    - el-mas-tierno-esplendor
+  alt: 'Partitura de «Ciudad del más tierno esplendor»: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-PAR-01.tif
+  id: partitura-sys-37-par-01
+  title: Partitura de «El cacique de la soledad», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Partitura de «El cacique de la soledad», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-37 El cacique de la soledad/SYS-37-PAR-02.tif
+  id: partitura-sys-37-par-02
+  title: Partitura de «El cacique de la soledad», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-cacique-de-la-soledad
+  alt: 'Partitura de «El cacique de la soledad», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-38 La espada de la paz/SYS-38-PAR-01.tif
+  id: partitura-sys-38-par-01
+  title: Partitura de «La espada de la paz»
+  kind: score
+  date: '1996'
+  texts:
+    - porque-hoy-me-agredio-la-terrible-vision
+  alt: 'Partitura de «La espada de la paz»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-39 Salva tu forma de ser/SYS-39-PAR-01.tif
+  id: partitura-sys-39-par-01
+  title: Partitura de «Salva tu forma de ser», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - salva-tu-forma-de-ser
+  alt:
+    'Partitura de «Salva tu forma de ser», hoja 1 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-39 Salva tu forma de ser/SYS-39-PAR-02.tif
+  id: partitura-sys-39-par-02
+  title: Partitura de «Salva tu forma de ser», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - salva-tu-forma-de-ser
+  alt:
+    'Partitura de «Salva tu forma de ser», hoja 2 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-PAR-01.tif
+  id: partitura-sys-40-par-01
+  title: Partitura de «Prisionero del amor», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - prisionero-del-amor
+  alt: 'Partitura de «Prisionero del amor», hoja 1 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-40 Prisionero del amor/SYS-40-PAR-02.tif
+  id: partitura-sys-40-par-02
+  title: Partitura de «Prisionero del amor», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - prisionero-del-amor
+  alt: 'Partitura de «Prisionero del amor», hoja 2 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-PAR-01.tif
+  id: partitura-sys-41-par-01
+  title: Partitura de «La suerte está echada», hoja 1 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - en-nombre-del-amor
+  alt:
+    'Partitura de «La suerte está echada», hoja 1 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-PAR-02.tif
+  id: partitura-sys-41-par-02
+  title: Partitura de «La suerte está echada», hoja 2 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - en-nombre-del-amor
+  alt:
+    'Partitura de «La suerte está echada», hoja 2 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-41 La suerte está echada/SYS-41-PAR-03.tif
+  id: partitura-sys-41-par-03
+  title: Partitura de «La suerte está echada», hoja 3 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - en-nombre-del-amor
+  alt:
+    'Partitura de «La suerte está echada», hoja 3 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-01.tif
+  id: partitura-sys-42-par-01
+  title: Borrador de la partitura de «Altiplano», hoja 1 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 1 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-02.tif
+  id: partitura-sys-42-par-02
+  title: Borrador de la partitura de «Altiplano», hoja 2 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 2 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-03.tif
+  id: partitura-sys-42-par-03
+  title: Borrador de la partitura de «Altiplano», hoja 3 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 3 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-04.tif
+  id: partitura-sys-42-par-04
+  title: Borrador de la partitura de «Altiplano», hoja 4 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 4 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-05.tif
+  id: partitura-sys-42-par-05
+  title: Borrador de la partitura de «Altiplano», hoja 5 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 5 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-06.tif
+  id: partitura-sys-42-par-06
+  title: Borrador de la partitura de «Altiplano», hoja 6 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 6 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-07.tif
+  id: partitura-sys-42-par-07
+  title: Borrador de la partitura de «Altiplano», hoja 7 de 7
+  kind: score
+  date: 1995/1996
+  texts:
+    - altiplano
+  alt:
+    'Borrador de la partitura de «Altiplano», hoja 7 de 7: la melodía en pentagramas, con la letra
+    debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-08.tif
+  id: partitura-sys-42-par-08
+  title: Partitura de «Altiplano», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - altiplano
+  alt:
+    'Partitura de «Altiplano», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-42 Altiplano/SYS-42-PAR-09.tif
+  id: partitura-sys-42-par-09
+  title: Partitura de «Altiplano», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - altiplano
+  alt:
+    'Partitura de «Altiplano», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-PAR-01.tif
+  id: partitura-sys-43-par-01
+  title: Partitura de «Amasar el viejo pan con nueva harina», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Partitura de «Amasar el viejo pan con nueva harina», hoja 1 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-43 Amasar el viejo pan con nueva harina/SYS-43-PAR-02.tif
+  id: partitura-sys-43-par-02
+  title: Partitura de «Amasar el viejo pan con nueva harina», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - amasar-el-viejo-pan-con-nueva-harina
+  alt: 'Partitura de «Amasar el viejo pan con nueva harina», hoja 2 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-44 América/SYS-44-PAR-01.tif
+  id: partitura-sys-44-par-01
+  title: Partitura de «América», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - america
+  alt: 'Partitura de «América», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-44 América/SYS-44-PAR-02.tif
+  id: partitura-sys-44-par-02
+  title: Partitura de «América», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - america
+  alt: 'Partitura de «América», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-45 Amiga mía/SYS-45-PAR-01.tif
+  id: partitura-sys-45-par-01
+  title: Partitura de «Amiga mía», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - amiga-mia
+  alt:
+    'Partitura de «Amiga mía», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-45 Amiga mía/SYS-45-PAR-02.tif
+  id: partitura-sys-45-par-02
+  title: Partitura de «Amiga mía», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - amiga-mia
+  alt:
+    'Partitura de «Amiga mía», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-46 Árbol de fuego y de sangre/SYS-46-PAR-01.tif
+  id: partitura-sys-46-par-01
+  title: Partitura de «Árbol de fuego y de sangre», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - arbol-de-fuego-y-de-sangre
+  alt: 'Partitura de «Árbol de fuego y de sangre», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-46 Árbol de fuego y de sangre/SYS-46-PAR-02.tif
+  id: partitura-sys-46-par-02
+  title: Partitura de «Árbol de fuego y de sangre», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - arbol-de-fuego-y-de-sangre
+  alt: 'Partitura de «Árbol de fuego y de sangre», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-47 Balada de la doncella, el ruiseñor y la fuente/SYS-47-PAR-01.tif
+  id: partitura-sys-47-par-01
+  title: Partitura de «Balada de la doncella, el ruiseñor y la fuente», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - balada-de-la-doncella-el-ruisenor-y-la-fuente
+  alt: 'Partitura de «Balada de la doncella, el ruiseñor y la fuente», hoja 1 de 2: la melodía en
+    pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-47 Balada de la doncella, el ruiseñor y la fuente/SYS-47-PAR-02.tif
+  id: partitura-sys-47-par-02
+  title: Partitura de «Balada de la doncella, el ruiseñor y la fuente», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - balada-de-la-doncella-el-ruisenor-y-la-fuente
+  alt: 'Partitura de «Balada de la doncella, el ruiseñor y la fuente», hoja 2 de 2: la melodía en
+    pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-48 Barcos lejanos, sagradas siembras/SYS-48-PAR-01.tif
+  id: partitura-sys-48-par-01
+  title: Borrador de la partitura de «Barcos lejanos, sagradas siembras», hoja 1 de 2
+  kind: score
+  date: 1995/1996
+  texts:
+    - barcos-lejanos-sagradas-siembras
+  alt: 'Borrador de la partitura de «Barcos lejanos, sagradas siembras», hoja 1 de 2: la melodía en
+    pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-48 Barcos lejanos, sagradas siembras/SYS-48-PAR-02.tif
+  id: partitura-sys-48-par-02
+  title: Borrador de la partitura de «Barcos lejanos, sagradas siembras», hoja 2 de 2
+  kind: score
+  date: 1995/1996
+  texts:
+    - barcos-lejanos-sagradas-siembras
+  alt: 'Borrador de la partitura de «Barcos lejanos, sagradas siembras», hoja 2 de 2: la melodía en
+    pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-48 Barcos lejanos, sagradas siembras/SYS-48-PAR-03.tif
+  id: partitura-sys-48-par-03
+  title: Partitura de «Barcos lejanos, sagradas siembras», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - barcos-lejanos-sagradas-siembras
+  alt:
+    'Partitura de «Barcos lejanos, sagradas siembras», hoja 1 de 2: la melodía en pentagramas, con
+    los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-48 Barcos lejanos, sagradas siembras/SYS-48-PAR-04.tif
+  id: partitura-sys-48-par-04
+  title: Partitura de «Barcos lejanos, sagradas siembras», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - barcos-lejanos-sagradas-siembras
+  alt:
+    'Partitura de «Barcos lejanos, sagradas siembras», hoja 2 de 2: la melodía en pentagramas, con
+    los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-49 Caballeros andantes/SYS-49-PAR-01.tif
+  id: partitura-sys-49-par-01
+  title: Partitura de «Caballeros andantes»
+  kind: score
+  date: '1996'
+  texts:
+    - caballeros-andantes
+  alt: 'Partitura de «Caballeros andantes»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-50 Capitana de la miel/SYS-50-PAR-01.tif
+  id: partitura-sys-50-par-01
+  title: Partitura de «Capitana de la miel»
+  kind: score
+  date: '1996'
+  texts:
+    - capitana-de-la-miel
+  alt: 'Partitura de «Capitana de la miel»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-51 Carta a Rafael/SYS-51-PAR-01.tif
+  id: partitura-sys-51-par-01
+  title: Partitura de «Carta a Rafael», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - carta-a-rafael
+  alt:
+    'Partitura de «Carta a Rafael», hoja 1 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-51 Carta a Rafael/SYS-51-PAR-02.tif
+  id: partitura-sys-51-par-02
+  title: Partitura de «Carta a Rafael», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - carta-a-rafael
+  alt:
+    'Partitura de «Carta a Rafael», hoja 2 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-52 Claro de luna/SYS-52-PAR-01.tif
+  id: partitura-sys-52-par-01
+  title: Partitura de «Claro de luna»
+  kind: score
+  date: '1996'
+  texts:
+    - claro-de-luna
+  alt: 'Partitura de «Claro de luna»: la melodía en pentagramas, con los acordes encima y la letra
+    debajo.'
+  rights: cleared
+- source: SYS-53 Diosa terrestre/SYS-53-PAR-01.tif
+  id: partitura-sys-53-par-01
+  title: Partitura de «Diosa terrestre»
+  kind: score
+  date: '1996'
+  texts:
+    - diosa-terrestre
+  alt: 'Partitura de «Diosa terrestre»: la melodía en pentagramas, con los acordes encima y la letra
+    debajo.'
+  rights: cleared
+- source: SYS-54 Dúo del violín y el mar/SYS-54-PAR-01.tif
+  id: partitura-sys-54-par-01
+  title: Partitura de «Dúo del violín y el mar»
+  kind: score
+  date: '1996'
+  texts:
+    - duo-del-violin-y-el-mar
+  alt:
+    'Partitura de «Dúo del violín y el mar»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-PAR-01.tif
+  id: partitura-sys-55-par-01
+  title: Partitura de «El reino verdadero», hoja 1 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - el-reino-verdadero
+  alt: 'Partitura de «El reino verdadero», hoja 1 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-PAR-02.tif
+  id: partitura-sys-55-par-02
+  title: Partitura de «El reino verdadero», hoja 2 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - el-reino-verdadero
+  alt: 'Partitura de «El reino verdadero», hoja 2 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-55 El reino verdadero/SYS-55-PAR-03.tif
+  id: partitura-sys-55-par-03
+  title: Partitura de «El reino verdadero», hoja 3 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - el-reino-verdadero
+  alt: 'Partitura de «El reino verdadero», hoja 3 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-56 En la melodía de un viejo cantor/SYS-56-PAR-01.tif
+  id: partitura-sys-56-par-01
+  title: Borrador de la partitura de «En la melodía de un viejo cantor», hoja 1 de 4
+  kind: score
+  date: 1995/1996
+  texts:
+    - en-la-melodia-de-un-viejo-cantor
+  alt: 'Borrador de la partitura de «En la melodía de un viejo cantor», hoja 1 de 4: la melodía en
+    pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-56 En la melodía de un viejo cantor/SYS-56-PAR-02.tif
+  id: partitura-sys-56-par-02
+  title: Borrador de la partitura de «En la melodía de un viejo cantor», hoja 2 de 4
+  kind: score
+  date: 1995/1996
+  texts:
+    - en-la-melodia-de-un-viejo-cantor
+  alt: 'Borrador de la partitura de «En la melodía de un viejo cantor», hoja 2 de 4: la melodía en
+    pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-56 En la melodía de un viejo cantor/SYS-56-PAR-03.tif
+  id: partitura-sys-56-par-03
+  title: Borrador de la partitura de «En la melodía de un viejo cantor», hoja 3 de 4
+  kind: score
+  date: 1995/1996
+  texts:
+    - en-la-melodia-de-un-viejo-cantor
+  alt: 'Borrador de la partitura de «En la melodía de un viejo cantor», hoja 3 de 4: la melodía en
+    pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-56 En la melodía de un viejo cantor/SYS-56-PAR-04.tif
+  id: partitura-sys-56-par-04
+  title: Borrador de la partitura de «En la melodía de un viejo cantor», hoja 4 de 4
+  kind: score
+  date: 1995/1996
+  texts:
+    - en-la-melodia-de-un-viejo-cantor
+  alt: 'Borrador de la partitura de «En la melodía de un viejo cantor», hoja 4 de 4: la melodía en
+    pentagramas, con la letra debajo.'
+  rights: cleared
+- source: SYS-56 En la melodía de un viejo cantor/SYS-56-PAR-05.tif
+  id: partitura-sys-56-par-05
+  title: Partitura de «En la melodía de un viejo cantor»
+  kind: score
+  date: '1996'
+  texts:
+    - en-la-melodia-de-un-viejo-cantor
+  alt: 'Partitura de «En la melodía de un viejo cantor»: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-57 En blancos nichos de cal/SYS-57-PAR-01.tif
+  id: partitura-sys-57-par-01
+  title: Partitura de «En blancos nichos de cal»
+  kind: score
+  date: '1996'
+  texts:
+    - en-blancos-nichos-de-cal
+  alt: 'Partitura de «En blancos nichos de cal»: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-58 El Principito/SYS-58-PAR-01.tif
+  id: partitura-sys-58-par-01
+  title: Partitura de «El Principito», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-principito
+  alt:
+    'Partitura de «El Principito», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-58 El Principito/SYS-58-PAR-02.tif
+  id: partitura-sys-58-par-02
+  title: Partitura de «El Principito», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-principito
+  alt:
+    'Partitura de «El Principito», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-59 En todas las trincheras del amor/SYS-59-PAR-01.tif
+  id: partitura-sys-59-par-01
+  title: Partitura de «En todas las trincheras del amor», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - en-todas-las-trincheras-del-amor
+  alt: 'Partitura de «En todas las trincheras del amor», hoja 1 de 2: la melodía en pentagramas, con
+    los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-59 En todas las trincheras del amor/SYS-59-PAR-02.tif
+  id: partitura-sys-59-par-02
+  title: Partitura de «En todas las trincheras del amor», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - en-todas-las-trincheras-del-amor
+  alt: 'Partitura de «En todas las trincheras del amor», hoja 2 de 2: la melodía en pentagramas, con
+    los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-60 El árbol de la vida/SYS-60-PAR-01.tif
+  id: partitura-sys-60-par-01
+  title: Partitura de «El árbol de la vida», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-arbol-de-la-vida
+  alt: 'Partitura de «El árbol de la vida», hoja 1 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-60 El árbol de la vida/SYS-60-PAR-02.tif
+  id: partitura-sys-60-par-02
+  title: Partitura de «El árbol de la vida», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - el-arbol-de-la-vida
+  alt: 'Partitura de «El árbol de la vida», hoja 2 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-61 Hacia un país de agua fresca/SYS-61-PAR-01.tif
+  id: partitura-sys-61-par-01
+  title: Partitura de «Hacia un país de agua fresca», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - hacia-un-pais-de-agua-fresca
+  alt: 'Partitura de «Hacia un país de agua fresca», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-61 Hacia un país de agua fresca/SYS-61-PAR-02.tif
+  id: partitura-sys-61-par-02
+  title: Partitura de «Hacia un país de agua fresca», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - hacia-un-pais-de-agua-fresca
+  alt: 'Partitura de «Hacia un país de agua fresca», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-62 Hasta la muerte/SYS-62-PAR-01.tif
+  id: partitura-sys-62-par-01
+  title: Partitura de «Hasta la muerte», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - hasta-la-muerte
+  alt:
+    'Partitura de «Hasta la muerte», hoja 1 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-62 Hasta la muerte/SYS-62-PAR-02.tif
+  id: partitura-sys-62-par-02
+  title: Partitura de «Hasta la muerte», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - hasta-la-muerte
+  alt:
+    'Partitura de «Hasta la muerte», hoja 2 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-63 La almohada guardaba su olor a jazmín/SYS-63-PAR-01.tif
+  id: partitura-sys-63-par-01
+  title: Partitura de «La almohada guardaba su olor a jazmín», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-almohada-guardaba-su-olor-a-jazmin
+  alt:
+    'Partitura de «La almohada guardaba su olor a jazmín», hoja 1 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-63 La almohada guardaba su olor a jazmín/SYS-63-PAR-02.tif
+  id: partitura-sys-63-par-02
+  title: Partitura de «La almohada guardaba su olor a jazmín», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - la-almohada-guardaba-su-olor-a-jazmin
+  alt:
+    'Partitura de «La almohada guardaba su olor a jazmín», hoja 2 de 2: la melodía en pentagramas,
+    con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-64 La emperatriz del amor/SYS-64-PAR-01.tif
+  id: partitura-sys-64-par-01
+  title: Partitura de «La emperatriz del amor», hoja 1 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - la-emperatriz-del-amor
+  alt:
+    'Partitura de «La emperatriz del amor», hoja 1 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-64 La emperatriz del amor/SYS-64-PAR-02.tif
+  id: partitura-sys-64-par-02
+  title: Partitura de «La emperatriz del amor», hoja 2 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - la-emperatriz-del-amor
+  alt:
+    'Partitura de «La emperatriz del amor», hoja 2 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-64 La emperatriz del amor/SYS-64-PAR-03.tif
+  id: partitura-sys-64-par-03
+  title: Partitura de «La emperatriz del amor», hoja 3 de 3
+  kind: score
+  date: '1996'
+  texts:
+    - la-emperatriz-del-amor
+  alt:
+    'Partitura de «La emperatriz del amor», hoja 3 de 3: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-65 Madre/SYS-65-PAR-01.tif
+  id: partitura-sys-65-par-01
+  title: Partitura de «Madre»
+  kind: score
+  date: '1996'
+  texts:
+    - madre
+  alt: 'Partitura de «Madre»: la melodía en pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-66 Para verte/SYS-66-PAR-01.tif
+  id: partitura-sys-66-par-01
+  title: Partitura de «Para verte», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - para-verte
+  alt:
+    'Partitura de «Para verte», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-66 Para verte/SYS-66-PAR-02.tif
+  id: partitura-sys-66-par-02
+  title: Partitura de «Para verte», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - para-verte
+  alt:
+    'Partitura de «Para verte», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-67 Plan de viaje/SYS-67-PAR-01.tif
+  id: partitura-sys-67-par-01
+  title: Partitura de «Plan de viaje», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - plan-de-viaje
+  alt:
+    'Partitura de «Plan de viaje», hoja 1 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-67 Plan de viaje/SYS-67-PAR-02.tif
+  id: partitura-sys-67-par-02
+  title: Partitura de «Plan de viaje», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - plan-de-viaje
+  alt:
+    'Partitura de «Plan de viaje», hoja 2 de 2: la melodía en pentagramas, con los acordes encima y
+    la letra debajo.'
+  rights: cleared
+- source: SYS-68 Sombra de Hitler/SYS-68-PAR-01.tif
+  id: partitura-sys-68-par-01
+  title: Partitura de «Sombra de Hitler», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - sombra-de-hitler
+  alt: 'Partitura de «Sombra de Hitler», hoja 1 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-68 Sombra de Hitler/SYS-68-PAR-02.tif
+  id: partitura-sys-68-par-02
+  title: Partitura de «Sombra de Hitler», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - sombra-de-hitler
+  alt: 'Partitura de «Sombra de Hitler», hoja 2 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-69 Soy una lágrima oscura que va rodando hacia el mar/SYS-69-PAR-01.tif
+  id: partitura-sys-69-par-01
+  title: Partitura de «Soy una lágrima oscura que va rodando hacia el mar», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - soy-una-lagrima-oscura-que-va-rodando-hacia-el-mar
+  alt:
+    'Partitura de «Soy una lágrima oscura que va rodando hacia el mar», hoja 1 de 2: la melodía en
+    pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-69 Soy una lágrima oscura que va rodando hacia el mar/SYS-69-PAR-02.tif
+  id: partitura-sys-69-par-02
+  title: Partitura de «Soy una lágrima oscura que va rodando hacia el mar», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - soy-una-lagrima-oscura-que-va-rodando-hacia-el-mar
+  alt:
+    'Partitura de «Soy una lágrima oscura que va rodando hacia el mar», hoja 2 de 2: la melodía en
+    pentagramas, con los acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-70 Teoría de tu nombre/SYS-70-PAR-01.tif
+  id: partitura-sys-70-par-01
+  title: Partitura de «Teoría de tu nombre»
+  kind: score
+  date: '1996'
+  texts:
+    - teoria-de-tu-nombre
+  alt: 'Partitura de «Teoría de tu nombre»: la melodía en pentagramas, con los acordes encima y la
+    letra debajo.'
+  rights: cleared
+- source: SYS-71 Todo y siempre/SYS-71-PAR-01.tif
+  id: partitura-sys-71-par-01
+  title: Partitura de «Todo y siempre», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - todo-y-siempre
+  alt:
+    'Partitura de «Todo y siempre», hoja 1 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-71 Todo y siempre/SYS-71-PAR-02.tif
+  id: partitura-sys-71-par-02
+  title: Partitura de «Todo y siempre», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - todo-y-siempre
+  alt:
+    'Partitura de «Todo y siempre», hoja 2 de 2: la melodía en pentagramas, con los acordes encima
+    y la letra debajo.'
+  rights: cleared
+- source: SYS-72 Tristeza a orillas del mar/SYS-72-PAR-01.tif
+  id: partitura-sys-72-par-01
+  title: Partitura de «Tristeza a orillas del mar», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - tristeza-a-orillas-del-mar
+  alt: 'Partitura de «Tristeza a orillas del mar», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-72 Tristeza a orillas del mar/SYS-72-PAR-02.tif
+  id: partitura-sys-72-par-02
+  title: Partitura de «Tristeza a orillas del mar», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - tristeza-a-orillas-del-mar
+  alt: 'Partitura de «Tristeza a orillas del mar», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-73 Tú has nacido para ser mujer/SYS-73-PAR-01.tif
+  id: partitura-sys-73-par-01
+  title: Partitura de «Tú has nacido para ser mujer», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - tu-has-nacido-para-ser-mujer
+  alt: 'Partitura de «Tú has nacido para ser mujer», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-73 Tú has nacido para ser mujer/SYS-73-PAR-02.tif
+  id: partitura-sys-73-par-02
+  title: Partitura de «Tú has nacido para ser mujer», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - tu-has-nacido-para-ser-mujer
+  alt: 'Partitura de «Tú has nacido para ser mujer», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-74 Ya que la vida es así/SYS-74-PAR-01.tif
+  id: partitura-sys-74-par-01
+  title: Partitura de «Ya que la vida es así», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - ya-que-la-vida-es-asi
+  alt:
+    'Partitura de «Ya que la vida es así», hoja 1 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-74 Ya que la vida es así/SYS-74-PAR-02.tif
+  id: partitura-sys-74-par-02
+  title: Partitura de «Ya que la vida es así», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - ya-que-la-vida-es-asi
+  alt:
+    'Partitura de «Ya que la vida es así», hoja 2 de 2: la melodía en pentagramas, con los acordes
+    encima y la letra debajo.'
+  rights: cleared
+- source: SYS-75 Una simple declaración de amor/SYS-75-PAR-01.tif
+  id: partitura-sys-75-par-01
+  title: Partitura de «Una simple declaración de amor», hoja 1 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - una-simple-declaracion-de-amor
+  alt:
+    'Partitura de «Una simple declaración de amor», hoja 1 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared
+- source: SYS-75 Una simple declaración de amor/SYS-75-PAR-02.tif
+  id: partitura-sys-75-par-02
+  title: Partitura de «Una simple declaración de amor», hoja 2 de 2
+  kind: score
+  date: '1996'
+  texts:
+    - una-simple-declaracion-de-amor
+  alt:
+    'Partitura de «Una simple declaración de amor», hoja 2 de 2: la melodía en pentagramas, con los
+    acordes encima y la letra debajo.'
+  rights: cleared

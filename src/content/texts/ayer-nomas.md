@@ -18,6 +18,8 @@ notes: |-
   [^6]: Cfr. nota 1
 
   [^7]: Toda esta estrofa que se repite es anulada en las ediciones 1995 y 2013.
+facsimile:
+  - libro-1981-paginas-8-y-9
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

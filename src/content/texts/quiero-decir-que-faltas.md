@@ -10,6 +10,8 @@ notes: |-
   [^2]: “Quiero decir que faltas, que faltas, / entera y sin medida. / Que faltas horizonte, trigal, canción de vida.”
 
   [^3]: “Que cuando quise alzarme y alzarte, / toqué el eco vacío. / Sin conmover tu sangre, cayó esta miel vencida, vencida.”
+facsimile:
+  - libro-1981-paginas-20-y-21
 edition:
   name: Sangre y sueño, edición conmemorativa, a cargo de Oscar Jordán Arandia
   year: "2027"

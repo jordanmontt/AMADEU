@@ -3,6 +3,8 @@
  * Astro's ClientRouter replaces the button on every page, so each event looks it up again.
  */
 
+import { playerHeight } from './player/player-height';
+
 /** How far down, in screens, the reader must be before the button appears. */
 const SCREENS_BEFORE_SHOWING = 1.5;
 /** Space between the button and the player or the bottom of the screen, in pixels. */
@@ -10,11 +12,6 @@ const MARGIN = 16;
 
 function button(): HTMLButtonElement | null {
   return document.querySelector<HTMLButtonElement>('[data-back-to-top]');
-}
-
-function playerHeight(): number {
-  const player = document.querySelector<HTMLElement>('amadeu-player');
-  return player === null || player.hidden ? 0 : player.getBoundingClientRect().height;
 }
 
 function update(): void {
